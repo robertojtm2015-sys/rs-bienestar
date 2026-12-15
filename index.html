@@ -513,6 +513,11 @@ body.still .tab svg.i,body.away .tab svg.i{animation-play-state:paused!important
 body.still .wa-tip .wbtn::after,body.away .wa-tip .wbtn::after,body.still .wa-tip .wbtn svg,body.away .wa-tip .wbtn svg{animation-play-state:paused}
 .ph1 img{object-position:38% 40%}.ph2 img{object-position:50% 15%}
 .ph1 .cap{position:absolute;right:12px;bottom:12px;padding:6px 12px;border-radius:12px;background:#0b3552d9;color:#fff;font-size:12.5px;font-weight:600}
+.docb{position:absolute;z-index:3;left:12%;top:-4%;display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:#fff;box-shadow:var(--sh);font-size:12px;color:var(--ink2);line-height:1.25}
+.docb img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--sky)}
+.docb b{display:block;font:600 13.5px Geist,sans-serif;color:var(--ink)}
+.view.on .docb{animation:pop2 .9s .9s var(--ease) both}
+@media(max-width:620px){.docb{left:4%;top:-5%;padding:4px 12px 4px 4px}.docb img{width:38px;height:38px}}
 .ph2 .cap{position:absolute;left:8px;right:8px;bottom:8px;padding:5px 8px;border-radius:10px;background:#0b3552d9;color:#fff;font-size:11.5px;font-weight:600;text-align:center;line-height:1.25}
 /* Agendar: el rojo del corazón del logo, reservado para la acción principal */
 .btn.main[data-go=agendar]{--cita:#d43a45;background:var(--cita);border-color:var(--cita);color:#fff;position:relative}
@@ -555,32 +560,53 @@ button.chip:hover{transform:translateY(-2px)}
 .rate-pill.voted{background:#fff3c4}
 @media(max-width:620px){.rate-pill{right:72px;bottom:calc(22px + env(safe-area-inset-bottom));padding:4px 4px 4px 12px;font-size:13px;gap:2px}.rate-pill .st{width:30px;height:30px}.rate-pill .st svg{width:22px;height:22px}}
 @media(max-width:360px){.rate-pill .rt{display:none}}
-/* burbujas en la esquina: confidencialidad, agenda (vibra) y WhatsApp debajo */
-.fabs{position:fixed;right:22px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:25;display:grid;gap:12px;justify-items:end}
-.fab{position:relative;display:flex;align-items:center}
-.fb{width:48px;height:48px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 26px -8px #0b355266;transition:transform .35s var(--ease);position:relative;isolation:isolate}
-.fb:hover{transform:scale(1.08)}
+/* burbujas en la esquina, con su texto siempre visible */
+.fabs{position:fixed;right:22px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:25;display:grid;gap:10px;justify-items:end}
+.fab{display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;font:inherit;text-align:left}
+button.fab{cursor:pointer}
+.fb{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 26px -8px #0b355266;position:relative;isolation:isolate;flex:none;transition:transform .35s var(--ease)}
+.fb>span{display:grid;place-items:center;line-height:0}
 .fb svg.i{width:24px;height:24px}
+button.fab:hover .fb{transform:scale(1.08)}
 .cita .fb{background:#d43a45;color:#fff;animation:vib 3.4s 1.5s ease-in-out infinite}
 .cita .fb::before{content:"";position:absolute;inset:0;border-radius:50%;background:#d43a45;z-index:-1;animation:waPulse 3.4s 1.5s cubic-bezier(.2,.6,.3,1) infinite}
 @keyframes vib{0%,78%,100%{transform:none}80%{transform:rotate(-12deg) scale(1.06)}83%{transform:rotate(11deg) scale(1.06)}86%{transform:rotate(-8deg)}89%{transform:rotate(6deg)}92%{transform:none}}
 .conf .fb{width:42px;height:42px;background:#fff;color:var(--skyD);border:1px solid var(--line)}
 .conf .fb svg.i{width:21px;height:21px}
-.fab .lbl{position:absolute;right:calc(100% + 10px);white-space:nowrap;padding:7px 12px;border-radius:12px;background:#fff;box-shadow:0 10px 24px -10px #0b355259;border:1px solid var(--line);font-size:12px;line-height:1.3;color:var(--ink2);opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .35s,transform .45s var(--ease)}
+.fab .lbl{white-space:nowrap;padding:6px 11px;border-radius:12px;background:#fffffff5;box-shadow:0 10px 24px -10px #0b355259;border:1px solid var(--line);font-size:11.5px;line-height:1.3;color:var(--ink2)}
 .fab .lbl b{display:block;font:600 13px Geist,sans-serif;color:var(--ink)}
-.fab:hover .lbl,.fab.peek .lbl,.conf.shown .lbl{opacity:1;transform:none}
+.cita .lbl{border-color:#f3c3c7}.cita .lbl b{color:#b92f39}
 .wa-float{right:18px;bottom:calc(20px + env(safe-area-inset-bottom))}
 .rate-pill{right:86px;bottom:calc(24px + env(safe-area-inset-bottom))}
 .wa-tip{bottom:calc(22px + env(safe-area-inset-bottom))}
 .rate-pill .stars{gap:0}
 body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away .cita .fb::before{animation-play-state:paused}
 @media(max-width:620px){
- .fabs{right:17px;bottom:calc(80px + env(safe-area-inset-bottom));gap:10px}
- .fb{width:46px;height:46px}.conf .fb{width:40px;height:40px}
+ .fabs{right:17px;bottom:calc(80px + env(safe-area-inset-bottom));gap:8px}
+ .fb{width:44px;height:44px}.conf .fb{width:40px;height:40px}
+ .fab .lbl{font-size:10.5px;padding:5px 9px}.fab .lbl b{font-size:12px}
  .wa-float{right:14px;bottom:calc(16px + env(safe-area-inset-bottom))}
  .rate-pill{right:74px;bottom:calc(19px + env(safe-area-inset-bottom))}
  .wa-tip{bottom:calc(196px + env(safe-area-inset-bottom))}
 }
+
+/* cabecera de cada servicio: insignia con el ícono y tres temas que giran despacio */
+.art .orb{position:relative;width:min(190px,60%);aspect-ratio:1}
+.art .core{position:absolute;inset:22%;border-radius:50%;background:#ffffff12;border:1px solid #ffffff30;display:grid;place-items:center;color:var(--mint);box-shadow:0 0 0 12px #ffffff08,0 0 60px #7fd4f233;animation:breathe 5s ease-in-out infinite}
+.art .core svg.i{width:46%;height:46%;stroke-width:1.4}
+.art .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed #7fd4f266;animation:spin 40s linear infinite}
+.art .sat{position:absolute;width:38px;height:38px;margin:-19px;border-radius:50%;background:#fff;color:var(--pet);display:grid;place-items:center;box-shadow:0 8px 18px -6px #0006;animation:spin 40s linear infinite reverse}
+.art .sat svg.i{width:19px;height:19px;stroke-width:2}
+.art .s0{left:50%;top:0}.art .s1{left:6.7%;top:75%}.art .s2{left:93.3%;top:75%}
+@keyframes breathe{50%{box-shadow:0 0 0 18px #ffffff06,0 0 80px #7fd4f244}}
+.detail.swap .art .core svg.i *{animation:redraw 1.4s .2s var(--ease) both}
+body.still .art .ring,body.still .art .sat,body.still .art .core,body.away .art .ring,body.away .art .sat,body.away .art .core{animation-play-state:paused}
+/* botón "Agendar cita" de arriba: más llamativo */
+.top .cta1{font:700 15.5px Bricolage,sans-serif;letter-spacing:-.01em;background:linear-gradient(180deg,#e04652,#c9323e);border:0;box-shadow:0 10px 22px -8px #d43a4599,inset 0 1px 0 #ffffff40;overflow:hidden;padding:0 20px 0 22px}
+.top .cta1::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#ffffff45 50%,transparent 65%);transform:translateX(-120%);animation:shine 4s 2s ease-in-out infinite;pointer-events:none}
+.top .cta1:hover{background:linear-gradient(180deg,#d43a45,#b92f39)}
+@media(max-width:900px){.top .cta1{font-size:15px;padding:0 10px 0 16px;gap:8px}.top .cta1 .k{display:grid;width:28px;height:28px;margin-right:-4px}}
+body.still .top .cta1::after,body.away .top .cta1::after{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.check svg{stroke-dashoffset:0}}
 </style>
 </head>
@@ -611,6 +637,7 @@ body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away 
       <div class="collage a" style="--i:1" aria-hidden="true">
         <svg class="ring" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid meet"><path class="b" pathLength="1" d="M14.2 9.5c-3.4 0-5.7 2.6-5.7 6.4 0 3.3 1.4 5.2 2.1 7.8.9 3.2 1.3 8.6 3.8 8.6 2.2 0 2.2-4 3.2-6.4.5-1.3 1.4-1.9 2.4-1.9s1.9.6 2.4 1.9c1 2.4 1 6.4 3.2 6.4 2.5 0 2.9-5.4 3.8-8.6.7-2.6 2.1-4.5 2.1-7.8 0-3.8-2.3-6.4-5.7-6.4-2.5 0-3.6 1.3-5.8 1.3s-3.3-1.3-5.8-1.3Z"/><path class="s" pathLength="1" d="M20 22.4s-4.4-2.5-4.4-5.5a2.4 2.4 0 0 1 4.4-1.3 2.4 2.4 0 0 1 4.4 1.3c0 3-4.4 5.5-4.4 5.5Z"/></svg>
         <div class="ph1"><img src="img/dent-paciente.webp" width="1100" height="733" alt=""></div>
+        <div class="docb"><img src="img/simon-av.webp" width="420" height="420" alt=""><span><b>Dr. Simón Rodríguez</b>Odontólogo</span></div>
         <div class="ph2"><img src="img/rossanna-p.webp" width="480" height="640" alt=""><span class="cap">MSc. Rossanna Centeno</span></div>
         
         
@@ -701,8 +728,8 @@ body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away 
   </section>
   <a class="wa-float" id="waFloat" href="#" aria-label="Escribir por WhatsApp"><span class="bd1" aria-hidden="true">1</span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.7 5.8 5.2c2.2.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.6-.4Z"/></svg></a>
   <div class="fabs">
-    <div class="fab conf"><span class="lbl" id="confLbl"><b>Atención confidencial</b>Tu historia, en buenas manos</span><button type="button" class="fb" id="fabConf" aria-expanded="false" aria-controls="confLbl" aria-label="Atención confidencial"><span data-ic="shield"></span></button></div>
-    <div class="fab cita"><span class="lbl" aria-hidden="true"><b>Agenda en línea</b>Día y hora en 1 minuto</span><button type="button" class="fb" data-go="agendar" aria-label="Agenda en línea: elige día y hora en 1 minuto"><span data-ic="cal"></span></button></div>
+    <div class="fab conf" role="note"><span class="lbl"><b>Atención confidencial</b>Tu historia, en buenas manos</span><span class="fb" aria-hidden="true"><span data-ic="shield"></span></span></div>
+    <button type="button" class="fab cita" data-go="agendar"><span class="lbl"><b>Agenda en línea</b>Día y hora en 1 minuto</span><span class="fb" aria-hidden="true"><span data-ic="cal"></span></span></button>
   </div>
   <div class="rate-pill" id="ratePill" hidden><span class="rt" id="rpTxt">Puntúanos</span><span class="stars pst" role="group" aria-label="Califícanos del 1 al 5"><button type="button" class="st" data-r="1" aria-label="Calificar con 1 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="2" aria-label="Calificar con 2 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="3" aria-label="Calificar con 3 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="4" aria-label="Calificar con 4 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="5" aria-label="Calificar con 5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button></span></div>
   <div class="wa-tip typing" id="waTip" hidden>
@@ -779,7 +806,7 @@ const SVC=[
  {id:'add',area:'Bienestar emocional',ic:'path',name:'Atención en adicciones',short:'Consumo, recaídas y familia',desc:'Acompañamiento confidencial para dejar el consumo, y apoyo para las familias que lo viven.',items:['Alcohol y otras sustancias','Juego y pantallas','Prevención de recaídas','Orientación a la familia'],for:'Adolescentes y adultos',mode:'Presencial o en línea',dur:'60 min'}
 ];
 
-const SCN={"tcc": "<svg class=\"scn\" viewBox=\"0 0 200 120\" aria-hidden=\"true\"><path d=\"M10 108h180\"/> <path d=\"M28 80h28M30 80V52M34 80v28M52 80v28\"/><circle class=\"hd\" cx=\"46\" cy=\"34\" r=\"7\"/><path d=\"M46 42c-6 0-9 6-9 14v24h20l3 28\"/><path d=\"M43 58l12 7\"/><rect x=\"54\" y=\"60\" width=\"10\" height=\"12\" rx=\"2\"/> <path d=\"M144 80h28M170 80V52M166 80v28M148 80v28\"/><g class=\"nod\"><circle class=\"hd\" cx=\"154\" cy=\"34\" r=\"7\"/></g><path d=\"M154 42c6 0 9 6 9 14v24h-20l-3 28\"/><path d=\"M157 60l-11 7\"/> <g class=\"b1\"><path d=\"M64 12h26a6 6 0 0 1 6 6v6a6 6 0 0 1-6 6H72l-6 6v-6h-2a6 6 0 0 1-6-6v-6a6 6 0 0 1 6-6Z\"/><path d=\"M68 21h.01M77 21h.01M86 21h.01\" stroke-width=\"3.4\"/></g> <g class=\"b2\"><path d=\"M110 8h26a6 6 0 0 1 6 6v6a6 6 0 0 1-6 6h-2v6l-6-6h-18a6 6 0 0 1-6-6v-6a6 6 0 0 1 6-6Z\"/><path d=\"M114 17h16\"/></g> <path class=\"rise\" d=\"M100 76s-6-3.6-6-8a3.4 3.4 0 0 1 6-2 3.4 3.4 0 0 1 6 2c0 4.4-6 8-6 8Z\"/></svg>", "odo": "<svg class=\"scn\" viewBox=\"0 0 200 120\" aria-hidden=\"true\"><path d=\"M10 108h180\"/><path d=\"M78 108h44M100 108V90\"/> <path d=\"M44 72l78 14 34-10\"/><circle class=\"hd\" cx=\"52\" cy=\"62\" r=\"7\"/><path class=\"bd\" d=\"M60 70l58 10 30-8\"/> <path d=\"M162 10c-22 0-36 8-42 24\"/><path d=\"M108 36h22l-4 7h-14z\"/> <g class=\"ray\"><path d=\"M112 48l-6 10M119 48v12M126 48l6 10\"/></g> <circle class=\"hd\" cx=\"28\" cy=\"28\" r=\"7\"/><path class=\"bd\" d=\"M28 36v40M28 76l-6 32M28 76l6 32\"/> <g class=\"tool\"><path d=\"M28 48l16 12h8\"/><circle cx=\"55\" cy=\"60\" r=\"2.5\"/></g> <path class=\"spark\" d=\"M70 50l1.5 3.5 3.5 1.5-3.5 1.5L70 60l-1.5-3.5L65 55l3.5-1.5z\"/></svg>", "len": "<svg class=\"scn\" viewBox=\"0 0 200 120\" aria-hidden=\"true\"><path d=\"M10 108h180\"/><path d=\"M60 84h84M70 84v24M134 84v24\"/> <circle class=\"hd\" cx=\"150\" cy=\"38\" r=\"7\"/><path class=\"bd\" d=\"M150 46v38M150 62l-18 16\"/><path d=\"M150 84l-4 24M150 84l6 24\"/> <circle class=\"hd\" cx=\"48\" cy=\"54\" r=\"6\"/><path class=\"bd\" d=\"M48 61v24M48 70l14 10\"/><path d=\"M48 85l-4 23M48 85l5 23\"/> <rect x=\"92\" y=\"72\" width=\"22\" height=\"12\" rx=\"2\"/> <path class=\"w1\" d=\"M60 48q4 6 0 12\"/><path class=\"w2\" d=\"M66 44q6 10 0 20\"/><path class=\"w3\" d=\"M72 40q8 14 0 28\"/> <text class=\"l1\" x=\"86\" y=\"40\">a</text><text class=\"l2\" x=\"102\" y=\"30\">o</text><text class=\"l3\" x=\"118\" y=\"44\">m</text></svg>", "ocu": "<svg class=\"scn\" viewBox=\"0 0 200 120\" aria-hidden=\"true\"><path d=\"M10 108h180\"/><path d=\"M36 90h128M46 90v18M154 90v18\"/> <circle class=\"hd\" cx=\"54\" cy=\"54\" r=\"6\"/><path class=\"bd\" d=\"M54 61v28M54 72l26 6\"/> <circle class=\"hd\" cx=\"150\" cy=\"36\" r=\"7\"/><path class=\"bd\" d=\"M150 44v46M150 58l-24 16\"/><path d=\"M150 90l-4 18M150 90l6 18\"/> <rect x=\"88\" y=\"76\" width=\"18\" height=\"14\" rx=\"2\"/> <rect class=\"k1\" x=\"92\" y=\"62\" width=\"18\" height=\"14\" rx=\"2\"/> <rect class=\"k2\" x=\"90\" y=\"48\" width=\"18\" height=\"14\" rx=\"2\"/> <path class=\"spark\" d=\"M118 40l1.5 3.5 3.5 1.5-3.5 1.5L118 50l-1.5-3.5L113 45l3.5-1.5z\"/></svg>", "add": "<svg class=\"scn\" viewBox=\"0 0 200 120\" aria-hidden=\"true\"><path d=\"M96 66h94\"/><g class=\"sun\"><circle cx=\"164\" cy=\"60\" r=\"12\"/><path d=\"M164 40v-6M150 46l-4-4M178 46l4-4M184 60h6M138 60h6\"/></g> <path class=\"road\" d=\"M18 114c40-8 60-24 84-36s50-12 88-14\" stroke-dasharray=\"6 7\"/> <g class=\"walk\"><circle class=\"hd\" cx=\"70\" cy=\"50\" r=\"6\"/><path class=\"bd\" d=\"M70 57v24\"/><path class=\"lg1\" d=\"M70 81l-5 16\"/><path class=\"lg2\" d=\"M70 81l5 16\"/> <circle class=\"hd\" cx=\"92\" cy=\"46\" r=\"6\"/><path class=\"bd\" d=\"M92 53v24\"/><path class=\"lg2\" d=\"M92 77l-5 16\"/><path class=\"lg1\" d=\"M92 77l5 16\"/><path d=\"M73 64l16-6\"/></g></svg>"};
+const SAT={"tcc": ["chat", "users", "shield"], "odo": ["shield", "check", "family"], "len": ["chat", "family", "check"], "ocu": ["family", "check", "users"], "add": ["users", "shield", "chat"]};
 // ===== pantallas (opciones siempre arriba) =====
 const VIEWS=[['inicio','Inicio','home'],['servicios','Servicios','grid'],['equipo','Equipo','users'],['agendar','Agendar','cal'],['cotizar','Cotizar','calc'],['contacto','Contacto','chat']];
 $('tabs').insertAdjacentHTML('beforeend',VIEWS.map(([id,t,ic])=>`<button type="button" class="tab" data-go="${id}">${IC[ic]}<span>${t}</span></button>`).join(''));
@@ -797,14 +824,14 @@ addEventListener('hashchange',()=>go(location.hash.slice(1),false));
 addEventListener('resize',movePill);
 
 // ===== home tiles =====
-$('tiles').innerHTML=SVC.map((s,i)=>`<button type="button" class="tile${s.o?' o':''} a" style="--i:${i+4}" data-go="servicios" data-show="${s.id}"><span class="ic">${IC[s.ic]}</span><span class="tx"><b>${s.name}</b><span>${s.short}</span></span><span class="tsc">${SCN[s.id]}</span></button>`).join('');
+$('tiles').innerHTML=SVC.map((s,i)=>`<button type="button" class="tile${s.o?' o':''} a" style="--i:${i+4}" data-go="servicios" data-show="${s.id}"><span class="ic">${IC[s.ic]}</span><span class="tx"><b>${s.name}</b><span>${s.short}</span></span></button>`).join('');
 setTimeout(()=>document.body.classList.remove('intro'),2200);
 
 // ===== services =====
 function showSvc(id){const s=SVC.find(x=>x.id===id)||SVC[0];
   document.querySelectorAll('.sitem').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.s===s.id)));
   const d=$('detail');d.classList.remove('swap');void d.offsetWidth;d.classList.add('swap');
-  d.innerHTML=`<div class="dbg">${SCN[s.id]}</div><div class="dimg">${s.img?`<img src="img/${s.img}.webp" alt="">`:`<div class="art${s.o?' o':''}">${SCN[s.id]}</div>`}</div><span class="tag${s.o?' o':''}">${s.area}</span><h2 class="s3">${s.name}</h2><p class="lead2">${s.desc}</p><ul class="helps">${s.items.map(i=>`<li>${IC.check}${i}</li>`).join('')}</ul><div class="facts"><span>${IC.users}<b>Para:</b> ${s.for}</span><span>${IC.screen}<b>Modalidad:</b> ${s.mode}</span><span>${IC.clock}<b>Duración:</b> ${s.dur}</span>${s.pro?`<span>${IC.users}<b>Te atiende:</b> ${s.pro}</span>`:''}</div><div class="row"><button type="button" class="btn main" data-go="agendar" data-svc="${s.id}">Agendar ${s.name.toLowerCase()}<span class="k">${IC.cal}</span></button><button type="button" class="btn" data-go="cotizar">Ver precios</button></div>`;}
+  d.innerHTML=`<div class="dimg">${s.img?`<img src="img/${s.img}.webp" alt="">`:`<div class="art"><div class="orb"><span class="ring">${SAT[s.id].map((k,i)=>`<span class="sat s${i}">${IC[k]}</span>`).join('')}</span><span class="core">${IC[s.ic]}</span></div></div>`}</div><span class="tag${s.o?' o':''}">${s.area}</span><h2 class="s3">${s.name}</h2><p class="lead2">${s.desc}</p><ul class="helps">${s.items.map(i=>`<li>${IC.check}${i}</li>`).join('')}</ul><div class="facts"><span>${IC.users}<b>Para:</b> ${s.for}</span><span>${IC.screen}<b>Modalidad:</b> ${s.mode}</span><span>${IC.clock}<b>Duración:</b> ${s.dur}</span>${s.pro?`<span>${IC.users}<b>Te atiende:</b> ${s.pro}</span>`:''}</div><div class="row"><button type="button" class="btn main" data-go="agendar" data-svc="${s.id}">Agendar ${s.name.toLowerCase()}<span class="k">${IC.cal}</span></button><button type="button" class="btn" data-go="cotizar">Ver precios</button></div>`;}
 $('slist').innerHTML=SVC.map(s=>`<button type="button" class="sitem${s.o?' o':''}" role="tab" data-s="${s.id}" aria-selected="false"><span class="ic">${IC[s.ic]}</span><span><b>${s.name}</b><span>${s.short}</span></span>${IC.arrow}</button>`).join('');
 $('slist').addEventListener('click',e=>{const b=e.target.closest('.sitem');if(b)showSvc(b.dataset.s);});
 showSvc('tcc');
@@ -887,11 +914,6 @@ const openTip=()=>{tip.hidden=false;if(tip.classList.contains('typing'))setTimeo
 const hideTip=()=>{tip.hidden=true;try{sessionStorage.setItem('rsTip','1');}catch(e){}};
 $('waTipA').href=wa('Hola R,S, quisiera agendar una cita.');
 $('waTipX').addEventListener('click',hideTip);
-const fc=$('fabConf'),cw=fc.parentNode;
-fc.addEventListener('click',()=>{const on=!cw.classList.contains('shown');cw.classList.toggle('shown',on);fc.setAttribute('aria-expanded',String(on));if(on)setTimeout(()=>{cw.classList.remove('shown');fc.setAttribute('aria-expanded','false');},4000);});
-// la etiqueta "Agenda en línea" se asoma sola de vez en cuando
-const cita=document.querySelector('.fab.cita');const peek=()=>{if(document.hidden||document.body.classList.contains('still'))return;cita.classList.add('peek');setTimeout(()=>cita.classList.remove('peek'),3200);};
-setTimeout(peek,calm?800:3000);setInterval(peek,20000);
 const pill=$('ratePill');
 const syncPill=()=>{pill.hidden=!tip.hidden;};
 setTimeout(()=>{pill.hidden=!tip.hidden;},calm?0:2500);
