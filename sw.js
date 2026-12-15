@@ -1,8 +1,8 @@
 // R,S · caché para internet lento: la web abre al instante y sin conexión después de la primera visita.
-const V = 'rs-v3';
+const V = 'rs-v4';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png',
   'fonts/brico-600.woff2', 'fonts/brico-700.woff2', 'fonts/geist-400.woff2', 'fonts/geist-600.woff2',
-  'img/dent-paciente.webp', 'img/simon-av.webp', 'img/rossanna-av.webp', 'img/rossanna-p.webp'];
+  'img/simon-p.webp', 'img/simon-av.webp', 'img/rossanna-av.webp', 'img/rossanna-p.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== V).map(n => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
