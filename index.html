@@ -511,7 +511,7 @@ body.still .tab svg.i,body.away .tab svg.i{animation-play-state:paused!important
 .wa-tip .wbtn .go2 i{width:6px;height:6px;border-radius:50%;background:#fff;animation:dot 1s ease-in-out infinite}
 .wa-tip .wbtn .go2 i:nth-child(2){animation-delay:.15s}.wa-tip .wbtn .go2 i:nth-child(3){animation-delay:.3s}
 body.still .wa-tip .wbtn::after,body.away .wa-tip .wbtn::after,body.still .wa-tip .wbtn svg,body.away .wa-tip .wbtn svg{animation-play-state:paused}
-.ph1 img{object-position:35% 35%}.ph2 img{object-position:40% 40%}
+.ph1 img{object-position:38% 40%}.ph2 img{object-position:50% 15%}
 .ph1 .cap{position:absolute;right:12px;bottom:12px;padding:6px 12px;border-radius:12px;background:#0b3552d9;color:#fff;font-size:12.5px;font-weight:600}
 .ph2 .cap{position:absolute;left:8px;right:8px;bottom:8px;padding:5px 8px;border-radius:10px;background:#0b3552d9;color:#fff;font-size:11.5px;font-weight:600;text-align:center;line-height:1.25}
 /* Agendar: el rojo del corazón del logo, reservado para la acción principal */
@@ -568,7 +568,7 @@ button.chip:hover{transform:translateY(-2px)}
 .conf .fb svg.i{width:21px;height:21px}
 .fab .lbl{position:absolute;right:calc(100% + 10px);white-space:nowrap;padding:7px 12px;border-radius:12px;background:#fff;box-shadow:0 10px 24px -10px #0b355259;border:1px solid var(--line);font-size:12px;line-height:1.3;color:var(--ink2);opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .35s,transform .45s var(--ease)}
 .fab .lbl b{display:block;font:600 13px Geist,sans-serif;color:var(--ink)}
-.fab:hover .lbl,.fab.peek .lbl,.conf.open .lbl{opacity:1;transform:none}
+.fab:hover .lbl,.fab.peek .lbl,.conf.shown .lbl{opacity:1;transform:none}
 .wa-float{right:18px;bottom:calc(20px + env(safe-area-inset-bottom))}
 .rate-pill{right:86px;bottom:calc(24px + env(safe-area-inset-bottom))}
 .wa-tip{bottom:calc(22px + env(safe-area-inset-bottom))}
@@ -610,8 +610,8 @@ body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away 
       </div>
       <div class="collage a" style="--i:1" aria-hidden="true">
         <svg class="ring" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid meet"><path class="b" pathLength="1" d="M14.2 9.5c-3.4 0-5.7 2.6-5.7 6.4 0 3.3 1.4 5.2 2.1 7.8.9 3.2 1.3 8.6 3.8 8.6 2.2 0 2.2-4 3.2-6.4.5-1.3 1.4-1.9 2.4-1.9s1.9.6 2.4 1.9c1 2.4 1 6.4 3.2 6.4 2.5 0 2.9-5.4 3.8-8.6.7-2.6 2.1-4.5 2.1-7.8 0-3.8-2.3-6.4-5.7-6.4-2.5 0-3.6 1.3-5.8 1.3s-3.3-1.3-5.8-1.3Z"/><path class="s" pathLength="1" d="M20 22.4s-4.4-2.5-4.4-5.5a2.4 2.4 0 0 1 4.4-1.3 2.4 2.4 0 0 1 4.4 1.3c0 3-4.4 5.5-4.4 5.5Z"/></svg>
-        <div class="ph1"><img src="img/pareja.webp" width="708" height="708" alt=""><span class="cap">Rossanna Centeno y Dr. Simón Rodríguez</span></div>
-        <div class="ph2"><img src="img/dent-paciente.webp" width="1100" height="733" alt=""></div>
+        <div class="ph1"><img src="img/dent-paciente.webp" width="1100" height="733" alt=""></div>
+        <div class="ph2"><img src="img/rossanna-p.webp" width="480" height="640" alt=""><span class="cap">MSc. Rossanna Centeno</span></div>
         
         
       </div>
@@ -628,7 +628,7 @@ body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away 
   </section>
 
   <section class="view" id="v-equipo" aria-labelledby="t-eq">
-    <div class="vhead"><h1 id="t-eq" class="a">Quiénes somos</h1><p class="mut a" style="--i:1">Rossanna y Simón son esposos: una terapeuta y un odontólogo que unieron su trabajo para cuidarte por dentro y por fuera, en Carúpano.</p></div>
+    <div class="vhead"><h1 id="t-eq" class="a">Quiénes somos</h1><p class="mut a" style="--i:1">Especialistas en salud bucal y bienestar emocional que te atienden en un mismo lugar, en Carúpano.</p></div>
     <div class="team">
       <article class="pro a" style="--i:2">
         <div class="av o"><svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="47"/></svg><img class="ph" src="img/simon-av.webp" width="420" height="420" alt="Dr. Simón Rodríguez"><span class="badge" data-ic="tooth"></span></div>
@@ -888,7 +888,7 @@ const hideTip=()=>{tip.hidden=true;try{sessionStorage.setItem('rsTip','1');}catc
 $('waTipA').href=wa('Hola R,S, quisiera agendar una cita.');
 $('waTipX').addEventListener('click',hideTip);
 const fc=$('fabConf'),cw=fc.parentNode;
-fc.addEventListener('click',()=>{const on=!cw.classList.contains('open');cw.classList.toggle('open',on);fc.setAttribute('aria-expanded',String(on));if(on)setTimeout(()=>{cw.classList.remove('open');fc.setAttribute('aria-expanded','false');},4000);});
+fc.addEventListener('click',()=>{const on=!cw.classList.contains('shown');cw.classList.toggle('shown',on);fc.setAttribute('aria-expanded',String(on));if(on)setTimeout(()=>{cw.classList.remove('shown');fc.setAttribute('aria-expanded','false');},4000);});
 // la etiqueta "Agenda en línea" se asoma sola de vez en cuando
 const cita=document.querySelector('.fab.cita');const peek=()=>{if(document.hidden||document.body.classList.contains('still'))return;cita.classList.add('peek');setTimeout(()=>cita.classList.remove('peek'),3200);};
 setTimeout(peek,calm?800:3000);setInterval(peek,20000);
