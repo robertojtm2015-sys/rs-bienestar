@@ -610,8 +610,8 @@ body.still .top .cta1::after,body.away .top .cta1::after{animation-play-state:pa
 /* Escríbenos: conversación animada de fondo */
 .cbox.msgs{position:relative;overflow:hidden;isolation:isolate}
 .cbox.msgs>*:not(.chatbg){position:relative;z-index:1}
-.chatbg{position:absolute;inset:auto 0 0 0;height:100%;z-index:0;pointer-events:none;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:18px;opacity:.16;mask-image:linear-gradient(transparent,#000 45%);-webkit-mask-image:linear-gradient(transparent,#000 45%)}
-.chatbg .bb{align-self:flex-start;max-width:75%;padding:8px 12px;border-radius:14px 14px 14px 4px;background:#fff;color:var(--pet);font-size:12.5px;font-weight:600;opacity:0;animation:bub2 12s var(--ease) infinite}
+.chatbg{position:relative;height:124px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:10px;border-radius:14px;background:#ffffff0f;border:1px solid #ffffff1a;pointer-events:none;mask-image:linear-gradient(transparent,#000 30%);-webkit-mask-image:linear-gradient(transparent,#000 30%)}
+.chatbg .bb{align-self:flex-start;max-width:80%;padding:6px 11px;font-size:12px;border-radius:14px 14px 14px 4px;background:#fff;color:var(--pet);font-size:12.5px;font-weight:600;opacity:0;animation:bub2 12s var(--ease) infinite}
 .chatbg .bb::before{content:attr(data-t)}
 .chatbg .me{align-self:flex-end;border-radius:14px 14px 4px 14px;background:var(--mint)}
 .chatbg .b1{animation-delay:0s}.chatbg .b2{animation-delay:2s}.chatbg .b3{animation-delay:4s}.chatbg .typ{animation-delay:6s;display:flex;gap:4px;padding:10px 12px}
@@ -629,6 +629,17 @@ body.still .chatbg *,body.away .chatbg *,body.still .cbox.msgs .hd .ic,body.away
 .ph1 img{object-position:50% 18%}.ph2 img{object-position:50% 10%}
 @media(max-width:980px){.collage{height:auto;aspect-ratio:1.15/1;width:100%;justify-self:stretch}}
 @media(max-width:620px){.collage{gap:10px}.ph1,.ph2{border-radius:22px}.ph1 .cap,.ph2 .cap{left:6px;right:6px;bottom:6px;font-size:10.5px;padding:5px 6px}.ph1 .cap b,.ph2 .cap b{font-size:12px}}
+.qtabs{display:flex;width:100%;max-width:440px}
+.qtab{flex:1;justify-content:center;text-align:center;white-space:nowrap}
+@media(max-width:420px){.qtab{font-size:13px;padding:8px 6px;gap:5px}.qtab svg.i{width:16px;height:16px}}
+/* logo: el corazón y el diente siguen abrazándose */
+.mark .h{animation:beatloop 3.6s 2.2s ease-in-out infinite}
+.mark .t{animation:hugloop 3.6s 2.2s ease-in-out infinite}
+.intro .mark .h{animation:hpop .9s .2s var(--ease) both,beatloop 3.6s 2.2s ease-in-out infinite}
+.intro .mark .t{animation:tin .9s .45s var(--ease) both,hugloop 3.6s 2.2s ease-in-out infinite}
+@keyframes beatloop{0%,55%,100%{transform:none}62%{transform:scale(1.12)}70%{transform:scale(.98)}78%{transform:scale(1.08)}86%{transform:none}}
+@keyframes hugloop{0%,55%,100%{transform:none}66%{transform:translateX(-5%) rotate(-5deg)}82%{transform:translateX(-3%) rotate(-3deg)}}
+body.still .mark .h,body.still .mark .t,body.away .mark .h,body.away .mark .t{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.check svg{stroke-dashoffset:0}}
 </style>
 </head>
@@ -726,7 +737,7 @@ body.still .chatbg *,body.away .chatbg *,body.still .cbox.msgs .hd .ic,body.away
   <section class="view" id="v-contacto" aria-labelledby="t-c">
     <div class="vhead"><h1 id="t-c" class="a">Estamos para escucharte</h1><p class="mut a" style="--i:1">Escríbenos, visítanos o agenda directo. Estamos en el centro de Carúpano.</p></div>
     <div class="cgrid">
-      <div class="cbox dark a msgs" style="--i:2"><div class="chatbg" aria-hidden="true"><span class="bb b1" data-t="¡Hola! ¿Tienen cita el sábado?"></span><span class="bb me b2" data-t="Sí, a las 9:00 a.m. ¿Te la agendo?"></span><span class="bb b3" data-t="¡Perfecto, gracias!"></span><span class="bb me typ"><i></i><i></i><i></i></span></div><div class="hd"><span class="ic" data-ic="chat"></span><h2 class="s3">Escríbenos</h2></div><div class="kv"><div><b>Teléfono</b><a href="tel:+582943312045">0294&#8209;331&nbsp;2045</a></div><div><b>Instagram</b><a href="https://www.instagram.com/centrobienestarr.s/" rel="noopener">@centrobienestarr.s</a></div><div><b>TikTok</b><span>Centro Bienestar R.S.C.A.</span></div><div><b>WhatsApp</b><span>por confirmar</span></div></div><a class="btn" id="waTop" href="#">Abrir WhatsApp</a></div>
+      <div class="cbox dark a msgs" style="--i:2"><div class="hd"><span class="ic" data-ic="chat"></span><h2 class="s3">Escríbenos</h2></div><div class="chatbg" aria-hidden="true"><span class="bb b1" data-t="¡Hola! ¿Tienen cita el sábado?"></span><span class="bb me b2" data-t="Sí, a las 9:00 a.m. ¿Te la agendo?"></span><span class="bb b3" data-t="¡Perfecto, gracias!"></span><span class="bb me typ"><i></i><i></i><i></i></span></div><div class="kv"><div><b>Teléfono</b><a href="tel:+582943312045">0294&#8209;331&nbsp;2045</a></div><div><b>Instagram</b><a href="https://www.instagram.com/centrobienestarr.s/" rel="noopener">@centrobienestarr.s</a></div><div><b>TikTok</b><span>Centro Bienestar R.S.C.A.</span></div><div><b>WhatsApp</b><span>por confirmar</span></div></div><a class="btn" id="waTop" href="#">Abrir WhatsApp</a></div>
       <div class="cbox a" style="--i:3"><div class="hd"><span class="ic" data-ic="clock"></span><h2 class="s3">Horario</h2></div><div class="kv"><div><b>Lunes a viernes</b><span>7:00 a.m. – 5:00 p.m.</span></div><div><b>Sábados</b><span>7:00 a.m. – 12:00 m., con cita previa</span></div><div><b>Domingos y feriados</b><span>Cerrado</span></div></div><p class="open" id="openNow"></p></div>
       <div class="cbox a" style="--i:4"><div class="hd"><span class="ic" data-ic="pin"></span><h2 class="s3">Visítanos</h2></div><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+de+bienestar+emocional+y+salud+bucal+Calle+Independencia+Car%C3%BApano" rel="noopener" aria-label="Abrir la ubicación en Google Maps"><svg viewBox="0 0 300 150" aria-hidden="true">
 <rect width="300" height="150" fill="#e6eef4"/>
