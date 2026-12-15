@@ -511,7 +511,8 @@ body.still .tab svg.i,body.away .tab svg.i{animation-play-state:paused!important
 .wa-tip .wbtn .go2 i{width:6px;height:6px;border-radius:50%;background:#fff;animation:dot 1s ease-in-out infinite}
 .wa-tip .wbtn .go2 i:nth-child(2){animation-delay:.15s}.wa-tip .wbtn .go2 i:nth-child(3){animation-delay:.3s}
 body.still .wa-tip .wbtn::after,body.away .wa-tip .wbtn::after,body.still .wa-tip .wbtn svg,body.away .wa-tip .wbtn svg{animation-play-state:paused}
-.ph1 img{object-position:38% 40%}
+.ph1 img{object-position:35% 35%}.ph2 img{object-position:40% 40%}
+.ph1 .cap{position:absolute;right:12px;bottom:12px;padding:6px 12px;border-radius:12px;background:#0b3552d9;color:#fff;font-size:12.5px;font-weight:600}
 .ph2 .cap{position:absolute;left:8px;right:8px;bottom:8px;padding:5px 8px;border-radius:10px;background:#0b3552d9;color:#fff;font-size:11.5px;font-weight:600;text-align:center;line-height:1.25}
 /* Agendar: el rojo del corazón del logo, reservado para la acción principal */
 .btn.main[data-go=agendar]{--cita:#d43a45;background:var(--cita);border-color:var(--cita);color:#fff;position:relative}
@@ -554,31 +555,31 @@ button.chip:hover{transform:translateY(-2px)}
 .rate-pill.voted{background:#fff3c4}
 @media(max-width:620px){.rate-pill{right:72px;bottom:calc(22px + env(safe-area-inset-bottom));padding:4px 4px 4px 12px;font-size:13px;gap:2px}.rate-pill .st{width:30px;height:30px}.rate-pill .st svg{width:22px;height:22px}}
 @media(max-width:360px){.rate-pill .rt{display:none}}
-/* barra fija de abajo: agenda + confidencialidad; WhatsApp y puntuación encima */
-.dock{position:fixed;right:18px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:24;display:flex;gap:8px;animation:pop2 .7s .6s var(--ease) both}
-.dk{display:flex;align-items:center;gap:9px;padding:7px 14px 7px 7px;border-radius:16px;background:#fffffff2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);box-shadow:0 12px 28px -12px #0b355259;font:inherit;color:var(--ink2);text-align:left;line-height:1.25}
-.dk b{display:block;font:600 13.5px Geist,sans-serif;color:var(--ink)}
-.dk small{font-size:11.5px}
-.dk .d{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--mintS);color:var(--mintD);flex:none}
-.dk .d svg.i{width:18px;height:18px}
-.dk.c .d{background:var(--sky);color:var(--skyD)}
-button.dk{cursor:pointer;transition:transform .4s var(--ease),border-color .3s}
-button.dk:hover{transform:translateY(-2px);border-color:#d43a45}
-button.dk .d{background:#d43a45;color:#fff}
-.wa-float{bottom:calc(78px + env(safe-area-inset-bottom))}
-.rate-pill{bottom:calc(82px + env(safe-area-inset-bottom))}
-.wa-tip{bottom:calc(140px + env(safe-area-inset-bottom))}
+/* burbujas en la esquina: confidencialidad, agenda (vibra) y WhatsApp debajo */
+.fabs{position:fixed;right:22px;bottom:calc(88px + env(safe-area-inset-bottom));z-index:25;display:grid;gap:12px;justify-items:end}
+.fab{position:relative;display:flex;align-items:center}
+.fb{width:48px;height:48px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 26px -8px #0b355266;transition:transform .35s var(--ease);position:relative;isolation:isolate}
+.fb:hover{transform:scale(1.08)}
+.fb svg.i{width:24px;height:24px}
+.cita .fb{background:#d43a45;color:#fff;animation:vib 3.4s 1.5s ease-in-out infinite}
+.cita .fb::before{content:"";position:absolute;inset:0;border-radius:50%;background:#d43a45;z-index:-1;animation:waPulse 3.4s 1.5s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes vib{0%,78%,100%{transform:none}80%{transform:rotate(-12deg) scale(1.06)}83%{transform:rotate(11deg) scale(1.06)}86%{transform:rotate(-8deg)}89%{transform:rotate(6deg)}92%{transform:none}}
+.conf .fb{width:42px;height:42px;background:#fff;color:var(--skyD);border:1px solid var(--line)}
+.conf .fb svg.i{width:21px;height:21px}
+.fab .lbl{position:absolute;right:calc(100% + 10px);white-space:nowrap;padding:7px 12px;border-radius:12px;background:#fff;box-shadow:0 10px 24px -10px #0b355259;border:1px solid var(--line);font-size:12px;line-height:1.3;color:var(--ink2);opacity:0;transform:translateX(8px);pointer-events:none;transition:opacity .35s,transform .45s var(--ease)}
+.fab .lbl b{display:block;font:600 13px Geist,sans-serif;color:var(--ink)}
+.fab:hover .lbl,.fab.peek .lbl,.conf.open .lbl{opacity:1;transform:none}
+.wa-float{right:18px;bottom:calc(20px + env(safe-area-inset-bottom))}
+.rate-pill{right:86px;bottom:calc(24px + env(safe-area-inset-bottom))}
+.wa-tip{bottom:calc(22px + env(safe-area-inset-bottom))}
 .rate-pill .stars{gap:0}
+body.still .cita .fb,body.away .cita .fb,body.still .cita .fb::before,body.away .cita .fb::before{animation-play-state:paused}
 @media(max-width:620px){
- .dock{left:0;right:0;bottom:0;gap:0;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:#fffffff5;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -8px 24px -16px #0b355240}
- .dk{flex:1;min-width:0;border:0;box-shadow:none;background:none;padding:4px 6px;gap:7px;backdrop-filter:none}
- .dk b{font-size:12.5px}.dk small{font-size:10.5px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
- .dk .d{width:30px;height:30px;border-radius:9px}
- .dk.c{border-left:1px solid var(--line);border-radius:0}
- .wa-float{bottom:calc(70px + env(safe-area-inset-bottom))}
- .rate-pill{bottom:calc(74px + env(safe-area-inset-bottom))}
- .wa-tip{bottom:calc(132px + env(safe-area-inset-bottom))}
- body{padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+ .fabs{right:17px;bottom:calc(80px + env(safe-area-inset-bottom));gap:10px}
+ .fb{width:46px;height:46px}.conf .fb{width:40px;height:40px}
+ .wa-float{right:14px;bottom:calc(16px + env(safe-area-inset-bottom))}
+ .rate-pill{right:74px;bottom:calc(19px + env(safe-area-inset-bottom))}
+ .wa-tip{bottom:calc(196px + env(safe-area-inset-bottom))}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.check svg{stroke-dashoffset:0}}
 </style>
@@ -609,8 +610,8 @@ button.dk .d{background:#d43a45;color:#fff}
       </div>
       <div class="collage a" style="--i:1" aria-hidden="true">
         <svg class="ring" viewBox="0 0 40 40" preserveAspectRatio="xMidYMid meet"><path class="b" pathLength="1" d="M14.2 9.5c-3.4 0-5.7 2.6-5.7 6.4 0 3.3 1.4 5.2 2.1 7.8.9 3.2 1.3 8.6 3.8 8.6 2.2 0 2.2-4 3.2-6.4.5-1.3 1.4-1.9 2.4-1.9s1.9.6 2.4 1.9c1 2.4 1 6.4 3.2 6.4 2.5 0 2.9-5.4 3.8-8.6.7-2.6 2.1-4.5 2.1-7.8 0-3.8-2.3-6.4-5.7-6.4-2.5 0-3.6 1.3-5.8 1.3s-3.3-1.3-5.8-1.3Z"/><path class="s" pathLength="1" d="M20 22.4s-4.4-2.5-4.4-5.5a2.4 2.4 0 0 1 4.4-1.3 2.4 2.4 0 0 1 4.4 1.3c0 3-4.4 5.5-4.4 5.5Z"/></svg>
-        <div class="ph1"><img src="img/dent-paciente.webp" width="1100" height="733" alt=""></div>
-        <div class="ph2"><img src="img/rossanna-hd.webp" width="420" height="420" alt=""><span class="cap">MSc. Rossanna Centeno</span></div>
+        <div class="ph1"><img src="img/pareja.webp" width="708" height="708" alt=""><span class="cap">Rossanna Centeno y Dr. Simón Rodríguez</span></div>
+        <div class="ph2"><img src="img/dent-paciente.webp" width="1100" height="733" alt=""></div>
         
         
       </div>
@@ -627,15 +628,15 @@ button.dk .d{background:#d43a45;color:#fff}
   </section>
 
   <section class="view" id="v-equipo" aria-labelledby="t-eq">
-    <div class="vhead"><h1 id="t-eq" class="a">Quiénes somos</h1><p class="mut a" style="--i:1">Un equipo que cuida tu salud emocional y tu salud bucal en un mismo lugar, en Carúpano.</p></div>
+    <div class="vhead"><h1 id="t-eq" class="a">Quiénes somos</h1><p class="mut a" style="--i:1">Rossanna y Simón son esposos: una terapeuta y un odontólogo que unieron su trabajo para cuidarte por dentro y por fuera, en Carúpano.</p></div>
     <div class="team">
       <article class="pro a" style="--i:2">
-        <div class="av o"><svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="47"/></svg><span class="ini" aria-hidden="true">SR</span><span class="badge" data-ic="tooth"></span></div>
+        <div class="av o"><svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="47"/></svg><img class="ph" src="img/simon-av.webp" width="420" height="420" alt="Dr. Simón Rodríguez"><span class="badge" data-ic="tooth"></span></div>
         <div class="pinfo"><span class="tag o">Salud bucal</span><h2>Dr. Simón Rodríguez</h2><p class="role">Odontólogo</p><p class="mut">Prevención, tratamientos y odontología para niños y adultos, con calma y explicándote cada paso.</p>
         <div class="row"><button type="button" class="btn main" data-go="agendar" data-svc="odo">Agendar con el Dr. Simón<span class="k" data-ic="cal"></span></button><a class="btn" href="https://www.instagram.com/odontosimon/" rel="noopener">@odontosimon</a></div></div>
       </article>
       <article class="pro a" style="--i:3">
-        <div class="av"><svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="47"/></svg><img class="ph" src="img/rossanna-hd.webp" width="420" height="420" alt="MSc. Rossanna Centeno"><span class="badge" data-ic="mind"></span></div>
+        <div class="av"><svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle pathLength="1" cx="50" cy="50" r="47"/></svg><img class="ph" src="img/rossanna-av.webp" width="420" height="420" alt="MSc. Rossanna Centeno"><span class="badge" data-ic="mind"></span></div>
         <div class="pinfo"><span class="tag">Bienestar emocional</span><h2>MSc. Rossanna Centeno</h2><p class="role">Terapeuta cognitivo-conductual y conferencista</p><p class="mut">Terapia cognitivo-conductual para adolescentes y adultos. Trabaja en la prevención del abuso sexual infantil y da charlas como «Vino, Vida y Emociones».</p>
         <div class="row"><button type="button" class="btn main" data-go="agendar" data-svc="tcc">Agendar con Rossanna<span class="k" data-ic="cal"></span></button><a class="btn" href="https://www.instagram.com/rossannacenteno/" rel="noopener">@rossannacenteno</a></div></div>
       </article>
@@ -699,9 +700,9 @@ button.dk .d{background:#d43a45;color:#fff}
     </div>
   </section>
   <a class="wa-float" id="waFloat" href="#" aria-label="Escribir por WhatsApp"><span class="bd1" aria-hidden="true">1</span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.8 1.2 3.2 1.4 3.4 2.4 3.7 5.8 5.2c2.2.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.2-.6-.4Z"/></svg></a>
-  <div class="dock" id="dock">
-    <button type="button" class="dk" data-go="agendar"><span class="d" data-ic="cal"></span><span><b>Agenda en línea</b><small>Día y hora en 1 minuto</small></span></button>
-    <div class="dk c"><span class="d" data-ic="shield"></span><span><b>Atención confidencial</b><small>Tu historia, en buenas manos</small></span></div>
+  <div class="fabs">
+    <div class="fab conf"><span class="lbl" id="confLbl"><b>Atención confidencial</b>Tu historia, en buenas manos</span><button type="button" class="fb" id="fabConf" aria-expanded="false" aria-controls="confLbl" aria-label="Atención confidencial"><span data-ic="shield"></span></button></div>
+    <div class="fab cita"><span class="lbl" aria-hidden="true"><b>Agenda en línea</b>Día y hora en 1 minuto</span><button type="button" class="fb" data-go="agendar" aria-label="Agenda en línea: elige día y hora en 1 minuto"><span data-ic="cal"></span></button></div>
   </div>
   <div class="rate-pill" id="ratePill" hidden><span class="rt" id="rpTxt">Puntúanos</span><span class="stars pst" role="group" aria-label="Califícanos del 1 al 5"><button type="button" class="st" data-r="1" aria-label="Calificar con 1 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="2" aria-label="Calificar con 2 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="3" aria-label="Calificar con 3 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="4" aria-label="Calificar con 4 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button><button type="button" class="st" data-r="5" aria-label="Calificar con 5 de 5 estrellas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L12 17.4l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z"/></svg></button></span></div>
   <div class="wa-tip typing" id="waTip" hidden>
@@ -886,6 +887,11 @@ const openTip=()=>{tip.hidden=false;if(tip.classList.contains('typing'))setTimeo
 const hideTip=()=>{tip.hidden=true;try{sessionStorage.setItem('rsTip','1');}catch(e){}};
 $('waTipA').href=wa('Hola R,S, quisiera agendar una cita.');
 $('waTipX').addEventListener('click',hideTip);
+const fc=$('fabConf'),cw=fc.parentNode;
+fc.addEventListener('click',()=>{const on=!cw.classList.contains('open');cw.classList.toggle('open',on);fc.setAttribute('aria-expanded',String(on));if(on)setTimeout(()=>{cw.classList.remove('open');fc.setAttribute('aria-expanded','false');},4000);});
+// la etiqueta "Agenda en línea" se asoma sola de vez en cuando
+const cita=document.querySelector('.fab.cita');const peek=()=>{if(document.hidden||document.body.classList.contains('still'))return;cita.classList.add('peek');setTimeout(()=>cita.classList.remove('peek'),3200);};
+setTimeout(peek,calm?800:3000);setInterval(peek,20000);
 const pill=$('ratePill');
 const syncPill=()=>{pill.hidden=!tip.hidden;};
 setTimeout(()=>{pill.hidden=!tip.hidden;},calm?0:2500);
