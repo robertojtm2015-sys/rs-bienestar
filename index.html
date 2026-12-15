@@ -607,6 +607,19 @@ body.still .art .ring,body.still .art .sat,body.still .art .core,body.away .art 
 .top .cta1:hover{background:linear-gradient(180deg,#d43a45,#b92f39)}
 @media(max-width:900px){.top .cta1{font-size:15px;padding:0 10px 0 16px;gap:8px}.top .cta1 .k{display:grid;width:28px;height:28px;margin-right:-4px}}
 body.still .top .cta1::after,body.away .top .cta1::after{animation-play-state:paused}
+/* Escríbenos: conversación animada de fondo */
+.cbox.msgs{position:relative;overflow:hidden;isolation:isolate}
+.cbox.msgs>*:not(.chatbg){position:relative;z-index:1}
+.chatbg{position:absolute;inset:auto 0 0 0;height:100%;z-index:0;pointer-events:none;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:18px;opacity:.16;mask-image:linear-gradient(transparent,#000 45%);-webkit-mask-image:linear-gradient(transparent,#000 45%)}
+.chatbg .bb{align-self:flex-start;max-width:75%;padding:8px 12px;border-radius:14px 14px 14px 4px;background:#fff;color:var(--pet);font-size:12.5px;font-weight:600;opacity:0;animation:bub2 12s var(--ease) infinite}
+.chatbg .bb::before{content:attr(data-t)}
+.chatbg .me{align-self:flex-end;border-radius:14px 14px 4px 14px;background:var(--mint)}
+.chatbg .b1{animation-delay:0s}.chatbg .b2{animation-delay:2s}.chatbg .b3{animation-delay:4s}.chatbg .typ{animation-delay:6s;display:flex;gap:4px;padding:10px 12px}
+.chatbg .typ i{width:6px;height:6px;border-radius:50%;background:var(--pet);animation:dot 1s ease-in-out infinite}
+.chatbg .typ i:nth-child(2){animation-delay:.15s}.chatbg .typ i:nth-child(3){animation-delay:.3s}
+@keyframes bub2{0%{opacity:0;transform:translateY(14px) scale(.9)}6%,78%{opacity:1;transform:none}88%,100%{opacity:0;transform:translateY(-8px)}}
+.cbox.msgs .hd .ic{animation:waNudge 5s 2s ease-in-out infinite}
+body.still .chatbg *,body.away .chatbg *,body.still .cbox.msgs .hd .ic,body.away .cbox.msgs .hd .ic{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.check svg{stroke-dashoffset:0}}
 </style>
 </head>
@@ -705,7 +718,7 @@ body.still .top .cta1::after,body.away .top .cta1::after{animation-play-state:pa
   <section class="view" id="v-contacto" aria-labelledby="t-c">
     <div class="vhead"><h1 id="t-c" class="a">Estamos para escucharte</h1><p class="mut a" style="--i:1">Escríbenos, visítanos o agenda directo. Estamos en el centro de Carúpano.</p></div>
     <div class="cgrid">
-      <div class="cbox dark a" style="--i:2"><div class="hd"><span class="ic" data-ic="chat"></span><h2 class="s3">Escríbenos</h2></div><div class="kv"><div><b>Teléfono</b><a href="tel:+582943312045">0294&#8209;331&nbsp;2045</a></div><div><b>Instagram</b><a href="https://www.instagram.com/centrobienestarr.s/" rel="noopener">@centrobienestarr.s</a></div><div><b>TikTok</b><span>Centro Bienestar R.S.C.A.</span></div><div><b>WhatsApp</b><span>por confirmar</span></div></div><a class="btn" id="waTop" href="#">Abrir WhatsApp</a></div>
+      <div class="cbox dark a msgs" style="--i:2"><div class="chatbg" aria-hidden="true"><span class="bb b1" data-t="¡Hola! ¿Tienen cita el sábado?"></span><span class="bb me b2" data-t="Sí, a las 9:00 a.m. ¿Te la agendo?"></span><span class="bb b3" data-t="¡Perfecto, gracias!"></span><span class="bb me typ"><i></i><i></i><i></i></span></div><div class="hd"><span class="ic" data-ic="chat"></span><h2 class="s3">Escríbenos</h2></div><div class="kv"><div><b>Teléfono</b><a href="tel:+582943312045">0294&#8209;331&nbsp;2045</a></div><div><b>Instagram</b><a href="https://www.instagram.com/centrobienestarr.s/" rel="noopener">@centrobienestarr.s</a></div><div><b>TikTok</b><span>Centro Bienestar R.S.C.A.</span></div><div><b>WhatsApp</b><span>por confirmar</span></div></div><a class="btn" id="waTop" href="#">Abrir WhatsApp</a></div>
       <div class="cbox a" style="--i:3"><div class="hd"><span class="ic" data-ic="clock"></span><h2 class="s3">Horario</h2></div><div class="kv"><div><b>Lunes a viernes</b><span>7:00 a.m. – 5:00 p.m.</span></div><div><b>Sábados</b><span>7:00 a.m. – 12:00 m., con cita previa</span></div><div><b>Domingos y feriados</b><span>Cerrado</span></div></div><p class="open" id="openNow"></p></div>
       <div class="cbox a" style="--i:4"><div class="hd"><span class="ic" data-ic="pin"></span><h2 class="s3">Visítanos</h2></div><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Centro+de+bienestar+emocional+y+salud+bucal+Calle+Independencia+Car%C3%BApano" rel="noopener" aria-label="Abrir la ubicación en Google Maps"><svg viewBox="0 0 300 150" aria-hidden="true">
 <rect width="300" height="150" fill="#e6eef4"/>
