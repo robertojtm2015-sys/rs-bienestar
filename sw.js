@@ -1,5 +1,5 @@
 // R,S · caché para internet lento: la web abre al instante y sin conexión después de la primera visita.
-const V = 'rs-v4';
+const V = 'rs-v5';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png',
   'fonts/brico-600.woff2', 'fonts/brico-700.woff2', 'fonts/geist-400.woff2', 'fonts/geist-600.woff2',
   'img/simon-p.webp', 'img/simon-av.webp', 'img/rossanna-av.webp', 'img/rossanna-p.webp'];
