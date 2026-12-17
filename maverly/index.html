@@ -67,7 +67,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .show{position:relative;display:flex;flex-direction:column;overflow:hidden;padding-top:18px}
 .meta{display:flex;justify-content:space-between;gap:12px;color:var(--ink);position:relative;z-index:3}
 .meta .r{text-align:right}
-.stage{position:relative;height:clamp(380px,60vh,620px)}
+.stage{position:relative;height:clamp(440px,68vh,680px)}
 .mq{position:absolute;left:0;right:0;top:3%;overflow:hidden;pointer-events:none;user-select:none}
 .mq .tr{display:flex;width:max-content;animation:mq 40s linear infinite}
 .mq span::before{content:attr(data-t)}
@@ -84,7 +84,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .orbit .dot.on .c{fill:var(--ink)}
 .orbit .dot .ring{fill:none;stroke:var(--ink);stroke-width:1;opacity:0;transition:opacity .6s}
 .orbit .dot.on .ring{opacity:.3}
-.hero-img{position:absolute;left:50%;bottom:17%;height:80%;aspect-ratio:760/623;transform:translateX(-50%);z-index:2}
+.hero-img{position:absolute;left:50%;bottom:6%;height:96%;aspect-ratio:895/1120;transform:translateX(-50%);z-index:2}
 .hero-img img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 28px 26px rgba(0,0,0,.12));animation:rise 1.2s var(--ease) both .15s}
 .hero-img.bump img{animation:bump .9s var(--ease)}
 @keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
@@ -106,7 +106,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .tag i{display:block;width:34px;height:1px;background:rgba(200,235,255,.9)}
 .tag::before{content:'';width:7px;height:7px;border-radius:50%;background:#aee3ff;box-shadow:0 0 8px #aee3ff;order:0}
 .tag.r{flex-direction:row-reverse}
-.tag:nth-child(2){animation-delay:1.9s}.tag:nth-child(3){animation-delay:2.2s}.tag:nth-child(4){animation-delay:2.5s}
+.tag:nth-child(2){animation-delay:1.8s}.tag:nth-child(3){animation-delay:2s}.tag:nth-child(4){animation-delay:2.2s}.tag:nth-child(5){animation-delay:2.4s}
 @keyframes tg{0%,24%{opacity:0;transform:translateY(6px)}30%,58%{opacity:1;transform:none}64%,100%{opacity:0}}
 .side{position:absolute;bottom:24%;width:clamp(78px,12vw,160px);z-index:2;animation:fl 7s ease-in-out infinite}
 .side .sx{position:relative;width:100%;aspect-ratio:760/622}
@@ -125,9 +125,10 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 @keyframes sx{from{opacity:0;transform:translateY(50%)}to{opacity:1;transform:none}}
 @media (max-width:860px){
   .tag{font-size:9.5px;letter-spacing:.08em}.tag i{width:14px}.tag b{padding:3px 7px}
+  .tag.g4{right:auto!important;left:1%;top:33%!important;flex-direction:row}.tag.g6{right:auto!important;left:0;top:57%!important;flex-direction:row}.tag.g7{left:52%!important;top:83%!important}
   .show{padding-top:12px}
-  .stage{height:min(430px,100vw)}
-  .hero-img{height:72%;bottom:20%}
+  .stage{height:min(520px,124vw)}
+  .hero-img{height:92%;bottom:8%}
   .side{bottom:26%;width:min(74px,18vw)}
   .side.l{left:-2%}.side.r{right:-2%}
   .orbit{left:-2%;right:-2%;bottom:8%}
@@ -268,7 +269,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <div class="stage" id="stage">
       <div class="mq" id="mq" aria-hidden="true"><div class="tr" id="mqt"></div></div>
       <div class="orbit" aria-hidden="true"><svg viewBox="0 0 1000 300"><path class="back" d="M60 150A440 120 0 0 1 940 150"/><path class="front" d="M60 150A440 120 0 0 0 940 150"/><g id="dots"></g></svg></div>
-      <div class="hero-img" id="himg"><img src="img/mav-cut.webp" srcset="img/mav-cut-s.webp 480w, img/mav-cut.webp 760w" sizes="(min-width:860px) 560px, 80vw" width="760" height="623" alt="Maverly Tenías, técnica radióloga" fetchpriority="high"><div data-xr></div><span class="scan" aria-hidden="true"></span><div class="tags" aria-hidden="true"><span class="tag" style="left:69%;top:16%"><i></i><b data-i="b1">Cráneo</b></span><span class="tag r" style="right:72%;top:53%"><i></i><b data-i="b2">Mandíbula</b></span><span class="tag" style="left:61%;top:78%"><i></i><b data-i="b3">Columna cervical</b></span><span class="tag r" style="right:74%;top:86%"><i></i><b data-i="b4">Clavícula</b></span></div></div>
+      <div class="hero-img" id="himg"><img src="img/mav-cut.webp" srcset="img/mav-cut-s.webp 480w, img/mav-cut.webp 760w" sizes="(min-width:860px) 560px, 80vw" width="760" height="951" alt="Maverly Tenías, técnica radióloga" fetchpriority="high"><div data-xr></div><span class="scan" aria-hidden="true"></span><div class="tags" aria-hidden="true"><span class="tag" style="left:61%;top:17%"><i></i><b data-i="b1">Cráneo</b></span><span class="tag r g4" style="right:73%;top:40%"><i></i><b data-i="b4">Clavícula</b></span><span class="tag" style="left:63%;top:52%"><i></i><b data-i="b5">Costillas</b></span><span class="tag r g6" style="right:79%;top:62%"><i></i><b data-i="b6">Húmero</b></span><span class="tag g7" style="left:76%;top:73%"><i></i><b data-i="b7">Cúbito y radio</b></span></div></div>
       <button class="arr p" type="button" id="prev" aria-label="Anterior"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button class="arr n" type="button" id="next" aria-label="Siguiente"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
@@ -360,12 +361,15 @@ tree:'<path d="M12 21v-6M12 15c-4 0-7-2.5-7-6a7 7 0 0 1 14 0c0 3.5-3 6-7 6z"/><p
 };
 
 const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
-const BONES=`<svg viewBox="0 0 760 622" preserveAspectRatio="xMidYMax meet"><g class="bone"><path d="M395 66c-82 0-140 62-140 150 0 50 14 88 30 110l8 34c10 44 40 82 102 84 62-2 92-40 102-84l8-34c16-22 30-60 30-110 0-88-58-150-140-150z"/></g><g class="bone t"><ellipse cx="337" cy="226" rx="40" ry="31"/><ellipse cx="455" cy="226" rx="40" ry="31"/><path d="M396 262c-14 18-22 40-20 56h40c2-16-6-38-20-56z"/><path d="M286 290c14 6 40 6 58 2M506 290c-14 6-40 6-58 2"/><path d="M292 318c6 48 34 102 104 110 70-8 98-62 104-110"/><path d="M312 340c22 32 54 48 84 48s62-16 84-48"/></g><g class="bone f">${Array.from({length:8},(_,i)=>`<rect x="${352+i*12}" y="346" width="9" height="15" rx="3"/>`).join('')}${Array.from({length:8},(_,i)=>`<rect x="${354+i*11.5}" y="368" width="8.5" height="13" rx="3"/>`).join('')}</g><g class="bone">${Array.from({length:5},(_,i)=>`<rect x="${374-i}" y="${452+i*21}" width="${46+i*2}" height="15" rx="5"/>`).join('')}</g><g class="bone t"><path d="M396 560c-40-6-90 2-140-6-40-6-80 6-120 18"/><path d="M404 560c40-6 90 2 140-6 40-6 80 6 120 18"/><path d="M380 580c-70 0-150 14-210 42M420 580c70 0 150 14 210 42"/><path d="M378 602c-60 2-120 12-170 30M422 602c60 2 120 12 170 30"/><circle cx="92" cy="602" r="38"/><circle cx="668" cy="602" r="38"/></g></svg>`;
-const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="393" alt="">'+BONES+'</div>';
+const cap=(x1,y1,x2,y2,w)=>{const L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1)*180/Math.PI;return `<rect transform="translate(${x1} ${y1}) rotate(${a.toFixed(1)})" x="${-w/2}" y="${-w/2}" width="${(L+w).toFixed(1)}" height="${w}" rx="${w/2}"/>`;};
+const pair=(x1,y1,x2,y2,w,o)=>{const L=Math.hypot(x2-x1,y2-y1),nx=-(y2-y1)/L*o,ny=(x2-x1)/L*o;return cap(x1+nx,y1+ny,x2+nx,y2+ny,w)+cap(x1-nx,y1-ny,x2-nx,y2-ny,w*.8);};
+const ribs=Array.from({length:7},(_,k)=>{const y=488+k*33,s=1-k*.04;return `<path d="M440 ${y}c-60 -6 -${150*s} 12 -${178*s} ${62-k*2}"/><path d="M456 ${y}c60 -6 ${150*s} 12 ${178*s} ${62-k*2}"/>`;}).join('');
+const BONES=`<svg viewBox="0 0 895 1120" preserveAspectRatio="xMidYMax meet"><g class="bone t" opacity=".75">${ribs}${Array.from({length:15},(_,i)=>`<rect x="434" y="${468+i*19}" width="28" height="12" rx="4"/>`).join('')}</g><g class="bone"><path d="M448 150c-62 0-100 46-100 112 0 38 10 64 22 80l6 26c8 32 30 58 72 60 42-2 64-28 72-60l6-26c12-16 22-42 22-80 0-66-38-112-100-112z"/>${Array.from({length:4},(_,i)=>`<rect x="${431-i}" y="${403+i*14}" width="${34+i*2}" height="10" rx="4"/>`).join('')}<circle cx="208" cy="502" r="30"/><circle cx="688" cy="502" r="30"/>${cap(205,520,188,862,26)}${cap(690,520,712,852,26)}</g><g class="bone t"><ellipse cx="406" cy="252" rx="28" ry="22"/><ellipse cx="490" cy="252" rx="28" ry="22"/><path d="M448 276c-10 14-15 30-14 42h28c1-12-4-28-14-42z"/><path d="M370 300c4 40 30 92 78 96 48-4 74-56 78-96"/><path d="M448 462c-40-4-90 4-130-2-40-6-70 4-104 18"/><path d="M448 462c40-4 90 4 130-2 40-6 70 4 104 18"/></g><g class="bone">${pair(188,878,650,742,15,9)}${pair(712,866,302,798,15,9)}${[0,1,2,3].map(i=>cap(650,742-i*6,690-i*3,712-i*10,8)).join('')}${[0,1,2,3].map(i=>cap(302,790+i*9,272,786+i*11,9)).join('')}</g><g class="bone f">${Array.from({length:8},(_,i)=>`<rect x="${421+i*7}" y="340" width="5" height="10" rx="2"/>`).join('')}${Array.from({length:8},(_,i)=>`<rect x="${422+i*6.8}" y="353" width="4.6" height="9" rx="2"/>`).join('')}</g></svg>`;
+const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="600" alt="">'+BONES+'</div>';
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',b1:'Cráneo',b2:'Mandíbula',b3:'Columna cervical',b4:'Clavícula',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela → Alemania',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
 svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
@@ -378,7 +382,7 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',b1:'Schädel',b2:'Unterkiefer',b3:'Halswirbelsäule',b4:'Schlüsselbein',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
 svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
