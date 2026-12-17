@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maverly Tenías · Radiología: clases y asesorías online</title>
+<meta name="description" content="Técnica radióloga con experiencia en Venezuela y Alemania. Clases y asesorías online en español y alemán: Anerkennung, estudiantes de radiología y pacientes.">
+<meta name="theme-color" content="#0b1a24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b1a24'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%237fe3ff' stroke-width='3' stroke-dasharray='40 8'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23ffb627'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/unbounded/unbounded-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Unbounded';font-weight:500 700;font-display:swap;src:url(fonts/unbounded/unbounded-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:400;font-display:swap;src:url(fonts/hanken-grotesk/hanken-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:500 700;font-display:swap;src:url(fonts/hanken-grotesk/hanken-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:400 600;font-display:swap;src:url(fonts/fraunces/fraunces-latin-500-italic.woff2) format('woff2')}
+:root{--film:#0b1a24;--film2:#11283a;--film3:#1a3a52;--light:#eaf6fb;--glow:#7fe3ff;--glowD:#0b6f8f;--amber:#ffb627;--amberD:#8a5a00;--paper:#f3f7f9;--ink:#0b1a24;--ink2:#41545f;--line:#d5e2e9;--night:#1b1330;--night2:#2a1f4a;--gold:#f3cf7a;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+body{font:400 16.5px/1.55 'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--paper);font-kerning:normal;min-height:100vh}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.d{font-family:'Unbounded',system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.05}
+.f{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:500}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* barra borrador */
+.draft{background:#fff4d6;color:#5b3d00;font-size:13px;text-align:center;padding:6px 12px;line-height:1.35}
+
+/* cabecera */
+header{position:sticky;top:0;z-index:40;background:rgba(11,26,36,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(127,227,255,.14)}
+.hrow{display:flex;align-items:center;gap:12px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.mark{width:38px;height:38px;flex:none}
+.mark .r1{transform-origin:20px 20px;animation:spin 9s linear infinite}
+.bname{font-family:'Unbounded';font-weight:600;font-size:15px;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.bname small{display:block;font-family:'Hanken Grotesk';font-weight:500;font-size:11.5px;letter-spacing:0;color:var(--glow)}
+.hsp{flex:1}
+.lang{display:flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:2px;font-size:12.5px;font-weight:600}
+.lang button{padding:5px 9px;border-radius:999px;color:#cfe6ef}
+.lang button[aria-pressed=true]{background:#fff;color:var(--film)}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1a1100;font-weight:700;border-radius:999px;padding:10px 16px;text-decoration:none;font-size:14.5px;white-space:nowrap;position:relative;overflow:hidden;transition:transform .3s var(--ease)}
+.cta:hover{transform:translateY(-2px)}
+.cta::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:shine 4.5s var(--ease) infinite 1.5s}
+.cta svg{width:18px;height:18px}
+.ghost{display:inline-flex;align-items:center;gap:8px;border:1.5px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:600;font-size:14.5px}
+.tabs{position:relative;display:flex;gap:2px;padding:0 0 8px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{position:relative;z-index:1;flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px 12px;border-radius:999px;font-weight:600;font-size:14px;color:#cfe6ef;white-space:nowrap;transition:color .35s}
+.tab svg{width:17px;height:17px}
+.tab[aria-selected=true]{color:var(--film)}
+.pill{position:absolute;z-index:0;top:0;left:0;height:calc(100% - 8px);border-radius:999px;background:var(--glow);box-shadow:0 0 22px rgba(127,227,255,.45);transition:transform .5s var(--ease),width .5s var(--ease)}
+@media (min-width:900px){
+  .hrow{height:70px}
+  .hgrid{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px}
+  .hgrid .tabs{padding:0;justify-content:center}
+  .hgrid .tabs .tab{flex:0 0 auto}
+  .pill{height:100%}
+}
+@media (max-width:899px){.hgrid{display:block}.hgrid .tabs{margin-top:-4px}}
+@media (max-width:640px){.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:2px}.tab{flex-direction:column;gap:3px;padding:7px 2px 6px;font-size:11.5px;border-radius:14px}.tab svg{width:20px;height:20px}.pill{border-radius:14px}}
+@media (max-width:420px){.bname{font-size:13.5px}.cta.hcta span{display:none}.cta.hcta{padding:10px 12px}}
+
+/* vistas */
+main{min-height:70vh}
+.view{display:none}
+.view.on{display:block;animation:vin .7s var(--ease) both}
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* héroe: negatoscopio */
+.hero{position:relative;background:radial-gradient(120% 90% at 75% 30%,#173a52 0%,var(--film) 60%);color:#fff;overflow:hidden;padding:34px 0 46px}
+.hero::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(127,227,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(127,227,255,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(80% 80% at 70% 40%,#000,transparent)}
+.hgr{position:relative;display:grid;gap:30px;align-items:center}
+@media (min-width:900px){.hgr{grid-template-columns:1.1fr .9fr;gap:40px}.hero{padding:70px 0 80px}}
+.hero h1{font-size:clamp(30px,7.4vw,56px);text-wrap:balance}
+.hero h1 .f{color:var(--glow);font-size:1.04em;letter-spacing:-.01em}
+.hero p.lead{margin-top:14px;font-size:clamp(16px,4.2vw,19px);color:#cfe1ea;max-width:34em}
+.hbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.flags{display:flex;gap:10px;margin-top:20px;font-size:13.5px;color:#a9c6d3;flex-wrap:wrap}
+.flags>span{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(127,227,255,.22);border-radius:999px;padding:5px 11px}
+.flags i{width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px var(--glow)}
+.hero .stag>*{animation:up .9s var(--ease) both}
+.hero .stag>*:nth-child(2){animation-delay:.12s}.hero .stag>*:nth-child(3){animation-delay:.24s}.hero .stag>*:nth-child(4){animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* anillo de TAC alrededor de la foto */
+.gantry{position:relative;width:min(400px,86vw);aspect-ratio:1;margin-inline:auto;animation:up 1.1s var(--ease) both .2s}
+.gantry svg.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gantry .ra{transform-origin:200px 200px;animation:spin 14s linear infinite}
+.gantry .rb{transform-origin:200px 200px;animation:spin 22s linear infinite reverse}
+.photo{position:absolute;inset:13%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px rgba(127,227,255,.12),0 30px 60px rgba(0,0,0,.45)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo::after{content:'';position:absolute;left:0;right:0;top:-30%;height:28%;background:linear-gradient(180deg,transparent,rgba(127,227,255,.28) 45%,rgba(255,255,255,.55) 50%,rgba(127,227,255,.28) 55%,transparent);mix-blend-mode:screen;animation:scan 5.5s var(--ease) infinite 1s}
+@keyframes scan{0%{transform:translateY(0)}55%,100%{transform:translateY(480%)}}
+.chipx{position:absolute;display:flex;align-items:center;gap:6px;background:rgba(11,26,36,.86);border:1px solid rgba(127,227,255,.35);color:#e8f7fd;font-size:12.5px;font-weight:600;border-radius:999px;padding:6px 11px;white-space:nowrap;animation:bob 5s ease-in-out infinite}
+.chipx b{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 8px var(--amber)}
+.cx1{left:-2%;top:14%}.cx2{right:-4%;top:46%;animation-delay:-1.6s}.cx3{left:6%;bottom:4%;animation-delay:-3.2s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shine{0%,60%{transform:translateX(-120%)}80%,100%{transform:translateX(120%)}}
+
+/* secciones claras */
+.sec{padding:44px 0}
+.sec h2,.sec h1.h{font-size:clamp(24px,5.6vw,36px);text-wrap:balance}
+.sec .sub{color:var(--ink2);margin-top:8px;max-width:40em}
+.who{display:grid;gap:12px;margin-top:22px}
+@media (min-width:700px){.who{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.who{grid-template-columns:repeat(4,1fr)}}
+.wcard{text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;gap:14px;align-items:flex-start;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s;animation:up .8s var(--ease) both}
+.wcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,26,36,.12);border-color:var(--glowD)}
+.wcard .ic{flex:none;width:48px;height:48px;border-radius:14px;background:var(--film);color:var(--glow);display:grid;place-items:center}
+.wcard .ic svg{width:26px;height:26px}
+.wcard b{display:block;font-size:16.5px;line-height:1.25}
+.wcard span{display:block;color:var(--ink2);font-size:14.5px;margin-top:4px}
+.wcard em{display:inline-flex;align-items:center;gap:4px;font-style:normal;color:var(--glowD);font-weight:700;font-size:13.5px;margin-top:8px}
+.wcard em svg{width:15px;height:15px;transition:transform .3s var(--ease)}
+.wcard:hover em svg{transform:translateX(4px)}
+
+.steps{display:grid;gap:12px;margin-top:22px;counter-reset:s}
+@media (min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{position:relative;background:var(--film);color:#fff;border-radius:18px;padding:18px 18px 18px 66px;overflow:hidden}
+.step .ic{position:absolute;left:16px;top:18px;width:36px;height:36px;color:var(--glow)}
+.step b{display:block;font-size:16px}
+.step span{display:block;color:#b9d2dd;font-size:14.5px;margin-top:3px}
+
+/* íconos dibujados */
+.ico path,.ico circle,.ico rect,.ico line,.ico polyline{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.draw path,.draw circle,.draw rect,.draw line,.draw polyline{stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.4s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+
+/* Aprende */
+.seg{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:18px;padding-bottom:4px}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:none;display:flex;align-items:center;gap:7px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-weight:600;font-size:14px;transition:all .35s var(--ease)}
+.seg button svg{width:18px;height:18px;color:var(--glowD)}
+.seg button[aria-selected=true]{background:var(--film);border-color:var(--film);color:#fff}
+.seg button[aria-selected=true] svg{color:var(--glow)}
+.learn{margin-top:18px;display:grid;gap:18px}
+@media (min-width:900px){.learn{grid-template-columns:1.2fr .8fr;align-items:start}}
+.lbox{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px}
+.lbox h2{font-size:clamp(20px,4.8vw,26px)}
+.lbox .who2{color:var(--ink2);margin-top:6px}
+.llist{list-style:none;padding:0;margin-top:16px;display:grid;gap:10px}
+.llist li{display:flex;gap:12px;align-items:flex-start;animation:up .6s var(--ease) both}
+.llist li svg{flex:none;width:24px;height:24px;color:#fff;background:var(--glowD);border-radius:8px;padding:4px;margin-top:1px}
+.lside{background:var(--film);color:#fff;border-radius:22px;padding:22px;position:relative;overflow:hidden}
+.lside h3{font-size:17px}
+.lside p{color:#c3d9e3;margin-top:6px;font-size:15px}
+.lside .price{font-family:'Unbounded';font-size:24px;margin-top:12px;color:var(--glow)}
+.lside .cta{margin-top:16px}
+.note{margin-top:14px;font-size:14px;color:var(--ink2);border-left:3px solid var(--amber);padding:4px 0 4px 12px}
+.lside .note{color:#c3d9e3}
+.xr{position:absolute;right:-30px;bottom:-30px;width:170px;opacity:.13;color:var(--glow)}
+
+/* Servicios */
+.svcs{display:grid;gap:14px;margin-top:22px}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.svcs{grid-template-columns:repeat(3,1fr)}}
+.svc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;animation:up .7s var(--ease) both;transition:transform .4s var(--ease),box-shadow .4s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,26,36,.1)}
+.svc.top{border:2px solid var(--glowD)}
+.svc .tag{align-self:flex-start;font-size:12px;font-weight:700;background:#e3f6fc;color:var(--glowD);border-radius:999px;padding:4px 10px}
+.svc h2{font-size:18px;line-height:1.2}
+.svc p{color:var(--ink2);font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px;color:var(--ink2)}
+.meta span{display:inline-flex;align-items:center;gap:5px;background:var(--paper);border-radius:8px;padding:4px 8px}
+.meta svg{width:15px;height:15px}
+.pr{font-family:'Unbounded';font-size:22px;letter-spacing:-.02em}
+.pr small{font-family:'Hanken Grotesk';font-size:13px;color:var(--ink2);font-weight:500}
+.svc .cta{justify-content:center;margin-top:auto}
+.seats{display:flex;gap:4px;align-items:center;font-size:13px;color:var(--ink2)}
+.seats i{width:12px;height:12px;border-radius:4px;background:var(--glowD);opacity:.25;animation:seat 3.2s ease-in-out infinite}
+.seats i:nth-child(-n+5){opacity:1}
+.seats i:nth-child(2){animation-delay:.15s}.seats i:nth-child(3){animation-delay:.3s}.seats i:nth-child(4){animation-delay:.45s}.seats i:nth-child(5){animation-delay:.6s}
+@keyframes seat{0%,100%{transform:scale(1)}50%{transform:scale(.8)}}
+.pol{display:grid;gap:10px;margin-top:22px}
+@media (min-width:800px){.pol{grid-template-columns:repeat(3,1fr)}}
+.pol div{display:flex;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:14.5px}
+.pol svg{flex:none;width:22px;height:22px;color:var(--glowD)}
+
+/* Libros */
+.books{background:radial-gradient(90% 70% at 20% 10%,var(--night2),var(--night) 70%);color:#f4eefc;position:relative;overflow:hidden;padding:50px 0 60px}
+.books .stars{position:absolute;inset:0;pointer-events:none}
+.books .stars span{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);animation:tw 3.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+.books .bh{font-family:'Fraunces';font-style:italic;font-weight:500;letter-spacing:-.01em;font-size:clamp(30px,7vw,48px);line-height:1.05}
+.books .sub{color:#cfc4e6;max-width:38em;margin-top:10px}
+.shelf{display:grid;gap:16px;margin-top:28px}
+@media (min-width:760px){.shelf{grid-template-columns:repeat(3,1fr)}}
+.book{position:relative;border-radius:6px 16px 16px 6px;padding:22px 20px 20px 28px;min-height:230px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(160deg,#3b2a66,#1e1538);box-shadow:inset 8px 0 0 rgba(0,0,0,.25),0 20px 40px rgba(0,0,0,.35);animation:float 6s ease-in-out infinite;overflow:hidden}
+.book:nth-child(2){background:linear-gradient(160deg,#18465a,#10253a);animation-delay:-2s}
+.book:nth-child(3){background:linear-gradient(160deg,#5a2a3c,#2a1424);animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-8px) rotate(.4deg)}}
+.book svg{position:absolute;right:14px;top:14px;width:64px;height:64px;color:var(--gold);opacity:.85}
+.book b{font-family:'Fraunces';font-style:italic;font-weight:500;font-size:22px;line-height:1.15}
+.book span{color:#d8cdef;font-size:14px;margin-top:6px}
+.book em{position:absolute;left:28px;top:18px;font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.02em;background:rgba(243,207,122,.18);color:var(--gold);border-radius:999px;padding:3px 9px}
+.books .cta{margin-top:26px;background:var(--gold)}
+
+/* Contacto */
+.cgrid{display:grid;gap:14px;margin-top:22px}
+@media (min-width:860px){.cgrid{grid-template-columns:1fr 1fr}}
+.cbox{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px}
+.cbox.dark{background:var(--film);color:#fff;border-color:var(--film)}
+.clinks{display:grid;gap:10px;margin-top:14px}
+.clinks a,.clinks div{display:flex;align-items:center;gap:12px;text-decoration:none;padding:12px;border-radius:14px;background:rgba(127,227,255,.08);border:1px solid rgba(127,227,255,.18)}
+.clinks svg{width:22px;height:22px;color:var(--glow);flex:none}
+.clinks small{display:block;color:#a9c6d3;font-size:12.5px}
+.faq details{border-bottom:1px solid var(--line);padding:12px 0}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--glowD);font-size:20px;line-height:1;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--ink2);margin-top:8px;font-size:15px}
+
+/* pie */
+footer{background:var(--film);color:#a9c6d3;padding:30px 0 100px;font-size:14px}
+.frow{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+footer button,footer a{color:#dcecf3;text-decoration:underline;text-underline-offset:3px}
+
+/* WhatsApp flotante */
+.wa{position:fixed;right:16px;bottom:16px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.3);text-decoration:none;animation:pulse 2.8s ease-in-out infinite}
+.wa svg{width:30px;height:30px}
+@keyframes pulse{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.3),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.3),0 0 0 14px rgba(37,211,102,0)}}
+
+dialog{border:0;border-radius:20px;padding:24px;max-width:min(520px,92vw);color:var(--ink)}
+dialog::backdrop{background:rgba(11,26,36,.6)}
+dialog h2{font-size:20px;margin-bottom:10px}
+dialog p{color:var(--ink2);margin-top:8px}
+dialog .cta{margin-top:16px}
+
+@media (max-width:640px){.gantry{width:min(240px,64vw)}.hero{padding:24px 0 30px}.hgr{gap:20px}.hbtn{gap:8px}.hbtn .cta,.hbtn .ghost{padding:10px 13px;font-size:14px}.flags{gap:6px;font-size:12px;margin-top:16px}.flags>span{padding:4px 9px}.cx2{right:-6%;top:6%}.cx1{left:-6%;top:40%}.cx3{left:2%;bottom:0}.chipx{font-size:11.5px;padding:5px 9px}}
+body.still *,body.still *::before,body.still *::after,body.away *,body.away *::before,body.away *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.draw path,.draw circle,.draw rect,.draw line,.draw polyline{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<aside class="draft" aria-label="Aviso" data-i="draft">Versión de prueba: precios, contactos y foto por confirmar.</aside>
+<header>
+  <div class="wrap hgrid">
+    <div class="hrow">
+      <a class="brand" href="#inicio" aria-label="Maverly Tenías, inicio">
+        <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#11283a"/><g class="r1"><circle cx="20" cy="20" r="12" fill="none" stroke="#7fe3ff" stroke-width="3" stroke-dasharray="52 8 10 6" stroke-linecap="round"/></g><circle cx="20" cy="20" r="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="20" cy="20" r="2" fill="#ffb627"/></svg>
+        <span class="bname">Maverly Tenías<small data-i="role">Técnica radióloga</small></span>
+      </a>
+      <span class="hsp"></span>
+      <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="cta hcta" href="#servicios" data-go="servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="book">Reservar</span></a>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Secciones" id="tabs">
+      <span class="pill" id="pill" aria-hidden="true"></span>
+      <button class="tab" role="tab" type="button" data-go="inicio" aria-selected="true" aria-controls="v-inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Inicio</span></button>
+      <button class="tab" role="tab" type="button" data-go="aprende" aria-selected="false" aria-controls="v-aprende"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span data-i="t2">Aprende</span></button>
+      <button class="tab" role="tab" type="button" data-go="servicios" aria-selected="false" aria-controls="v-servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="t3">Clases</span></button>
+      <button class="tab" role="tab" type="button" data-go="libros" aria-selected="false" aria-controls="v-libros"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21h15M9 7h6"/></svg><span data-i="t4">Libros</span></button>
+      <button class="tab" role="tab" type="button" data-go="contacto" aria-selected="false" aria-controls="v-contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="t5">Contacto</span></button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- INICIO -->
+<section class="view on" id="v-inicio" role="tabpanel" aria-label="Inicio">
+  <div class="hero">
+    <div class="wrap hgr">
+      <div class="stag">
+        <h1 class="d" data-ih="h1">Radiología explicada por quien la <span class="f">vive en dos países</span></h1>
+        <p class="lead" data-i="lead">Técnica radióloga con experiencia en Venezuela y Alemania. Te enseño y te acompaño online, en español y en alemán.</p>
+        <div class="hbtn">
+          <a class="cta" href="#servicios" data-go="servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="cta1">Reservar asesoría</span></a>
+          <a class="ghost" href="#aprende" data-go="aprende" data-i="cta2">¿Qué vas a aprender?</a>
+        </div>
+        <div class="flags"><span><i></i><span data-i="f1">Venezuela y Alemania</span></span><span><i></i><span data-i="f2">Clases en vivo por Google Meet</span></span><span><i></i><span data-i="f3">Español y alemán</span></span></div>
+      </div>
+      <div class="gantry">
+        <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
+          <g class="ra"><circle cx="200" cy="200" r="192" fill="none" stroke="#7fe3ff" stroke-opacity=".55" stroke-width="3" stroke-dasharray="300 40 90 30 60 40" stroke-linecap="round"/></g>
+          <g class="rb"><circle cx="200" cy="200" r="178" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="2 9"/><circle cx="200" cy="22" r="6" fill="#ffb627"/></g>
+        </svg>
+        <div class="photo"><img src="img/maverly.webp" srcset="img/maverly-s.webp 480w, img/maverly.webp 800w" sizes="(min-width:900px) 300px, 64vw" width="800" height="800" alt="Maverly Tenías con uniforme de radiología" fetchpriority="high"></div>
+        <span class="chipx cx1"><b></b><span data-i="c1">Rayos X</span></span>
+        <span class="chipx cx2"><b></b><span data-i="c2">TAC</span></span>
+        <span class="chipx cx3"><b></b><span data-i="c3">Resonancia</span></span>
+      </div>
+    </div>
+  </div>
+  <div class="sec"><div class="wrap">
+    <h2 class="d" data-i="whoT">¿Quién eres? Empieza por aquí</h2>
+    <p class="sub" data-i="whoS">Elige tu caso y te muestro qué vas a aprender y qué servicio te conviene.</p>
+    <div class="who" id="who"></div>
+    <h2 class="d" style="margin-top:44px" data-i="howT">Reservar toma 2 minutos</h2>
+    <div class="steps" id="steps"></div>
+  </div></div>
+</section>
+
+<!-- APRENDE -->
+<section class="view" id="v-aprende" role="tabpanel" aria-label="Aprende">
+  <div class="sec"><div class="wrap">
+    <h1 class="d h" data-i="apT">Qué vas a aprender</h1>
+    <p class="sub" data-i="apS">Cada persona llega con una meta distinta. Elige la tuya.</p>
+    <div class="seg" role="tablist" aria-label="Tu caso" id="seg"></div>
+    <div class="learn" id="learn"></div>
+  </div></div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="view" id="v-servicios" role="tabpanel" aria-label="Clases y asesorías">
+  <div class="sec"><div class="wrap">
+    <h1 class="d h" data-i="svT">Clases y asesorías online</h1>
+    <p class="sub" data-i="svS">Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.</p>
+    <div class="svcs" id="svcs"></div>
+    <p class="note" data-i="svN">Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.</p>
+    <div class="pol" id="pol"></div>
+  </div></div>
+</section>
+
+<!-- LIBROS -->
+<section class="view" id="v-libros" role="tabpanel" aria-label="Libros">
+  <div class="books">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="wrap" style="position:relative">
+      <h1 class="bh" data-i="bkT">También escribo fantasía</h1>
+      <p class="sub" data-i="bkS">Historias sobre la familia, para niños y para adultos. Mundos mágicos con algo muy real en el centro: las personas que queremos.</p>
+      <div class="shelf" id="shelf"></div>
+      <a class="cta" id="bkCta" href="#contacto" data-go="contacto"><span data-i="bkC">Avísame cuando salgan</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="view" id="v-contacto" role="tabpanel" aria-label="Contacto">
+  <div class="sec"><div class="wrap">
+    <h1 class="d h" data-i="coT">Hablemos</h1>
+    <p class="sub" data-i="coS">Respondo por WhatsApp o por correo, normalmente en menos de un día.</p>
+    <div class="cgrid">
+      <div class="cbox dark">
+        <h2 class="d" style="font-size:19px" data-i="coW">Escríbeme</h2>
+        <div class="clinks">
+          <a id="waLink" href="#" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span>WhatsApp<small data-i="tbc">por confirmar</small></span></a>
+          <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>Instagram<small data-i="tbc2">por confirmar</small></span></div>
+          <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-i="mail">Correo<small>por confirmar</small></span></div>
+        </div>
+      </div>
+      <div class="cbox faq">
+        <h2 class="d" style="font-size:19px;margin-bottom:4px" data-i="faqT">Preguntas frecuentes</h2>
+        <div id="faq"></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <span>© 2027 Maverly Tenías</span>
+    <span style="display:flex;gap:16px;flex-wrap:wrap"><button type="button" data-dlg="imp">Impressum</button><button type="button" data-dlg="dsg" data-i="priv">Privacidad</button><button type="button" id="still" data-i="pause">Pausar animaciones</button></span>
+  </div>
+<a class="wa" id="waFab" href="#" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1.1.2-3.6-.8-3-1.2-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.3 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+</footer>
+
+
+
+<dialog id="dlg"><h2 id="dlgT">Impressum</h2><div id="dlgB"></div><form method="dialog"><button class="cta" type="submit" data-i="close">Cerrar</button></form></dialog>
+
+<script>
+const CAL='';          // enlace de Cal.com cuando esté creado, p. ej. 'https://cal.com/maverly'
+const PHONE='';        // WhatsApp con código de país, solo dígitos, p. ej. '4915112345678'
+const $=id=>document.getElementById(id);
+const IC={
+doc:'<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 13l2 2 4-4"/>',
+cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>',
+badge:'<rect x="5" y="3" width="14" height="18" rx="3"/><circle cx="12" cy="10" r="2.6"/><path d="M8.5 17c.8-2 6.2-2 7 0"/>',
+heart:'<path d="M12 20s-8-4.8-8-10.4A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.6C20 15.2 12 20 12 20z"/><path d="M5 12h3l1.5-2.5 2 5 1.5-2.5H19"/>',
+check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+card:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/>',
+video:'<rect x="2" y="6" width="14" height="12" rx="3"/><path d="M16 10.5l6-3.5v10l-6-3.5"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+users:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.6 3-5.5 6-5.5s5.4 1.9 6 5.5M16 4.5a3.2 3.2 0 0 1 0 6.4M18 14.6c1.8.6 3 2.3 3.4 5.4"/>',
+shield:'<path d="M12 3l8 3v6c0 4.5-3.3 8-8 9-4.7-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',
+xray:'<path d="M12 3v18M8 6c-3 1-4 4-4 7M16 6c3 1 4 4 4 7M8.5 9.5c-2 .5-3 2-3 4M15.5 9.5c2 .5 3 2 3 4M9 13c-1.5.3-2.3 1.4-2.5 3M15 13c1.5.3 2.3 1.4 2.5 3M9 17c-1 .4-1.5 1.2-1.6 2.5M15 17c1 .4 1.5 1.2 1.6 2.5"/>',
+moon:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/><path d="M15 4l.6 1.6L17 6l-1.4.6L15 8l-.6-1.4L13 6l1.4-.4z"/>',
+castle:'<path d="M4 21V9l2-1 2 1V6l4-3 4 3v3l2-1 2 1v12z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4M12 9v2"/>',
+tree:'<path d="M12 21v-6M12 15c-4 0-7-2.5-7-6a7 7 0 0 1 14 0c0 3.5-3 6-7 6z"/><path d="M9 10l3 2 3-2"/>'
+};
+const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+
+const T={es:{
+draft:'Versión de prueba: precios, contactos y foto por confirmar.',role:'Técnica radióloga',book:'Reservar',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
+h1:'Radiología explicada por quien la <span class="f">vive en dos países</span>',lead:'Técnica radióloga con experiencia en Venezuela y Alemania. Te enseño y te acompaño online, en español y en alemán.',
+cta1:'Reservar asesoría',cta2:'¿Qué vas a aprender?',f1:'Venezuela y Alemania',f2:'Clases en vivo por Google Meet',f3:'Español y alemán',c1:'Rayos X',c2:'TAC',c3:'Resonancia',
+whoT:'¿Quién eres? Empieza por aquí',whoS:'Elige tu caso y te muestro qué vas a aprender y qué servicio te conviene.',see:'Ver qué aprendo',howT:'Reservar toma 2 minutos',
+apT:'Qué vas a aprender',apS:'Cada persona llega con una meta distinta. Elige la tuya.',learnL:'Vas a aprender',fit:'Te recomiendo',
+svT:'Clases y asesorías online',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
+popular:'El más pedido',free:'Gratis',seatsL:'Cupo máximo: 8 personas',
+bkT:'También escribo fantasía',bkS:'Historias sobre la familia, para niños y para adultos. Mundos mágicos con algo muy real en el centro: las personas que queremos.',bkC:'Avísame cuando salgan',soon:'Muy pronto',
+coT:'Hablemos',coS:'Respondo por WhatsApp o por correo, normalmente en menos de un día.',coW:'Escríbeme',tbc:'por confirmar',tbc2:'por confirmar',mail:'Correo<small>por confirmar</small>',faqT:'Preguntas frecuentes',
+priv:'Privacidad',pause:'Pausar animaciones',play:'Reanudar animaciones',close:'Cerrar',
+waMsg:'Hola Maverly, vi tu web y quiero información.',waBook:'Hola Maverly, quiero reservar: ',
+impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección postal por confirmar.</p><p>Contacto: correo por confirmar.</p>',
+dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
+},de:{
+draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',role:'Medizinische Technologin für Radiologie',book:'Buchen',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
+h1:'Radiologie erklärt von jemandem, der sie <span class="f">in zwei Ländern lebt</span>',lead:'Radiologie-Fachkraft mit Erfahrung in Venezuela und Deutschland. Ich unterrichte und begleite dich online, auf Spanisch und auf Deutsch.',
+cta1:'Beratung buchen',cta2:'Was lernst du?',f1:'Venezuela und Deutschland',f2:'Live-Unterricht per Google Meet',f3:'Spanisch und Deutsch',c1:'Röntgen',c2:'CT',c3:'MRT',
+whoT:'Wer bist du? Starte hier',whoS:'Wähle deine Situation und ich zeige dir, was du lernst und welches Angebot passt.',see:'Was ich lerne',howT:'Buchen dauert 2 Minuten',
+apT:'Was du lernst',apS:'Jede Person kommt mit einem anderen Ziel. Wähle deins.',learnL:'Du lernst',fit:'Meine Empfehlung',
+svT:'Online-Kurse und Beratung',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
+popular:'Am meisten gebucht',free:'Kostenlos',seatsL:'Maximal 8 Personen',
+bkT:'Ich schreibe auch Fantasy',bkS:'Geschichten über Familie, für Kinder und Erwachsene. Magische Welten mit etwas sehr Echtem im Mittelpunkt: den Menschen, die wir lieben.',bkC:'Sag mir Bescheid, wenn sie erscheinen',soon:'Bald',
+coT:'Lass uns reden',coS:'Ich antworte per WhatsApp oder E-Mail, meist innerhalb eines Tages.',coW:'Schreib mir',tbc:'wird bestätigt',tbc2:'wird bestätigt',mail:'E-Mail<small>wird bestätigt</small>',faqT:'Häufige Fragen',
+priv:'Datenschutz',pause:'Animationen pausieren',play:'Animationen fortsetzen',close:'Schließen',
+waMsg:'Hallo Maverly, ich habe deine Website gesehen und möchte Informationen.',waBook:'Hallo Maverly, ich möchte buchen: ',
+impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, Postanschrift folgt.</p><p>Kontakt: E-Mail folgt.</p>',
+dsgT:'Datenschutz',dsgB:'<p>Diese Website verwendet keine Cookies und kein Tracking. Schriften und Bilder werden von dieser Website selbst geladen.</p><p>Bei einer Buchung verarbeitet der Kalender Cal.com deine Daten (Name, E-Mail, WhatsApp), bei der Zahlung Stripe oder PayPal. Sie werden nur für deinen Termin genutzt. Vollständiger Text folgt.</p>'
+}};
+
+const AUD=[
+{id:'ank',ic:'doc',svc:'ase',
+ es:{n:'Hago mi Anerkennung',d:'Estoy en Alemania homologando mi título de radiología.',h:'Tu homologación en Alemania, paso a paso',w:'Para técnicos en radiología que están en el proceso de reconocimiento (Anerkennung) o a punto de empezarlo.',
+ L:['Cómo funciona el reconocimiento del título y qué oficina lo lleva en tu estado.','Qué documentos se piden y cómo traducirlos y ordenarlos sin perder tiempo.','Qué esperar si te piden una prueba de conocimientos (Kenntnisprüfung) o un periodo de adaptación (Anpassungslehrgang).','El alemán que de verdad se usa en un servicio de radiología.','Cómo buscar puesto y preparar tu Lebenslauf y la entrevista.','Lo que nadie te cuenta de los primeros meses de trabajo.']},
+ de:{n:'Ich bin in der Anerkennung',d:'Ich lasse meinen Radiologie-Abschluss in Deutschland anerkennen.',h:'Deine Anerkennung in Deutschland, Schritt für Schritt',w:'Für Radiologie-Fachkräfte im Anerkennungsverfahren oder kurz davor.',
+ L:['Wie die Anerkennung funktioniert und welche Stelle in deinem Bundesland zuständig ist.','Welche Unterlagen verlangt werden und wie du sie übersetzt und ordnest.','Was dich bei einer Kenntnisprüfung oder einem Anpassungslehrgang erwartet.','Das Deutsch, das in einer Radiologie wirklich gesprochen wird.','Wie du eine Stelle findest und Lebenslauf und Vorstellungsgespräch vorbereitest.','Was dir niemand über die ersten Monate im Job erzählt.']}},
+{id:'est',ic:'cap',svc:'gru',
+ es:{n:'Estudio en Latinoamérica',d:'Estudio radiología o imagenología y quiero formarme mejor.',h:'Radiología práctica, con mirada europea',w:'Para estudiantes y técnicos jóvenes en Venezuela y Latinoamérica.',
+ L:['Posicionamiento en radiología convencional, explicado con casos.','Principios de TAC y resonancia magnética, sin complicaciones.','Protección radiológica: cómo cuidar al paciente y cuidarte tú.','Calidad de imagen: qué hace buena una placa y cómo corregir errores comunes.','Cómo se trabaja en un servicio de radiología en Europa.','Qué necesitarías si algún día quieres ejercer en Alemania.']},
+ de:{n:'Ich studiere in Lateinamerika',d:'Ich studiere Radiologie und möchte mich weiterbilden.',h:'Praktische Radiologie mit europäischem Blick',w:'Für Studierende und junge Fachkräfte in Venezuela und Lateinamerika.',
+ L:['Einstelltechnik im konventionellen Röntgen, mit Fallbeispielen.','Grundlagen von CT und MRT, verständlich erklärt.','Strahlenschutz: Patienten und dich selbst schützen.','Bildqualität: was eine gute Aufnahme ausmacht und typische Fehler.','Wie eine Radiologie in Europa arbeitet.','Was du brauchst, wenn du einmal in Deutschland arbeiten willst.']}},
+{id:'col',ic:'badge',svc:'ale',
+ es:{n:'Ya trabajo en Alemania',d:'Trabajo en radiología y quiero más seguridad en alemán.',h:'Más seguridad en tu día a día',w:'Para colegas latinos que ya trabajan en un hospital o consulta en Alemania.',
+ L:['Vocabulario técnico y frases para hablar con pacientes y médicos.','Cómo se documenta y se comunica dentro del equipo.','Protección radiológica según la práctica alemana (Strahlenschutz).','Situaciones difíciles: pacientes nerviosos, niños y urgencias.','Cómo seguir formándote con Fortbildungen y crecer.']},
+ de:{n:'Ich arbeite schon in Deutschland',d:'Ich arbeite in der Radiologie und möchte sicherer auf Deutsch werden.',h:'Mehr Sicherheit im Arbeitsalltag',w:'Für lateinamerikanische Kolleginnen und Kollegen in deutschen Kliniken und Praxen.',
+ L:['Fachvokabular und Sätze für Gespräche mit Patienten und Ärzten.','Wie im Team dokumentiert und kommuniziert wird.','Strahlenschutz in der deutschen Praxis.','Schwierige Situationen: ängstliche Patienten, Kinder, Notfälle.','Wie du dich mit Fortbildungen weiterentwickelst.']}},
+{id:'pac',ic:'heart',svc:'ori',
+ es:{n:'Voy a hacerme un estudio',d:'Tengo una radiografía, TAC o resonancia y quiero entenderla.',h:'Llega tranquilo a tu estudio',w:'Para pacientes y familias, sobre todo si no hablan bien alemán.',
+ L:['Qué es una radiografía, un TAC y una resonancia, en palabras simples.','Cómo prepararte: ayuno, ropa, objetos metálicos y contraste.','Qué vas a sentir y cuánto dura.','Qué preguntar el día del estudio.'],x:'Te explico cómo es un estudio. No interpreto resultados ni doy diagnósticos: eso le corresponde a tu médico.'},
+ de:{n:'Ich habe eine Untersuchung',d:'Ich habe ein Röntgen, CT oder MRT und möchte es verstehen.',h:'Entspannt zur Untersuchung',w:'Für Patienten und Familien, besonders wenn sie wenig Deutsch sprechen.',
+ L:['Was Röntgen, CT und MRT sind, in einfachen Worten.','Wie du dich vorbereitest: nüchtern sein, Kleidung, Metall, Kontrastmittel.','Was du spürst und wie lange es dauert.','Was du am Tag der Untersuchung fragen solltest.'],x:'Ich erkläre, wie eine Untersuchung abläuft. Befunde deute ich nicht und stelle keine Diagnosen: das macht deine Ärztin oder dein Arzt.'}}
+];
+
+const SVC=[
+{id:'ori',free:1,dur:15,fmt:'1a1',es:{n:'Llamada de orientación',d:'15 minutos para conocernos, entender tu caso y decirte qué te sirve.'},de:{n:'Orientierungsgespräch',d:'15 Minuten, um uns kennenzulernen, deine Situation zu verstehen und dir zu sagen, was dir hilft.'}},
+{id:'ase',top:1,dur:60,fmt:'1a1',eur:60,usd:45,es:{n:'Asesoría: trabajar en radiología en Alemania',d:'Tu caso concreto: papeles, Anerkennung, idioma y búsqueda de empleo. Sales con un plan.'},de:{n:'Beratung: In der Radiologie in Deutschland arbeiten',d:'Deine konkrete Situation: Unterlagen, Anerkennung, Sprache und Jobsuche. Du gehst mit einem Plan.'}},
+{id:'aco',dur:'3 × 60',fmt:'1a1',eur:150,usd:110,es:{n:'Acompañamiento de 3 sesiones',d:'Para quien ya decidió y quiere ir paso a paso, con seguimiento entre sesiones.'},de:{n:'Begleitung in 3 Sitzungen',d:'Für alle, die entschieden haben und Schritt für Schritt vorgehen wollen, mit Begleitung zwischen den Terminen.'}},
+{id:'ale',dur:45,fmt:'1a1',eur:35,es:{n:'Alemán técnico para radiología',d:'Vocabulario, frases y práctica de situaciones reales del servicio.'},de:{n:'Fachdeutsch für die Radiologie',d:'Vokabeln, Redewendungen und Übungen mit echten Situationen aus dem Arbeitsalltag.'}},
+{id:'gru',dur:60,fmt:'grp',usd:12,es:{n:'Clase grupal en vivo por tema',d:'Posicionamiento, TAC, resonancia, protección radiológica. Con preguntas en vivo.'},de:{n:'Live-Gruppenkurs nach Thema',d:'Einstelltechnik, CT, MRT, Strahlenschutz. Mit Fragen live.'}}
+];
+const STEPS={es:[['cal','Elige día y hora','La agenda te muestra las horas libres en tu zona horaria.'],['card','Paga al reservar','Con tarjeta o PayPal. La cita se confirma al instante.'],['video','Conéctate','Recibes el enlace de Google Meet y un recordatorio.']],de:[['cal','Tag und Uhrzeit wählen','Der Kalender zeigt freie Termine in deiner Zeitzone.'],['card','Beim Buchen bezahlen','Per Karte oder PayPal. Der Termin ist sofort bestätigt.'],['video','Verbinden','Du bekommst den Google-Meet-Link und eine Erinnerung.']]};
+const POL={es:[['clock','Cambios gratis hasta 24 horas antes.'],['users','Clases grupales con cupo limitado, para que todos pregunten.'],['shield','Nunca uso imágenes ni datos de pacientes reales.']],de:[['clock','Kostenlos umbuchen bis 24 Stunden vorher.'],['users','Gruppenkurse mit begrenzten Plätzen, damit alle fragen können.'],['shield','Ich verwende nie Bilder oder Daten echter Patienten.']]};
+const FAQ={es:[['¿Las clases son en vivo?','Sí, por Google Meet. Al reservar recibes el enlace por correo, con recordatorios antes de la clase.'],['¿Cómo pago desde Venezuela o Latinoamérica?','Con tarjeta o PayPal. Si no tienes ninguno de los dos, escríbeme por WhatsApp y buscamos otra forma.'],['¿En qué horario atiendes?','La agenda te muestra las horas libres en tu propia zona horaria, así no tienes que calcular la diferencia con Alemania.'],['¿Puedo cambiar mi cita?','Sí, gratis hasta 24 horas antes, desde el enlace que llega en tu correo.'],['¿Puedes interpretar mis resultados?','No. Te explico cómo es un estudio y cómo prepararte, pero los resultados y diagnósticos le corresponden a tu médico.']],de:[['Ist der Unterricht live?','Ja, per Google Meet. Nach der Buchung bekommst du den Link per E-Mail, mit Erinnerungen vor dem Termin.'],['Wie bezahle ich aus Venezuela oder Lateinamerika?','Per Karte oder PayPal. Wenn du beides nicht hast, schreib mir per WhatsApp und wir finden einen anderen Weg.'],['Zu welchen Zeiten?','Der Kalender zeigt freie Termine in deiner eigenen Zeitzone.'],['Kann ich meinen Termin ändern?','Ja, kostenlos bis 24 Stunden vorher, über den Link in deiner E-Mail.'],['Kannst du meine Befunde deuten?','Nein. Ich erkläre, wie eine Untersuchung abläuft und wie du dich vorbereitest. Befunde und Diagnosen gehören zu deiner Ärztin oder deinem Arzt.']]};
+const BOOKS={es:[['moon','Título por confirmar','Fantasía para niños'],['castle','Título por confirmar','Fantasía para adultos'],['tree','Título por confirmar','Una historia de familia']],de:[['moon','Titel folgt','Fantasy für Kinder'],['castle','Titel folgt','Fantasy für Erwachsene'],['tree','Titel folgt','Eine Familiengeschichte']]};
+
+let L='es';try{const s=localStorage.getItem('mvLang');if(s==='de'||s==='es')L=s;else if((navigator.language||'').startsWith('de'))L='de';}catch(e){}
+let AUDSEL='ank';
+const t=k=>T[L][k];
+const wa=msg=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
+const bookHref=s=>CAL?CAL:wa(t('waBook')+s[L].n);
+const money=s=>s.free?t('free'):[s.eur&&s.eur+' €',s.usd&&s.usd+' USD'].filter(Boolean).join(' · ');
+
+function render(){
+  document.documentElement.lang=L;
+  document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(v!==undefined){if(v.includes('<'))e.innerHTML=v;else e.textContent=v;}});
+  document.querySelectorAll('[data-ih]').forEach(e=>e.innerHTML=t(e.dataset.ih));
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
+  $('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');
+  document.querySelector('.hcta').setAttribute('aria-label',t('book'));
+  $('who').innerHTML=AUD.map((a,i)=>`<button type="button" class="wcard" style="animation-delay:${.08*i}s" data-aud="${a.id}"><span class="ic">${svg(a.ic,'ico draw')}</span><span><b>${a[L].n}</b><span>${a[L].d}</span><em>${t('see')} ${svg('arrow')}</em></span></button>`).join('');
+  $('steps').innerHTML=STEPS[L].map(([k,b,s])=>`<div class="step">${svg(k,'ico ic')}<b>${b}</b><span>${s}</span></div>`).join('');
+  renderLearn();
+  $('svcs').innerHTML=SVC.map((s,i)=>`<article class="svc${s.top?' top':''}" style="animation-delay:${.07*i}s">${s.top?`<span class="tag">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p><div class="meta"><span>${svg('clock')}${s.dur} min</span><span>${svg(s.fmt==='grp'?'users':'video')}${s.fmt==='grp'?(L==='es'?'Grupo':'Gruppe'):'1:1'}</span></div>${s.fmt==='grp'?`<div class="seats" aria-label="${t('seatsL')}"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span style="margin-left:6px">${t('seatsL')}</span></div>`:''}<div class="pr">${money(s)}${s.fmt==='grp'?` <small>${L==='es'?'por persona':'pro Person'}</small>`:''}</div><a class="cta" href="${bookHref(s)}" target="_blank" rel="noopener">${svg('cal')}${t('book')}</a></article>`).join('');
+  $('pol').innerHTML=POL[L].map(([k,s])=>`<div>${svg(k)}<span>${s}</span></div>`).join('');
+  $('shelf').innerHTML=BOOKS[L].map(([k,b,s])=>`<div class="book"><em>${t('soon')}</em>${svg(k)}<b>${b}</b><span>${s}</span></div>`).join('');
+  $('faq').innerHTML=FAQ[L].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+  const w=wa(t('waMsg'));$('waLink').href=w;$('waFab').href=w;$('bkCta').href=wa(L==='es'?'Hola Maverly, quiero saber cuándo salen tus libros.':'Hallo Maverly, ich möchte wissen, wann deine Bücher erscheinen.');$('bkCta').removeAttribute('data-go');$('bkCta').target='_blank';
+  movePill();
+}
+function renderLearn(){
+  $('seg').innerHTML=AUD.map(a=>`<button type="button" role="tab" aria-selected="${a.id===AUDSEL}" data-aud="${a.id}">${svg(a.ic)}${a[L].n}</button>`).join('');
+  const a=AUD.find(x=>x.id===AUDSEL),s=SVC.find(x=>x.id===a.svc);
+  $('learn').innerHTML=`<div class="lbox"><h2 class="d">${a[L].h}</h2><p class="who2">${a[L].w}</p><p style="margin-top:14px;font-weight:700">${t('learnL')}:</p><ul class="llist">${a[L].L.map((x,i)=>`<li style="animation-delay:${.07*i}s">${svg('check','ico draw')}<span>${x}</span></li>`).join('')}</ul>${a[L].x?`<p class="note">${a[L].x}</p>`:''}</div><aside class="lside">${svg('xray','ico xr')}<p style="margin:0;color:var(--glow);font-weight:700;font-size:13.5px">${t('fit')}</p><h3 class="d" style="margin-top:6px">${s[L].n}</h3><p>${s[L].d}</p><div class="price">${money(s)}</div><a class="cta" href="${bookHref(s)}" target="_blank" rel="noopener">${svg('cal')}${t('book')}</a></aside>`;
+}
+
+const VIEWS=['inicio','aprende','servicios','libros','contacto'];
+function movePill(){const b=document.querySelector('.tab[aria-selected=true]');if(!b)return;const p=$('pill');p.style.width=b.offsetWidth+'px';p.style.transform=`translateX(${b.offsetLeft}px)`;}
+function go(v,push=true){
+  if(!VIEWS.includes(v))v='inicio';
+  VIEWS.forEach(x=>{const el=$('v-'+x);const on=x===v;el.classList.toggle('on',on);});
+  document.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.go===v;b.setAttribute('aria-selected',on);if(on)b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});});
+  movePill();
+  if(push&&location.hash!=='#'+v)history.pushState(null,'','#'+v);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-aud]');if(a){AUDSEL=a.dataset.aud;renderLearn();if(!a.closest('#seg'))go('aprende');return;}
+  const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return;}
+  const l=e.target.closest('[data-lang]');if(l){L=l.dataset.lang;try{localStorage.setItem('mvLang',L);}catch(e){}render();return;}
+  const d=e.target.closest('[data-dlg]');if(d){$('dlgT').textContent=t(d.dataset.dlg+'T');$('dlgB').innerHTML=t(d.dataset.dlg+'B');$('dlg').showModal();}
+});
+$('still').addEventListener('click',()=>{document.body.classList.toggle('still');$('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');});
+document.addEventListener('visibilitychange',()=>document.body.classList.toggle('away',document.hidden));
+window.addEventListener('popstate',()=>go(location.hash.slice(1),false));
+window.addEventListener('resize',movePill);
+const st=$('stars');st.innerHTML=Array.from({length:26},(_,i)=>`<span style="left:${(i*37)%100}%;top:${(i*53)%100}%;animation-delay:${-(i%7)*.5}s"></span>`).join('');
+render();go(location.hash.slice(1)||'inicio',false);
+if(document.fonts)document.fonts.ready.then(movePill);
+</script>
+</body>
+</html>
