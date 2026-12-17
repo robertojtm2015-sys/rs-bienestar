@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maverly Tenías · Radiología: clases y asesorías online</title>
-<meta name="description" content="Técnica radióloga con experiencia en Venezuela y Alemania. Clases y asesorías online en español y alemán: Anerkennung, estudiantes de radiología, colegas y pacientes.">
+<meta name="description" content="Técnica radióloga con experiencia en Venezuela, Chile y Alemania. Clases y asesorías online en español y alemán: Anerkennung, estudiantes de radiología, colegas y pacientes.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' fill='none' stroke='%23111' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/mav-cut-s.webp" imagesrcset="img/mav-cut-s.webp 480w, img/mav-cut.webp 760w" imagesizes="(min-width:860px) 560px, 80vw" fetchpriority="high">
@@ -173,6 +173,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .area span{display:block;color:var(--ink2);font-size:14px;margin-top:6px}
 .area{display:flex;flex-direction:column}.amod{margin-top:auto;padding-top:14px;color:var(--acc);font-weight:600;font-size:14px;text-decoration:none}.amod:hover{text-decoration:underline}
 .inno{background:linear-gradient(180deg,#f5f8fd,#fff)}
+.ctry{display:flex;flex-wrap:wrap;gap:10px;margin:-10px 0 22px}.ctry>span{display:inline-flex;align-items:center;gap:8px;border:1px solid #cfe0f7;background:#fff;border-radius:999px;padding:6px 14px 6px 6px;font-weight:500}.ctry b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;font-family:'Oswald';font-weight:500;font-size:12px;letter-spacing:.04em}
 .pillars{display:grid;gap:12px}
 @media (min-width:860px){.pillars{grid-template-columns:repeat(3,1fr);gap:18px}}
 .pl{position:relative;overflow:hidden;border-radius:22px;padding:24px;background:#0f1b2b;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}
@@ -311,7 +312,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
 <main>
 <section class="view on" id="v-inicio" aria-label="Inicio">
   <div class="hero"><div class="wrap show">
-    <div class="meta cap"><span data-i="mL">Técnica radióloga · Venezuela → Alemania</span><span class="r" data-i="mR">Online para Latinoamérica y Alemania</span></div>
+    <div class="meta cap"><span data-i="mL">Técnica radióloga · Venezuela · Chile · Alemania</span><span class="r" data-i="mR">Online para Latinoamérica y Alemania</span></div>
     <div class="stage" id="stage">
       <div class="mq" id="mq" aria-hidden="true"><div class="tr" id="mqt"></div></div>
       <div class="orbit" aria-hidden="true"><svg viewBox="0 0 1000 300"><path class="back" d="M60 150A440 120 0 0 1 940 150"/><path class="front" d="M60 150A440 120 0 0 0 940 150"/><g id="dots"></g></svg></div>
@@ -326,7 +327,8 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     </div>
   </div></div>
   <div class="sec inno"><div class="wrap">
-    <div class="sh"><span class="cap kk" data-i="inK">Formación e innovación</span><h2 class="t" data-i="inT">Siempre al día con la tecnología</h2><p data-i="inS">Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.</p></div>
+    <div class="sh"><span class="cap kk" data-i="inK">Formación e innovación</span><h2 class="t" data-i="inT">Siempre al día con la tecnología</h2><p data-i="inS">Experiencia en Venezuela, Chile y Alemania. Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.</p></div>
+    <div class="ctry"><span><b>VE</b> Venezuela</span><span><b>CL</b> Chile</span><span><b>DE</b> <span data-i="deN">Alemania</span></span></div>
     <div class="pillars" id="pillars"></div>
     <div class="tl" id="tl"></div>
     <p class="small" data-i="inN">Lista de congresos, cursos y fabricantes por confirmar con Maverly.</p>
@@ -429,7 +431,7 @@ const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas en las que trabajo y enseño',hT:'Seis áreas de la imagen médica',backH:'Volver al inicio',modL:'Reservar este módulo',waMod:'Hola Maverly, quiero reservar el módulo de ',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Online para Latinoamérica y Alemania',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela · Chile · Alemania',inK:'Formación e innovación',deN:'Alemania',inT:'Siempre al día con la tecnología',inS:'Experiencia en Venezuela, Chile y Alemania. Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas en las que trabajo y enseño',hT:'Seis áreas de la imagen médica',backH:'Volver al inicio',modL:'Reservar este módulo',waMod:'Hola Maverly, quiero reservar el módulo de ',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Online para Latinoamérica y Alemania',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
 svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Desde cualquier país de Latinoamérica o desde Alemania: eliges día y hora, pagas en el momento y recibes el enlace por correo. Cada servicio incluye certificado de participación.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
@@ -442,7 +444,7 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Bereiche, in denen ich arbeite und unterrichte',hT:'Sechs Bereiche der medizinischen Bildgebung',backH:'Zurück zum Start',modL:'Dieses Modul buchen',waMod:'Hallo Maverly, ich möchte das Modul buchen: ',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online für Lateinamerika und Deutschland',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela · Chile · Deutschland',inK:'Fortbildung und Innovation',deN:'Deutschland',inT:'Immer auf dem neuesten Stand der Technik',inS:'Erfahrung in Venezuela, Chile und Deutschland. Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Bereiche, in denen ich arbeite und unterrichte',hT:'Sechs Bereiche der medizinischen Bildgebung',backH:'Zurück zum Start',modL:'Dieses Modul buchen',waMod:'Hallo Maverly, ich möchte das Modul buchen: ',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online für Lateinamerika und Deutschland',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
 svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Aus jedem Land Lateinamerikas oder aus Deutschland: Tag und Uhrzeit wählen, direkt bezahlen, Link per E-Mail. Jedes Angebot mit Teilnahmebescheinigung.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
@@ -464,8 +466,8 @@ IC.mri='<rect x="3" y="5" width="18" height="12" rx="6"/><rect x="8" y="8.5" wid
 const PILLARS={es:[['globe','Congresos internacionales','Lo último en imagen médica, contado de primera mano.'],['cap','Weiterbildungen','Formación continua en Alemania, al ritmo de los cambios.'],['ct','Capacitación de fabricantes','Entrenamiento en los equipos de TAC, resonancia y rayos X con quienes los fabrican.']],de:[['globe','Internationale Kongresse','Das Neueste aus der medizinischen Bildgebung, aus erster Hand.'],['cap','Weiterbildungen','Kontinuierliche Fortbildung in Deutschland.'],['ct','Herstellerschulungen','Training an CT-, MRT- und Röntgengeräten bei den Herstellern selbst.']]};
 /* Formación real: completar con los datos de Maverly. Formato: [año, nombre, tipo, lugar u organizador] */
 const CERTS=[];
-const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Latinoamérica',de:'Lateinamerika'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
-const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología actualizada para Latinoamérica',de:'Aktuelle Radiologie für Lateinamerika'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
+const WORD={ank:{es:'Alemania',de:'Deutschland'},est:{es:'Latinoamérica',de:'Lateinamerika'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
+const TITLE={ank:{es:'Estudios en Alemania',de:'Ausbildung in Deutschland'},est:{es:'Radiología actualizada para Latinoamérica',de:'Aktuelle Radiologie für Lateinamerika'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
 const AUD=[
 {id:'est',ic:'cap',svc:'gru',
  es:{n:'Trabajo o estudio en Latinoamérica',d:'Quiero aplicar en mi país técnicas y estándares actualizados.',h:'Radiología actualizada, para aplicar en tu país',w:'Para técnicos, tecnólogos y estudiantes en Venezuela y toda Latinoamérica que quieren llevar a su hospital o clínica lo que se hace en Europa.',
@@ -473,9 +475,9 @@ const AUD=[
  de:{n:'Ich arbeite oder studiere in Lateinamerika',d:'Ich möchte aktuelle Techniken und Standards in meinem Land anwenden.',h:'Aktuelle Radiologie für dein Land',w:'Für Fachkräfte und Studierende in Venezuela und ganz Lateinamerika, die europäische Standards in ihre Klinik bringen wollen.',
  L:['Einstelltechnik im konventionellen Röntgen, mit Fallbeispielen.','Grundlagen von CT und MRT, verständlich erklärt.','Strahlenschutz: Patienten und dich selbst schützen.','Bildqualität: was eine gute Aufnahme ausmacht und typische Fehler.','Wie eine Radiologie in Europa arbeitet.','Wie du diese Standards an die Geräte und Mittel deiner Klinik in Lateinamerika anpasst.','Was du brauchst, wenn du einmal in Deutschland arbeiten willst.']}},
 {id:'ank',ic:'doc',svc:'ase',
- es:{n:'Hago mi Anerkennung',d:'Estoy en Alemania homologando mi título de radiología.',h:'Tu homologación en Alemania, paso a paso',w:'Para técnicos en radiología que están en el proceso de reconocimiento (Anerkennung) o a punto de empezarlo.',
+ es:{n:'Estudios en Alemania',d:'Quiero estudiar, homologar mi título (Anerkennung) o trabajar en Alemania.',h:'Estudiar y trabajar en Alemania, paso a paso',w:'Para técnicos y estudiantes de radiología que quieren formarse en Alemania o están en el proceso de reconocimiento de su título (Anerkennung).',
  L:['Cómo funciona el reconocimiento del título y qué oficina lo lleva en tu estado.','Qué documentos se piden y cómo traducirlos y ordenarlos sin perder tiempo.','Qué esperar si te piden una prueba de conocimientos (Kenntnisprüfung) o un periodo de adaptación (Anpassungslehrgang).','El alemán que de verdad se usa en un servicio de radiología.','Cómo buscar puesto y preparar tu Lebenslauf y la entrevista.','Lo que nadie te cuenta de los primeros meses de trabajo.']},
- de:{n:'Ich bin in der Anerkennung',d:'Ich lasse meinen Radiologie-Abschluss in Deutschland anerkennen.',h:'Deine Anerkennung in Deutschland, Schritt für Schritt',w:'Für Radiologie-Fachkräfte im Anerkennungsverfahren oder kurz davor.',
+ de:{n:'Ausbildung in Deutschland',d:'Ich möchte in Deutschland lernen, meinen Abschluss anerkennen lassen oder arbeiten.',h:'Lernen und arbeiten in Deutschland, Schritt für Schritt',w:'Für Radiologie-Fachkräfte und Studierende, die sich in Deutschland weiterbilden wollen oder im Anerkennungsverfahren sind.',
  L:['Wie die Anerkennung funktioniert und welche Stelle in deinem Bundesland zuständig ist.','Welche Unterlagen verlangt werden und wie du sie übersetzt und ordnest.','Was dich bei einer Kenntnisprüfung oder einem Anpassungslehrgang erwartet.','Das Deutsch, das in einer Radiologie wirklich gesprochen wird.','Wie du eine Stelle findest und Lebenslauf und Vorstellungsgespräch vorbereitest.','Was dir niemand über die ersten Monate im Job erzählt.']}},
 {id:'col',ic:'badge',svc:'ale',
  es:{n:'Ya trabajo en Alemania',d:'Trabajo en radiología y quiero más seguridad en alemán.',h:'Más seguridad en tu día a día',w:'Para colegas latinos que ya trabajan en un hospital o consulta en Alemania.',
