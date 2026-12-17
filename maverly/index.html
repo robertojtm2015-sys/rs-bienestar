@@ -161,6 +161,25 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .area .ai svg{width:26px;height:26px}
 .area b{display:block;font-family:'Oswald';font-weight:500;font-size:19px;line-height:1.15}
 .area span{display:block;color:var(--ink2);font-size:14px;margin-top:6px}
+.inno{background:linear-gradient(180deg,#f5f8fd,#fff)}
+.pillars{display:grid;gap:12px}
+@media (min-width:860px){.pillars{grid-template-columns:repeat(3,1fr);gap:18px}}
+.pl{position:relative;overflow:hidden;border-radius:22px;padding:24px;background:#0f1b2b;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}
+.pl::before{content:'';position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(110,170,255,.35) 80%,transparent 90%);animation:spin 9s linear infinite}
+.pl::after{content:'';position:absolute;inset:1px;border-radius:21px;background:radial-gradient(120% 90% at 100% 0%,#1d3a63,#0f1b2b 60%)}
+.pl>*{position:relative;z-index:1}
+.pl .ai{width:46px;height:46px;border-radius:14px;background:rgba(110,170,255,.16);color:#9cc6ff;display:grid;place-items:center;margin-bottom:auto}
+.pl .ai svg{width:24px;height:24px}
+.pl b{display:block;font-family:'Oswald';font-weight:400;font-size:24px;line-height:1.1;margin-top:26px}
+.pl span{display:block;color:#b9c9de;font-size:14px;margin-top:6px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tl{margin-top:26px;border-top:1px solid var(--line)}
+.tr2{display:grid;grid-template-columns:70px 1fr;gap:6px 18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+@media (min-width:860px){.tr2{grid-template-columns:90px 1.4fr 1fr 1fr}}
+.tr2 .y{font-family:'Anton';font-size:22px;color:var(--acc)}
+.tr2 b{font-weight:500}
+.tr2 span{color:var(--ink2);font-size:14.5px}
+.tr2 .tbc{color:var(--ink3);font-style:italic}
 .ecg{display:block;width:min(420px,80%);height:28px;margin:6px auto 0}
 .ecg path{fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ecg 4s linear infinite}
 @keyframes ecg{0%{stroke-dashoffset:1;opacity:1}65%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
@@ -292,6 +311,12 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       <a class="pill act" id="fb" href="#aprende"><span data-i="det">Ver detalles</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
     </div>
   </div></div>
+  <div class="sec inno"><div class="wrap">
+    <div class="sh"><span class="cap kk" data-i="inK">Formación e innovación</span><h2 class="t" data-i="inT">Siempre al día con la tecnología</h2><p data-i="inS">Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.</p></div>
+    <div class="pillars" id="pillars"></div>
+    <div class="tl" id="tl"></div>
+    <p class="small" data-i="inN">Lista de congresos, cursos y fabricantes por confirmar con Maverly.</p>
+  </div></div>
   <div class="sec health"><div class="wrap">
     <div class="sh"><span class="cap kk" data-i="hK">Áreas de salud que enseño</span><h2 class="t" data-i="hT">Imagen médica, explicada claro</h2></div>
     <div class="areas" id="areas"></div>
@@ -389,7 +414,7 @@ const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',hK:'Áreas de salud que enseño',hT:'Imagen médica, explicada claro',backH:'Volver al inicio',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas de salud que enseño',hT:'Imagen médica, explicada claro',backH:'Volver al inicio',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
 svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
@@ -402,7 +427,7 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',hK:'Gesundheitsbereiche, die ich unterrichte',hT:'Medizinische Bildgebung, klar erklärt',backH:'Zurück zum Start',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Gesundheitsbereiche, die ich unterrichte',hT:'Medizinische Bildgebung, klar erklärt',backH:'Zurück zum Start',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
 svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
@@ -417,6 +442,9 @@ dsgT:'Datenschutz',dsgB:'<p>Diese Website verwendet keine Cookies und kein Track
 const AREAS={es:[['xray','Rayos X','Radiografía convencional: posicionamiento y calidad de imagen.'],['ct','Tomografía (TAC)','Cómo funciona el escáner, cortes y contraste.'],['mri','Resonancia magnética','Seguridad, preparación del paciente y secuencias básicas.'],['shield','Protección radiológica','Cuidar al paciente y al personal de la radiación.']],de:[['xray','Röntgen','Konventionelles Röntgen: Einstelltechnik und Bildqualität.'],['ct','Computertomographie (CT)','Wie der Scanner funktioniert, Schichten und Kontrastmittel.'],['mri','Magnetresonanztomographie (MRT)','Sicherheit, Patientenvorbereitung und Grundsequenzen.'],['shield','Strahlenschutz','Patienten und Personal vor Strahlung schützen.']]};
 IC.ct='<circle cx="12" cy="11" r="7.5"/><circle cx="12" cy="11" r="3"/><path d="M2 20h20M7 20v-2M17 20v-2"/>';
 IC.mri='<rect x="3" y="5" width="18" height="12" rx="6"/><rect x="8" y="8.5" width="8" height="5" rx="2.5"/><path d="M4 21h16"/>';
+const PILLARS={es:[['globe','Congresos internacionales','Lo último en imagen médica, contado de primera mano.'],['cap','Weiterbildungen','Formación continua en Alemania, al ritmo de los cambios.'],['ct','Capacitación de fabricantes','Entrenamiento en los equipos de TAC, resonancia y rayos X con quienes los fabrican.']],de:[['globe','Internationale Kongresse','Das Neueste aus der medizinischen Bildgebung, aus erster Hand.'],['cap','Weiterbildungen','Kontinuierliche Fortbildung in Deutschland.'],['ct','Herstellerschulungen','Training an CT-, MRT- und Röntgengeräten bei den Herstellern selbst.']]};
+/* Formación real: completar con los datos de Maverly. Formato: [año, nombre, tipo, lugar u organizador] */
+const CERTS=[];
 const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Estudiantes',de:'Studium'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
 const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología con mirada europea',de:'Radiologie mit europäischem Blick'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
 const AUD=[
@@ -488,6 +516,9 @@ function render(){
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
   $('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');
   slide(CUR);
+  $('pillars').innerHTML=PILLARS[L].map(([k,b,s])=>`<div class="pl"><span class="ai">${svg(k)}</span><b>${b}</b><span>${s}</span></div>`).join('');
+  const tb=t('tbcI'),rows=CERTS.length?CERTS:[[ '—',L==='es'?'Congreso internacional':'Internationaler Kongress',tb,tb],['—','Weiterbildung',tb,tb],['—',L==='es'?'Capacitación de fabricante':'Herstellerschulung',tb,tb]];
+  $('tl').innerHTML=rows.map(([y,n,tp,pl])=>`<div class="tr2"><span class="y">${y}</span><b>${n}</b><span class="${tp===tb?'tbc':''}">${tp}</span><span class="${pl===tb?'tbc':''}">${pl}</span></div>`).join('');
   $('areas').innerHTML=AREAS[L].map(([k,b,s])=>`<div class="area"><span class="ai">${svg(k)}</span><b>${b}</b><span>${s}</span></div>`).join('');
   $('steps').innerHTML=STEPS[L].map(([k,b,s],i)=>`<div class="step"><div class="n" aria-hidden="true">0${i+1}</div><b>${b}</b><span>${s}</span></div>`).join('');
   renderLearn();
