@@ -5,393 +5,313 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maverly Tenías · Radiología: clases y asesorías online</title>
 <meta name="description" content="Técnica radióloga con experiencia en Venezuela y Alemania. Clases y asesorías online en español y alemán: Anerkennung, estudiantes de radiología, colegas y pacientes.">
-<meta name="theme-color" content="#121518">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121518'/%3E%3Ccircle cx='16' cy='14' r='9' fill='none' stroke='%23e7e8e3' stroke-width='4'/%3E%3Cpath d='M3 22h26' stroke='%2343e07a' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/big-shoulders-display-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/chivo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' fill='none' stroke='%23111' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/oswald-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Big Shoulders';font-weight:500 650;font-display:swap;src:url(fonts/big-shoulders-display-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Big Shoulders';font-weight:700 900;font-display:swap;src:url(fonts/big-shoulders-display-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Chivo';font-weight:400;font-display:swap;src:url(fonts/chivo-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Chivo';font-weight:500 700;font-display:swap;src:url(fonts/chivo-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
-:root{--body:#121518;--body2:#181c20;--bezel:#22282d;--scr:#07090a;--line:#2b3338;--txt:#e7ebe8;--txt2:#a3aea9;--cap:#e9eae5;--cap2:#d3d6cf;--capS:#868b84;--capT:#15181a;--led:#43e07a;--go:#2fbf62;--goS:#17743a;--yel:#f0e46a;--cy:#5fd3ff;--amb:#ffb020;--night:#1b1330;--gold:#f3cf7a;--ease:cubic-bezier(.16,1,.3,1)}
+@font-face{font-family:'Anton';font-weight:400;font-display:swap;src:url(fonts/anton-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-weight:300;font-display:swap;src:url(fonts/oswald-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Oswald';font-weight:400 600;font-display:swap;src:url(fonts/oswald-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-weight:400;font-display:swap;src:url(fonts/dm-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-weight:500 700;font-display:swap;src:url(fonts/dm-sans-latin-600-normal.woff2) format('woff2')}
+:root{--ink:#111214;--ink2:#5d6166;--ink3:#6a6f75;--line:#e6e6e3;--pale:#f3f3f1;--bg:#ffffff;--acc:#1e6fd9;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%;overflow-x:clip}
-body{font:400 16px/1.55 'Chivo',system-ui,sans-serif;color:var(--txt);background:var(--body);min-height:100vh;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px);background-size:6px 6px}
+body{font:400 15.5px/1.6 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh}
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
-.bs{font-family:'Big Shoulders',Impact,sans-serif;letter-spacing:.01em}
-.wrap{width:min(1140px,100% - 24px);margin-inline:auto}
-:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.os{font-family:'Oswald',Impact,sans-serif}
+.cap{font-family:'Oswald';font-weight:500;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.draft{font-size:12px;text-align:center;padding:5px 10px;background:#f6f6f4;color:var(--ink2);border-bottom:1px solid var(--line)}
 
-.draft{background:#2a2410;color:#f3e3a6;font-size:12.5px;text-align:center;padding:5px 10px;border-bottom:1px solid #4a3f17}
-
-/* teclas físicas */
-.key{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(#f3f4f0,var(--cap2));color:var(--capT);border-radius:10px;padding:11px 16px;font-weight:600;font-size:14.5px;text-decoration:none;box-shadow:0 4px 0 var(--capS),0 6px 14px rgba(0,0,0,.45),inset 0 1px 0 #fff;transition:transform .12s,box-shadow .12s;-webkit-tap-highlight-color:transparent;user-select:none}
-.key:active,.key.down{transform:translateY(4px);box-shadow:0 0 0 var(--capS),0 2px 6px rgba(0,0,0,.4),inset 0 1px 0 #fff}
-.key svg{width:18px;height:18px}
-.key.go{background:linear-gradient(#55dc86,#27a957);color:#04260f;box-shadow:0 4px 0 var(--goS),0 6px 16px rgba(47,191,98,.35),inset 0 1px 0 rgba(255,255,255,.6)}
-.key.go:active,.key.go.down{box-shadow:0 0 0 var(--goS),0 2px 6px rgba(0,0,0,.4)}
-.key.dk{background:linear-gradient(#3a4247,#2a3035);color:var(--txt);box-shadow:0 4px 0 #15191c,0 6px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
-.led{width:8px;height:8px;border-radius:50%;background:#3b423e;box-shadow:inset 0 1px 1px rgba(0,0,0,.6);flex:none;transition:background .2s,box-shadow .2s}
-.on>.led,[aria-selected=true] .led,.led.on{background:var(--led);box-shadow:0 0 8px var(--led),0 0 2px #fff inset}
-
-/* cabecera de consola */
-header{position:sticky;top:0;z-index:40;background:linear-gradient(#1b2024,#14181b);border-bottom:1px solid #000;box-shadow:0 1px 0 #2a3136,0 10px 24px rgba(0,0,0,.35)}
-.top{display:flex;align-items:center;gap:10px;height:58px}
-.brand{display:flex;align-items:center;gap:9px;text-decoration:none;min-width:0}
-.logo{width:40px;height:40px;flex:none}
-.logo .tb{transition:transform .9s var(--ease)}
-body.busy .logo .tb{transform:translateX(-6px)}
-.logo .bore{transform-origin:20px 17px}
-body.busy .logo .bore{animation:spin .8s linear infinite}
-.bn{font-family:'Big Shoulders';font-weight:800;font-size:23px;line-height:.9;letter-spacing:.01em;white-space:nowrap}
-.bn small{display:block;font-weight:600;font-size:12.5px;color:var(--txt2);letter-spacing:.04em;margin-top:3px}
-.sp{flex:1}
-.stat{display:flex;align-items:center;gap:7px;font-family:'Big Shoulders';font-weight:600;font-size:14px;letter-spacing:.06em;color:var(--led);border:1px solid #2c3439;background:#0b0e10;border-radius:8px;padding:5px 9px}
-body.busy .stat{color:var(--amb)}
-body.busy .stat .led{background:var(--amb);box-shadow:0 0 8px var(--amb);animation:blink .35s steps(2) infinite}
-.lang{display:flex;background:#0b0e10;border:1px solid #2c3439;border-radius:9px;padding:3px;gap:3px}
-.lang button{font-family:'Big Shoulders';font-weight:700;font-size:14px;padding:4px 8px;border-radius:6px;color:var(--txt2)}
-.lang button[aria-pressed=true]{background:var(--cap);color:var(--capT)}
-.clk{display:flex;gap:12px;font-family:'Big Shoulders';font-weight:600;font-size:13px;letter-spacing:.06em;color:var(--txt2);padding:0 2px 6px}
-.clk b{color:var(--yel);font-weight:700}
-.fkeys{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:2px 0 14px}
-.fk{flex-direction:column;align-items:flex-start;gap:2px;padding:7px 8px 8px;border-radius:9px;font-size:12.5px;line-height:1.15;min-height:50px;justify-content:space-between}
-.fk .fn{display:flex;width:100%;justify-content:space-between;align-items:center;font-family:'Big Shoulders';font-weight:700;font-size:13px;color:#5d635c;letter-spacing:.04em}
-.fk[aria-selected=true]{background:linear-gradient(#fafbf7,#e4e6df);transform:translateY(3px);box-shadow:0 1px 0 var(--capS),0 2px 6px rgba(0,0,0,.4),inset 0 1px 0 #fff,inset 0 0 0 2px var(--led)}
-@media (min-width:900px){.hd{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:22px}.fkeys{padding:10px 0}.fk{font-size:14px;min-height:54px}.top{height:74px}.clk{padding:0}}
-@media (max-width:899px){.clkd{display:none}}
-@media (min-width:900px){.clkm{display:none}}
-@media (max-width:400px){.bn{font-size:20px}.stat span{display:none}}
-
-/* vistas */
-.view{display:none}
-.view.on{display:block;animation:vin .55s var(--ease) both}
-@keyframes vin{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
-.panel{background:var(--scr);border:1px solid var(--line);border-radius:18px;box-shadow:inset 0 0 0 6px var(--bezel),inset 0 0 0 7px #000,0 14px 30px rgba(0,0,0,.4);padding:22px 20px;position:relative;overflow:hidden}
-.panel::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);border-radius:inherit}
-.ovl{font-family:'Big Shoulders';font-weight:600;font-size:13.5px;letter-spacing:.07em;color:var(--yel)}
-h1,h2,h3{font-family:'Big Shoulders',Impact,sans-serif;font-weight:800;letter-spacing:.005em;line-height:.92}
-.sec{padding:22px 0}
-.sec>h2,.sec .h{font-size:clamp(36px,9vw,58px);margin-bottom:6px}
-.sub{color:var(--txt2);max-width:40em}
-
-/* inicio */
-.hero{display:grid;gap:18px;padding:20px 0 8px}
-@media (min-width:900px){.hero{grid-template-columns:1fr 1fr;align-items:center;gap:34px;padding:34px 0 16px}}
-.hero h1{font-size:clamp(54px,15vw,112px);line-height:.86}
-.hero h1 em{font-style:normal;color:var(--cy)}
-.hero .ovl{display:block;margin-bottom:12px}
-.hero p.lead{margin-top:14px;color:#cdd5d1;font-size:17px;max-width:30em}
-.keys{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.mon{background:linear-gradient(#262c31,#1b2024);border-radius:24px;padding:12px 12px 14px;box-shadow:inset 0 1px 0 #39424a,0 24px 50px rgba(0,0,0,.55)}
-.scr{position:relative;aspect-ratio:1;background:#000;border-radius:14px;overflow:hidden;box-shadow:inset 0 0 0 1px #000}
-.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.scr .g{filter:grayscale(1) contrast(1.35) brightness(.92);opacity:0}
-.scr .x{filter:grayscale(1) invert(1) contrast(1.5) brightness(.95);opacity:0}
-.bands{position:absolute;inset:0;display:grid;grid-template-rows:repeat(16,1fr);pointer-events:none}
-.bands i{background:#000;transform-origin:right;transform:scaleX(0)}
-.recon .bands i{animation:rc .55s var(--ease) both}
-@keyframes rc{from{transform:scaleX(1);box-shadow:inset 3px 0 0 var(--cy)}to{transform:scaleX(0)}}
-.ov{position:absolute;font-family:'Big Shoulders';font-weight:600;font-size:clamp(11.5px,3.1vw,14px);letter-spacing:.06em;line-height:1.2;color:var(--yel);text-shadow:0 1px 3px #000,0 0 6px rgba(0,0,0,.8);pointer-events:none}
-.ov.tl{left:12px;top:10px}.ov.tr{right:12px;top:10px;text-align:right}.ov.bl{left:12px;bottom:10px}.ov.br{right:12px;bottom:10px;text-align:right}
-.ov b{color:#fff;font-weight:700}
-.xh{position:absolute;left:50%;top:44%;width:44px;height:44px;margin:-22px 0 0 -22px;pointer-events:none;opacity:.8;animation:xh 6s ease-in-out infinite}
-.xh::before,.xh::after{content:'';position:absolute;background:var(--cy)}
-.xh::before{left:50%;top:0;bottom:0;width:1px}.xh::after{top:50%;left:0;right:0;height:1px}
-@keyframes xh{0%,100%{transform:translate(0,0)}25%{transform:translate(38px,-18px)}50%{transform:translate(-30px,26px)}75%{transform:translate(20px,40px)}}
-.rul{position:absolute;right:12px;top:30%;height:36%;width:10px;border-right:1.5px solid var(--cy);background:repeating-linear-gradient(180deg,var(--cy) 0 1.5px,transparent 1.5px 10%);background-size:6px 100%;background-repeat:no-repeat;background-position:right;opacity:.75}
-.ctl{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;align-items:center;margin-top:12px;padding:0 4px}
-.ctl label{font-family:'Big Shoulders';font-weight:700;font-size:15px;letter-spacing:.05em;color:var(--txt)}
-.ctl .tk{grid-column:2;display:flex;justify-content:space-between;font-family:'Big Shoulders';font-weight:600;font-size:12.5px;letter-spacing:.06em;color:var(--txt2);margin-top:-6px}
-input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent}
-input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:6px;background:#07090a;box-shadow:inset 0 1px 2px #000,0 1px 0 #2f373c}
-input[type=range]::-moz-range-track{height:8px;border-radius:6px;background:#07090a;box-shadow:inset 0 1px 2px #000}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:26px;margin-top:-9px;border-radius:6px;background:linear-gradient(#f3f4f0,#cfd2ca);box-shadow:0 3px 0 var(--capS),0 4px 8px rgba(0,0,0,.5),inset 0 -6px 0 -4px #9a9e97}
-input[type=range]::-moz-range-thumb{width:30px;height:26px;border:0;border-radius:6px;background:linear-gradient(#f3f4f0,#cfd2ca);box-shadow:0 3px 0 var(--capS)}
-
-.prots{list-style:none;padding:0;margin-top:14px;display:grid;gap:8px}
-.prot{width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;text-align:left;padding:12px 12px;border-radius:10px;border:1px solid #20282c;background:#0c1012;transition:background .25s,color .25s,border-color .25s}
-.prot .pc{font-family:'Big Shoulders';font-weight:800;font-size:22px;color:var(--cy);width:44px}
-.prot b{display:block;font-weight:600;font-size:16px;line-height:1.25}
-.prot span span{display:block;color:var(--txt2);font-size:14px;margin-top:2px}
-.prot svg{width:22px;height:22px;color:var(--txt2)}
-.prot:hover,.prot:focus-visible{background:var(--yel);color:#141300;border-color:var(--yel)}
-.prot:hover .pc,.prot:hover span span,.prot:hover svg,.prot:focus-visible .pc,.prot:focus-visible span span,.prot:focus-visible svg{color:#141300}
-.flow{display:grid;gap:8px;margin-top:14px;counter-reset:f}
-@media (min-width:800px){.flow{grid-template-columns:repeat(3,1fr)}}
-.fl{position:relative;padding:12px 12px 12px 54px;border-radius:10px;background:#0c1012;border:1px solid #20282c}
-.fl::before{counter-increment:f;content:counter(f);position:absolute;left:12px;top:12px;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-family:'Big Shoulders';font-weight:800;font-size:18px;background:var(--cap);color:var(--capT);box-shadow:0 3px 0 var(--capS)}
-.fl b{display:block;font-weight:600}
-.fl span{color:var(--txt2);font-size:14.5px}
-.bar{height:4px;border-radius:4px;background:#0b0e10;margin-top:16px;overflow:hidden}
-.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--go),var(--cy));transform-origin:left;animation:fill 3.6s var(--ease) infinite}
-@keyframes fill{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
-
-/* aprende */
-.psel{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 2px 10px}
-.psel::-webkit-scrollbar{display:none}
-.psel .key{flex:none;font-size:13.5px;padding:9px 12px}
-.psel .key[aria-selected=true]{background:linear-gradient(var(--yel),#d8cc4f);box-shadow:0 4px 0 #8f8526,0 6px 14px rgba(0,0,0,.45)}
-.lgrid{display:grid;gap:14px;margin-top:4px}
-@media (min-width:900px){.lgrid{grid-template-columns:1.35fr .65fr;align-items:start}}
-.panel h2{font-size:clamp(32px,7.5vw,46px);margin:6px 0 8px}
-.llist{list-style:none;padding:0;margin-top:14px;display:grid;gap:9px}
-.llist li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;animation:li .5s var(--ease) both}
-@keyframes li{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
-.llist li::before{content:'';width:10px;height:10px;margin-top:7px;border-radius:2px;background:var(--cy);box-shadow:0 0 8px var(--cy)}
-.note{margin-top:14px;font-size:14px;color:var(--txt2);border-left:3px solid var(--amb);padding:3px 0 3px 12px}
-.rec .price{font-family:'Big Shoulders';font-weight:800;font-size:34px;color:var(--yel);margin:8px 0 14px;line-height:1}
-.rec p{color:var(--txt2);font-size:15px}
-.rec h3{font-size:28px;margin-top:6px}
-
-/* lista de trabajo */
-.wl{margin-top:14px;display:grid;gap:10px}
-.wlh{display:none}
-.row{display:grid;gap:10px;padding:14px;border-radius:12px;background:#0c1012;border:1px solid #20282c;animation:li .5s var(--ease) both}
-.row h2{font-size:24px;line-height:1}
-.row p{color:var(--txt2);font-size:14.5px;margin-top:4px}
-.cells{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-family:'Big Shoulders';font-weight:600;font-size:15px;letter-spacing:.05em;color:var(--txt2)}
-.cells b{color:var(--txt);font-weight:700}
-.pr{font-family:'Big Shoulders';font-weight:800;font-size:26px;color:var(--yel);line-height:1}
-.pr small{font-family:'Chivo';font-weight:400;font-size:13px;color:var(--txt2)}
-.row .key{justify-content:center}
-.tagt{display:inline-block;font-family:'Big Shoulders';font-weight:700;font-size:13px;letter-spacing:.06em;color:#04260f;background:var(--led);border-radius:5px;padding:2px 7px;margin-bottom:6px}
-.seats{display:flex;align-items:center;gap:4px}
-.seats i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--cy)}
-@media (min-width:900px){
-  .wlh{display:grid;grid-template-columns:2.2fr .7fr .7fr .9fr 150px;gap:14px;padding:0 14px;font-family:'Big Shoulders';font-weight:700;font-size:14px;letter-spacing:.08em;color:var(--txt2)}
-  .row{grid-template-columns:2.2fr .7fr .7fr .9fr 150px;align-items:center;gap:14px}
-  .cells{display:contents}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:66px}
+.nl,.nr{display:flex;align-items:center;gap:30px}
+.nr{justify-content:flex-end}
+.lk{position:relative;text-decoration:none;color:var(--ink2);padding:6px 0;transition:color .3s}
+.lk:hover,.lk[aria-current=page]{color:var(--ink)}
+.lk[aria-current=page]::before{content:'';position:absolute;left:-11px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--acc)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo span{font-family:'Oswald';font-weight:500;font-size:19px;letter-spacing:.06em}
+.lang{display:flex;gap:2px;font-family:'Oswald';font-weight:500;font-size:12px;letter-spacing:.1em}
+.lang button{padding:4px 6px;color:var(--ink3);border-radius:4px}
+.lang button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -1.5px 0 var(--ink)}
+.rnd{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-decoration:none;transition:transform .5s var(--ease)}
+.rnd:hover{transform:rotate(-12deg) scale(1.06)}
+.rnd svg{width:18px;height:18px}
+.mrow{display:none}
+@media (max-width:860px){
+  .nav{grid-template-columns:auto 1fr auto;height:58px}
+  .nl{display:none}.nr .lk{display:none}
+  .nr{grid-column:3;gap:14px}
+  .mrow{display:flex;justify-content:space-between;gap:6px;padding:0 0 10px;overflow-x:auto;scrollbar-width:none}
+  .mrow::-webkit-scrollbar{display:none}
+  .mrow .lk{flex:none;padding:6px 0 6px 10px}
+  .mrow .lk[aria-current=page]::before{left:0}
 }
-.pol{display:grid;gap:8px;margin-top:14px}
-@media (min-width:800px){.pol{grid-template-columns:repeat(3,1fr)}}
-.pol div{display:flex;gap:10px;font-size:14.5px;color:#cdd5d1;padding:12px;border-radius:10px;border:1px dashed #33403f}
-.pol svg{flex:none;width:20px;height:20px;color:var(--cy)}
 
-/* iconos */
-.ico path,.ico circle,.ico rect,.ico line,.ico polyline{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.view{display:none}
+.view.on{display:block;animation:vin .8s var(--ease) both}
+@keyframes vin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 
-/* libros */
-.books{background:radial-gradient(90% 70% at 20% 10%,#2a1f4a,var(--night) 70%);color:#f4eefc;border-radius:22px;position:relative;overflow:hidden;padding:30px 20px 34px;margin:22px 0}
-.books .stars{position:absolute;inset:0;pointer-events:none}
-.books .stars span{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold);box-shadow:0 0 8px var(--gold);animation:tw 3.5s ease-in-out infinite}
-@keyframes tw{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
-.books .bh{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(42px,10vw,66px);line-height:1;letter-spacing:-.01em}
-.books .sub{color:#cfc4e6;margin-top:10px}
-.books .ovl{color:var(--gold)}
-.shelf{display:grid;gap:14px;margin-top:22px}
-@media (min-width:760px){.shelf{grid-template-columns:repeat(3,1fr)}}
-.book{position:relative;border-radius:6px 16px 16px 6px;padding:20px 18px 18px 26px;min-height:clamp(160px,40vw,220px);display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(160deg,#3b2a66,#1e1538);box-shadow:inset 8px 0 0 rgba(0,0,0,.25),0 20px 40px rgba(0,0,0,.35);animation:float 6s ease-in-out infinite}
-.book:nth-child(2){background:linear-gradient(160deg,#18465a,#10253a);animation-delay:-2s}
-.book:nth-child(3){background:linear-gradient(160deg,#5a2a3c,#2a1424);animation-delay:-4s}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-7px) rotate(.4deg)}}
-.book svg{position:absolute;right:14px;top:14px;width:58px;height:58px;color:var(--gold)}
-.book b{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:28px;line-height:1.1}
-.book span{color:#d8cdef;font-size:14px;margin-top:4px}
-.book em{position:absolute;left:26px;top:16px;font-style:normal;font-size:11.5px;font-weight:600;background:rgba(243,207,122,.18);color:var(--gold);border-radius:999px;padding:3px 9px}
-.books .key{margin-top:22px;background:linear-gradient(#f7dc95,#d9b65e);box-shadow:0 4px 0 #8a6d25,0 6px 14px rgba(0,0,0,.4)}
+/* vitrina */
+.show{position:relative;display:flex;flex-direction:column;overflow:hidden;padding-top:18px}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--ink2);position:relative;z-index:3}
+.meta .r{text-align:right}
+.stage{position:relative;height:clamp(380px,60vh,620px)}
+.mq{position:absolute;left:0;right:0;top:3%;overflow:hidden;pointer-events:none;user-select:none}
+.mq .tr{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span::before{content:attr(data-t)}
+.mq span{font-family:'Anton',Impact,sans-serif;font-size:clamp(100px,18vw,240px);line-height:1;color:var(--pale);padding-right:.35em;white-space:nowrap;text-transform:uppercase}
+.mq.swap .tr{animation:mq 40s linear infinite,mqin .9s var(--ease) both}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mqin{from{opacity:0;translate:0 50px}to{opacity:1;translate:0 0}}
+.orbit{position:absolute;left:3%;right:3%;bottom:4%;z-index:1}
+.orbit svg{width:100%;height:auto;overflow:visible}
+.orbit .back{fill:none;stroke:#dcdcd8;stroke-width:1}
+.orbit .front{fill:none;stroke:#2a2c2f;stroke-width:1.3}
+.orbit .dot{transition:transform .9s var(--ease)}
+.orbit .dot .c{fill:#fff;stroke:#2a2c2f;stroke-width:1.3}
+.orbit .dot.on .c{fill:var(--ink)}
+.orbit .dot .ring{fill:none;stroke:var(--ink);stroke-width:1;opacity:0;transition:opacity .6s}
+.orbit .dot.on .ring{opacity:.3}
+.hero-img{position:absolute;left:50%;bottom:17%;height:80%;aspect-ratio:760/623;transform:translateX(-50%);z-index:2}
+.hero-img img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 28px 26px rgba(0,0,0,.12));animation:rise 1.2s var(--ease) both .15s}
+.hero-img.bump img{animation:bump .9s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes bump{0%{transform:none}35%{transform:translateY(8px) scale(.985)}100%{transform:none}}
+.side{position:absolute;bottom:24%;width:clamp(70px,11vw,140px);z-index:2;animation:fl 7s ease-in-out infinite}
+.side img{width:100%;height:auto}
+.side.l{left:2%}.side.r{right:2%;animation-delay:-3.5s}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.arr{position:absolute;bottom:4%;z-index:4;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;transition:background .3s,color .3s}
+.arr:hover{background:var(--ink);color:#fff}
+.arr svg{width:16px;height:16px}
+.arr.p{left:0}.arr.n{right:0}
+.foot{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px;padding:6px 0 30px;position:relative;z-index:3}
+.foot p{color:var(--ink2);font-size:14px;max-width:30em;min-height:4.8em}
+.foot h1{font-family:'Oswald';font-weight:300;font-size:clamp(34px,5vw,56px);line-height:1.02;text-align:center;white-space:nowrap}
+.foot .act{justify-self:end}
+.swapx{display:inline-block;animation:sx .7s var(--ease) both}
+@keyframes sx{from{opacity:0;transform:translateY(50%)}to{opacity:1;transform:none}}
+@media (max-width:860px){
+  .show{padding-top:12px}
+  .stage{height:min(430px,100vw)}
+  .hero-img{height:72%;bottom:20%}
+  .side{bottom:26%;width:min(74px,18vw)}
+  .side.l{left:-2%}.side.r{right:-2%}
+  .orbit{left:-2%;right:-2%;bottom:8%}
+  .arr{bottom:0;width:38px;height:38px}
+  .foot{grid-template-columns:1fr;text-align:center;gap:12px;padding-bottom:34px}
+  .foot h1{white-space:normal;font-size:clamp(32px,9vw,44px);order:-1}
+  .foot p{margin:0 auto;min-height:0}
+  .foot .act{justify-self:center}
+  .meta{font-size:10px;letter-spacing:.1em}
+}
 
-/* contacto */
-.cgrid{display:grid;gap:14px;margin-top:8px}
-@media (min-width:880px){.cgrid{grid-template-columns:1fr 1fr}}
-.grill{height:70px;border-radius:12px;background:radial-gradient(circle,#000 2.2px,transparent 2.6px) 0 0/12px 12px,#1b2024;box-shadow:inset 0 2px 6px #000;margin:14px 0}
-.speak{display:flex;gap:4px;align-items:flex-end;height:22px;margin-top:-58px;margin-left:16px;position:relative}
-.speak i{width:4px;background:var(--led);border-radius:2px;animation:eq 1.1s ease-in-out infinite}
-.speak i:nth-child(2){animation-delay:-.2s}.speak i:nth-child(3){animation-delay:-.5s}.speak i:nth-child(4){animation-delay:-.8s}.speak i:nth-child(5){animation-delay:-.35s}
-@keyframes eq{0%,100%{height:5px}50%{height:22px}}
-.clinks{display:grid;gap:8px;margin-top:40px}
-.clinks div{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;background:#0c1012;border:1px solid #20282c}
-.clinks svg{width:20px;height:20px;color:var(--cy)}
-.clinks small{display:block;color:var(--txt2);font-size:12.5px}
-.faq details{border-bottom:1px solid #20282c;padding:12px 0}
-.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:6px 6px 6px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;text-decoration:none;font-family:'Oswald';font-weight:500;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;box-shadow:0 6px 18px rgba(0,0,0,.05);transition:box-shadow .4s var(--ease),transform .4s var(--ease)}
+.pill:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.09)}
+.pill i{width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;transition:transform .5s var(--ease)}
+.pill:hover i{transform:rotate(-45deg)}
+.pill i svg{width:15px;height:15px}
+.pill.dk{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pill.dk i{background:#fff;color:var(--ink)}
+
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sh{display:grid;gap:10px;margin-bottom:30px}
+.sh .t{font-family:'Oswald';font-weight:300;font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-.01em}
+.sh p{color:var(--ink2);max-width:36em}
+.kk{color:var(--ink3)}
+.steps{display:grid;border-top:1px solid var(--line)}
+@media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
+@media (min-width:860px){.step{border-bottom:0;border-right:1px solid var(--line);padding:26px 26px 26px 0}.step+.step{padding-left:26px}.step:last-child{border-right:0}}
+.step .n{font-family:'Anton';font-size:44px;line-height:1;color:#fff;-webkit-text-stroke:1px #b9b9b4}
+.step b{display:block;font-family:'Oswald';font-weight:500;font-size:20px;margin-top:10px}
+.step span{color:var(--ink2);font-size:14.5px}
+
+.tabs{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;position:relative;padding:12px 0;color:var(--ink3);transition:color .3s}
+.tabs button[aria-selected=true]{color:var(--ink)}
+.tabs button[aria-selected=true]::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink)}
+.lg{display:grid;gap:30px}
+@media (min-width:900px){.lg{grid-template-columns:1.4fr .8fr;gap:60px}}
+.lg h2{font-family:'Oswald';font-weight:300;font-size:clamp(30px,4.6vw,46px);line-height:1.05}
+.lg .w{color:var(--ink2);margin-top:10px}
+.ll{list-style:none;padding:0;margin-top:22px;border-top:1px solid var(--line)}
+.ll li{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:14px 0;border-bottom:1px solid var(--line);animation:vin .6s var(--ease) both}
+.ll li b{font-family:'Oswald';font-weight:500;color:var(--ink3);font-size:13px;letter-spacing:.08em;padding-top:2px}
+.note{margin-top:18px;font-size:14px;color:var(--ink2);padding-left:14px;border-left:2px solid var(--acc)}
+.rec{align-self:start;border:1px solid var(--line);border-radius:22px;padding:26px;position:sticky;top:120px}
+.rec h3{font-family:'Oswald';font-weight:400;font-size:26px;line-height:1.1;margin-top:8px}
+.rec p{color:var(--ink2);font-size:14.5px;margin-top:8px}
+.rec .pr{font-family:'Anton';font-size:34px;margin:18px 0}
+
+.list{border-top:1px solid var(--line)}
+.it{display:grid;gap:14px;padding:24px 0;border-bottom:1px solid var(--line);animation:vin .6s var(--ease) both}
+@media (min-width:900px){.it{grid-template-columns:1.5fr .7fr .6fr auto;align-items:center;gap:30px}}
+.it h2{font-family:'Oswald';font-weight:300;font-size:clamp(26px,3.6vw,36px);line-height:1.05}
+.it p{color:var(--ink2);font-size:14.5px;margin-top:6px;max-width:34em}
+.it .m{color:var(--ink2)}
+.it .pill{justify-self:start}
+.it .pr{font-family:'Anton';font-size:28px;line-height:1}
+.it .pr small{display:block;font-family:'DM Sans';font-size:12.5px;color:var(--ink3);margin-top:4px}
+.tg{display:inline-block;margin-bottom:8px;color:var(--acc)}
+.pol{display:grid;margin-top:30px;border-top:1px solid var(--line)}
+@media (min-width:860px){.pol{grid-template-columns:repeat(3,1fr)}}
+.pol div{padding:16px 16px 16px 0;color:var(--ink2);font-size:14.5px;border-bottom:1px solid var(--line)}
+.small{color:var(--ink3);font-size:13px;margin-top:16px}
+
+.bk{position:relative;overflow:hidden}
+.bk .mq{position:relative;top:0;margin-bottom:-50px}
+.shelf{display:grid;gap:18px;position:relative}
+@media (min-width:860px){.shelf{grid-template-columns:repeat(3,1fr)}}
+.book{border:1px solid var(--line);border-radius:22px;padding:26px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.book:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(0,0,0,.08)}
+.book .cv{height:120px;border-radius:12px;background:linear-gradient(135deg,#f4f4f2,#e9e9e6);display:grid;place-items:center;color:#a9a9a4}
+.book .cv svg{width:56px;height:56px}
+.book b{font-family:'Oswald';font-weight:300;font-size:28px;line-height:1.1;margin-top:18px;display:block}
+.book span{color:var(--ink2);font-size:14px}
+
+.cg{display:grid;gap:40px}
+@media (min-width:900px){.cg{grid-template-columns:1fr 1fr;gap:70px}}
+.rows{border-top:1px solid var(--line);margin-top:26px}
+.rows div{display:flex;justify-content:space-between;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.rows span:last-child{color:var(--ink3)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;font-weight:500}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:'+';font-family:'Big Shoulders';font-weight:800;color:var(--yel);font-size:22px;line-height:1;transition:transform .3s var(--ease)}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq p{color:var(--txt2);margin-top:8px;font-size:15px}
+.faq summary::after{content:'';flex:none;width:10px;height:10px;margin-top:6px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:rotate(45deg);transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq p{color:var(--ink2);margin-top:10px;font-size:14.5px}
 
-footer{margin-top:26px;border-top:1px solid #000;box-shadow:0 -1px 0 #2a3136;background:#101316;color:var(--txt2);padding:20px 0 96px;font-size:14px}
-.frow{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between}
-footer button{color:var(--txt);text-decoration:underline;text-underline-offset:3px}
-.wa{position:fixed;right:14px;bottom:14px;z-index:50;width:60px;height:60px;border-radius:50%;background:linear-gradient(#4be083,#22a653);color:#fff;display:grid;place-items:center;box-shadow:0 4px 0 #157a3a,0 10px 24px rgba(0,0,0,.45);text-decoration:none}
-.wa:active{transform:translateY(4px);box-shadow:0 0 0 #157a3a,0 4px 10px rgba(0,0,0,.4)}
-.wa svg{width:30px;height:30px}
-.wa::after{content:'';position:absolute;top:4px;right:4px;width:11px;height:11px;border-radius:50%;background:var(--led);border:2px solid #0b2a16;animation:blink 1.4s steps(2) infinite}
-
-/* arranque */
-.boot{position:fixed;inset:0;z-index:100;background:#000;display:grid;place-items:center;transition:opacity .5s var(--ease)}
-.boot.off{opacity:0;pointer-events:none}
-.boot div{width:min(280px,70vw);text-align:center}
-.boot .ovl{font-size:16px}
-.boot .bar{margin-top:14px;height:6px}
-.boot .bar i{animation:fill 1.1s var(--ease) both}
-.boot .scanline{position:fixed;left:0;right:0;top:50%;height:2px;background:#dff9ff;box-shadow:0 0 30px 6px var(--cy);transform:scaleX(0);animation:crt .5s var(--ease) forwards}
-@keyframes crt{to{transform:scaleX(1);opacity:0}}
-
-dialog{border:0;border-radius:16px;padding:22px;max-width:min(520px,92vw);background:#0c1012;color:var(--txt);border:1px solid var(--line)}
-dialog::backdrop{background:rgba(0,0,0,.7)}
-dialog h2{font-size:30px;margin-bottom:8px}
-dialog p{color:var(--txt2);margin-top:8px}
-dialog .key{margin-top:16px}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes blink{50%{opacity:.25}}
+.ico path,.ico circle,.ico rect,.ico line,.ico polyline{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+footer{border-top:1px solid var(--line);padding:26px 0 96px;color:var(--ink3);font-size:13px}
+.fr{display:flex;flex-wrap:wrap;gap:12px 22px;justify-content:space-between;align-items:center}
+footer button{color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:50;width:56px;height:56px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.22);transition:transform .5s var(--ease)}
+.wa:hover{transform:scale(1.07)}
+.wa svg{width:26px;height:26px}
+.wa::after{content:'';position:absolute;top:3px;right:3px;width:12px;height:12px;border-radius:50%;background:#25d366;border:2px solid #fff}
+dialog{border:1px solid var(--line);border-radius:20px;padding:26px;max-width:min(520px,92vw);color:var(--ink)}
+dialog::backdrop{background:rgba(17,18,20,.45)}
+dialog h2{font-family:'Oswald';font-weight:300;font-size:32px;margin-bottom:8px}
+dialog p{color:var(--ink2);margin-top:8px}
+dialog .pill{margin-top:18px}
 body.still *,body.still *::before,body.still *::after,body.away *,body.away *::before,body.away *::after{animation-play-state:paused!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.boot{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="boot" id="boot" aria-hidden="true"><span class="scanline"></span><div><span class="ovl">MT · SCAN</span><div class="bar"><i></i></div></div></div>
 <aside class="draft" aria-label="Aviso" data-i="draft">Versión de prueba: precios, contactos y foto por confirmar.</aside>
 <header>
-  <div class="wrap hd">
-    <div>
-      <div class="top">
-        <a class="brand" href="#inicio" data-go="inicio" aria-label="Maverly Tenías, inicio">
-          <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#0b0e10"/><g class="bore"><circle cx="20" cy="17" r="11" fill="none" stroke="#e9eae5" stroke-width="5"/><circle cx="20" cy="17" r="11" fill="none" stroke="#5fd3ff" stroke-width="1.6" stroke-dasharray="6 63"/></g><g class="tb"><rect x="5" y="27" width="30" height="3.5" rx="1.75" fill="#43e07a"/><rect x="13" y="31" width="3" height="5" fill="#868b84"/></g></svg>
-          <span class="bn">Maverly Tenías<small data-i="role">Técnica radióloga</small></span>
-        </a>
-        <span class="sp"></span>
-        <span class="stat" role="status"><i class="led on"></i><span id="statT">LISTO</span></span>
-        <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <div class="nl cap">
+        <a class="lk" href="#aprende" data-go="aprende" data-i="t2">Aprende</a>
+        <a class="lk" href="#clases" data-go="clases" data-i="t3">Clases</a>
+        <a class="lk" href="#libros" data-go="libros" data-i="t4">Libros</a>
       </div>
-      <div class="clk clkm"><span>LEIPZIG <b class="cl1">--:--</b></span><span>CARACAS <b class="cl2">--:--</b></span></div>
-    </div>
-    <nav class="fkeys" role="tablist" aria-label="Secciones">
-      <button class="key fk" role="tab" type="button" data-go="inicio" aria-selected="true" aria-controls="v-inicio"><span class="fn">F1<i class="led"></i></span><span data-i="t1">Inicio</span></button>
-      <button class="key fk" role="tab" type="button" data-go="aprende" aria-selected="false" aria-controls="v-aprende"><span class="fn">F2<i class="led"></i></span><span data-i="t2">Aprende</span></button>
-      <button class="key fk" role="tab" type="button" data-go="servicios" aria-selected="false" aria-controls="v-servicios"><span class="fn">F3<i class="led"></i></span><span data-i="t3">Clases</span></button>
-      <button class="key fk" role="tab" type="button" data-go="libros" aria-selected="false" aria-controls="v-libros"><span class="fn">F4<i class="led"></i></span><span data-i="t4">Libros</span></button>
-      <button class="key fk" role="tab" type="button" data-go="contacto" aria-selected="false" aria-controls="v-contacto"><span class="fn">F5<i class="led"></i></span><span data-i="t5">Contacto</span></button>
+      <a class="logo" href="#inicio" data-go="inicio" aria-label="Maverly Tenías, inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#111214" stroke-width="1.4"/><path d="M9.5 23V11l7.5 8.6L24.5 11v12" fill="none" stroke="#111214" stroke-width="2" stroke-linejoin="round"/></svg><span>MAVERLY</span></a>
+      <div class="nr cap">
+        <a class="lk" href="#contacto" data-go="contacto" data-i="t5">Contacto</a>
+        <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+        <a class="rnd" href="#clases" data-go="clases" aria-label="Reservar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></a>
+      </div>
+    </nav>
+    <nav class="mrow cap" aria-label="Secciones">
+      <a class="lk" href="#inicio" data-go="inicio" data-i="t1">Inicio</a>
+      <a class="lk" href="#aprende" data-go="aprende" data-i="t2">Aprende</a>
+      <a class="lk" href="#clases" data-go="clases" data-i="t3">Clases</a>
+      <a class="lk" href="#libros" data-go="libros" data-i="t4">Libros</a>
+      <a class="lk" href="#contacto" data-go="contacto" data-i="t5">Contacto</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-<section class="view on" id="v-inicio" role="tabpanel" aria-label="Inicio">
-  <div class="hero">
-    <div>
-      <span class="ovl" data-i="kick">VENEZUELA · ALEMANIA · ES / DE</span>
-      <h1 data-ih="h1">Radiología <em>desde dentro</em></h1>
-      <p class="lead" data-i="lead">Soy técnica radióloga y he trabajado en Venezuela y en Alemania. Te enseño y te acompaño online, en español y en alemán.</p>
-      <div class="keys">
-        <a class="key go" href="#servicios" data-go="servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span data-i="cta1">Reservar asesoría</span></a>
-        <a class="key" href="#aprende" data-go="aprende"><span data-i="cta2">Qué vas a aprender</span></a>
-      </div>
-      <div class="clk clkd" style="margin-top:18px"><span>LEIPZIG <b class="cl1">--:--</b></span><span>CARACAS <b class="cl2">--:--</b></span></div>
+<main>
+<section class="view on" id="v-inicio" aria-label="Inicio">
+  <div class="wrap show">
+    <div class="meta cap"><span data-i="mL">Técnica radióloga · Venezuela → Alemania</span><span class="r" data-i="mR">Clases y asesorías online · ES / DE</span></div>
+    <div class="stage" id="stage">
+      <div class="mq" id="mq" aria-hidden="true"><div class="tr" id="mqt"></div></div>
+      <div class="orbit" aria-hidden="true"><svg viewBox="0 0 1000 300"><path class="back" d="M60 150A440 120 0 0 1 940 150"/><path class="front" d="M60 150A440 120 0 0 0 940 150"/><g id="dots"></g></svg></div>
+      <div class="side l" aria-hidden="true"><img src="img/mav-sk.webp" width="300" height="246" alt=""></div>
+      <div class="side r" aria-hidden="true"><img src="img/mav-duo.webp" width="300" height="246" alt=""></div>
+      <div class="hero-img" id="himg"><img src="img/mav-cut.webp" srcset="img/mav-cut-s.webp 480w, img/mav-cut.webp 760w" sizes="(min-width:860px) 560px, 80vw" width="760" height="623" alt="Maverly Tenías, técnica radióloga" fetchpriority="high"></div>
+      <button class="arr p" type="button" id="prev" aria-label="Anterior"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arr n" type="button" id="next" aria-label="Siguiente"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-    <div>
-      <div class="mon">
-        <div class="scr recon" id="scr">
-          <img class="c" src="img/maverly.webp" srcset="img/maverly-s.webp 480w, img/maverly.webp 800w" sizes="(min-width:900px) 520px, 94vw" width="800" height="800" alt="Maverly Tenías con uniforme de radiología" fetchpriority="high">
-          <img class="g" id="imgG" src="img/maverly.webp" srcset="img/maverly-s.webp 480w, img/maverly.webp 800w" sizes="(min-width:900px) 520px, 94vw" width="800" height="800" alt="">
-          <img class="x" id="imgX" src="img/maverly.webp" srcset="img/maverly-s.webp 480w, img/maverly.webp 800w" sizes="(min-width:900px) 520px, 94vw" width="800" height="800" alt="">
-          <div class="bands" id="bands" aria-hidden="true"></div>
-          <span class="xh" aria-hidden="true"></span><span class="rul" aria-hidden="true"></span>
-          <div class="ov tl" aria-hidden="true"><b>TENÍAS, MAVERLY</b><br><span data-i="ovRole">TÉC. RADIÓLOGA</span><br>VE · DE</div>
-          <div class="ov tr" aria-hidden="true"><span data-i="ovSer">SERIE 1</span><br>IMG <span id="imgN">01</span>/48</div>
-          <div class="ov bl" aria-hidden="true">KV 120<br>MA 200</div>
-          <div class="ov br" aria-hidden="true">W <span id="wv">400</span><br>L <span id="lv">40</span></div>
-        </div>
-        <div class="ctl">
-          <label for="win" data-i="win">VENTANA</label>
-          <input id="win" type="range" min="0" max="100" value="0">
-          <div class="tk" aria-hidden="true"><span data-i="w0">COLOR</span><span data-i="w1">TAC</span><span data-i="w2">RAYOS X</span></div>
-        </div>
-      </div>
+    <div class="foot" aria-live="polite">
+      <p id="fd"></p>
+      <h1 id="ft">Maverly Tenías</h1>
+      <a class="pill act" id="fb" href="#aprende"><span data-i="det">Ver detalles</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
     </div>
   </div>
-  <div class="sec">
-    <div class="panel">
-      <span class="ovl" data-i="protK">SELECCIONAR PROTOCOLO</span>
-      <h2 class="h" data-i="whoT">¿Quién eres?</h2>
-      <p class="sub" data-i="whoS">Elige tu caso y te muestro qué vas a aprender y qué servicio te conviene.</p>
-      <ul class="prots" id="prots"></ul>
-    </div>
-  </div>
-  <div class="sec">
-    <div class="panel">
-      <span class="ovl" data-i="flowK">SECUENCIA</span>
-      <h2 class="h" data-i="howT">Reservar toma 2 minutos</h2>
-      <div class="flow" id="flow"></div>
-      <div class="bar" aria-hidden="true"><i></i></div>
-    </div>
-  </div>
+  <div class="sec"><div class="wrap">
+    <div class="sh"><span class="cap kk" data-i="howK">Cómo funciona</span><h2 class="t" data-i="howT">Reservar toma dos minutos</h2></div>
+    <div class="steps" id="steps"></div>
+    <div style="margin-top:30px"><a class="pill dk" href="#clases" data-go="clases"><span data-i="cta1">Reservar asesoría</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+  </div></div>
 </section>
 
-<section class="view" id="v-aprende" role="tabpanel" aria-label="Aprende">
-  <div class="sec">
-    <span class="ovl" data-i="protK">SELECCIONAR PROTOCOLO</span>
-    <h1 class="h" data-i="apT">Qué vas a aprender</h1>
-    <p class="sub" data-i="apS">Cada persona llega con una meta distinta. Elige la tuya.</p>
-    <div class="psel" role="tablist" aria-label="Protocolo" id="psel"></div>
-    <div class="lgrid" id="learn"></div>
-  </div>
+<section class="view" id="v-aprende" aria-label="Aprende">
+  <div class="sec" style="border-top:0"><div class="wrap">
+    <div class="sh"><span class="cap kk" data-i="apK">Qué vas a aprender</span><h1 class="t" data-i="apT">Una ruta para cada meta</h1><p data-i="apS">Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.</p></div>
+    <div class="tabs cap" role="tablist" aria-label="Tu caso" id="tabs"></div>
+    <div class="lg" id="learn"></div>
+  </div></div>
 </section>
 
-<section class="view" id="v-servicios" role="tabpanel" aria-label="Clases y asesorías">
-  <div class="sec">
-    <span class="ovl" data-i="wlK">LISTA DE TRABAJO</span>
-    <h1 class="h" data-i="svT">Clases y asesorías online</h1>
-    <p class="sub" data-i="svS">Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.</p>
-    <div class="wl">
-      <div class="wlh" aria-hidden="true"><span data-i="cS">SERVICIO</span><span data-i="cD">DURACIÓN</span><span data-i="cM">MODALIDAD</span><span data-i="cP">PRECIO</span><span></span></div>
-      <div id="wl" style="display:grid;gap:10px"></div>
-    </div>
-    <p class="note" data-i="svN">Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.</p>
+<section class="view" id="v-clases" aria-label="Clases y asesorías">
+  <div class="sec" style="border-top:0"><div class="wrap">
+    <div class="sh"><span class="cap kk" data-i="svK">Clases y asesorías</span><h1 class="t" data-i="svT">Online, en vivo y a tu hora</h1><p data-i="svS">Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.</p></div>
+    <div class="list" id="list"></div>
+    <p class="small" data-i="svN">Precios de muestra.</p>
     <div class="pol" id="pol"></div>
-  </div>
+  </div></div>
 </section>
 
-<section class="view" id="v-libros" role="tabpanel" aria-label="Libros">
-  <div class="books">
-    <div class="stars" id="stars" aria-hidden="true"></div>
-    <div style="position:relative">
-      <span class="ovl" data-i="bkK">ARCHIVO PERSONAL</span>
-      <h1 class="bh" data-i="bkT">También escribo fantasía</h1>
-      <p class="sub" data-i="bkS">Historias sobre la familia, para niños y para adultos.</p>
+<section class="view" id="v-libros" aria-label="Libros">
+  <div class="sec bk" style="border-top:0">
+    <div class="mq" aria-hidden="true"><div class="tr" id="mqb"></div></div>
+    <div class="wrap">
+      <div class="sh"><span class="cap kk" data-i="bkK">Libros</span><h1 class="t" data-i="bkT">También escribo fantasía</h1><p data-i="bkS">Historias sobre la familia, para niños y para adultos.</p></div>
       <div class="shelf" id="shelf"></div>
-      <a class="key" id="bkCta" href="#" target="_blank" rel="noopener"><span data-i="bkC">Avísame cuando salgan</span></a>
+      <div style="margin-top:30px"><a class="pill" id="bkCta" href="#" target="_blank" rel="noopener"><span data-i="bkC">Avísame cuando salgan</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
     </div>
   </div>
 </section>
 
-<section class="view" id="v-contacto" role="tabpanel" aria-label="Contacto">
-  <div class="sec">
-    <span class="ovl" data-i="coK">INTERCOMUNICADOR</span>
-    <h1 class="h" data-i="coT">Hablemos</h1>
-    <p class="sub" data-i="coS">Respondo por WhatsApp o por correo, normalmente en menos de un día.</p>
-    <div class="cgrid">
-      <div class="panel">
-        <div class="grill" aria-hidden="true"></div><div class="speak" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <a class="key go" id="waLink" href="#" target="_blank" rel="noopener" style="margin-top:14px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="talk">Hablar por WhatsApp</span></a>
-        <div class="clinks">
-          <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>Instagram<small data-i="tbc">por confirmar</small></span></div>
-          <div><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span data-i="mail">Correo<small>por confirmar</small></span></div>
-        </div>
-      </div>
-      <div class="panel faq">
-        <span class="ovl" data-i="faqK">MANUAL DEL OPERADOR</span>
-        <h2 style="font-size:34px;margin:6px 0 4px" data-i="faqT">Preguntas frecuentes</h2>
-        <div id="faq"></div>
-      </div>
+<section class="view" id="v-contacto" aria-label="Contacto">
+  <div class="sec" style="border-top:0"><div class="wrap cg">
+    <div>
+      <div class="sh"><span class="cap kk" data-i="coK">Contacto</span><h1 class="t" data-i="coT">Hablemos</h1><p data-i="coS">Respondo por WhatsApp o por correo.</p></div>
+      <a class="pill dk" id="waLink" href="#" target="_blank" rel="noopener"><span>WhatsApp</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+      <div class="rows"><div><span>WhatsApp</span><span data-i="tbc">por confirmar</span></div><div><span>Instagram</span><span data-i="tbc2">por confirmar</span></div><div><span data-i="mailL">Correo</span><span data-i="tbc3">por confirmar</span></div></div>
     </div>
-  </div>
+    <div class="faq"><h2 class="os" style="font-weight:300;font-size:34px;margin-bottom:18px" data-i="faqT">Preguntas frecuentes</h2><div id="faq"></div></div>
+  </div></div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap frow">
+  <div class="wrap fr">
     <span>© 2027 Maverly Tenías</span>
-    <span style="display:flex;gap:16px;flex-wrap:wrap"><button type="button" data-dlg="imp">Impressum</button><button type="button" data-dlg="dsg" data-i="priv">Privacidad</button><button type="button" id="still" data-i="pause">Pausar animaciones</button></span>
+    <span style="display:flex;gap:18px;flex-wrap:wrap"><button type="button" data-dlg="imp">Impressum</button><button type="button" data-dlg="dsg" data-i="priv">Privacidad</button><button type="button" id="still" data-i="pause">Pausar animaciones</button></span>
   </div>
   <a class="wa" id="waFab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1.1.2-3.6-.8-3-1.2-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.3 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
 </footer>
 
-<dialog id="dlg"><h2 id="dlgT">Impressum</h2><div id="dlgB"></div><form method="dialog"><button class="key" type="submit" data-i="close">Cerrar</button></form></dialog>
+<dialog id="dlg"><h2 id="dlgT">Impressum</h2><div id="dlgB"></div><form method="dialog"><button class="pill" type="submit"><span data-i="close">Cerrar</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i></button></form></dialog>
 
 <script>
 const CAL='';   // enlace de Cal.com cuando esté creado
@@ -418,35 +338,36 @@ tree:'<path d="M12 21v-6M12 15c-4 0-7-2.5-7-6a7 7 0 0 1 14 0c0 3.5-3 6-7 6z"/><p
 };
 
 const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
-draft:'Versión de prueba: precios, contactos y foto por confirmar.',role:'Técnica radióloga',ready:'LISTO',busy:'ADQUIRIENDO',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-kick:'VENEZUELA · ALEMANIA · ES / DE',h1:'Radiología <em>desde dentro</em>',lead:'Soy técnica radióloga y he trabajado en Venezuela y en Alemania. Te enseño y te acompaño online, en español y en alemán.',cta1:'Reservar asesoría',cta2:'Qué vas a aprender',
-ovRole:'TÉC. RADIÓLOGA',ovSer:'SERIE 1',win:'VENTANA',w0:'COLOR',w1:'TAC',w2:'RAYOS X',
-protK:'SELECCIONAR PROTOCOLO',whoT:'¿Quién eres?',whoS:'Elige tu caso y te muestro qué vas a aprender y qué servicio te conviene.',flowK:'SECUENCIA',howT:'Reservar toma 2 minutos',
-apT:'Qué vas a aprender',apS:'Cada persona llega con una meta distinta. Elige la tuya.',learnL:'Vas a aprender',fit:'EXAMEN RECOMENDADO',
-wlK:'LISTA DE TRABAJO',svT:'Clases y asesorías online',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',cS:'SERVICIO',cD:'DURACIÓN',cM:'MODALIDAD',cP:'PRECIO',
-svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',popular:'MÁS PEDIDO',free:'Gratis',seatsL:'Cupo máximo: 8',book:'Reservar',group:'Grupo',pp:'por persona',
-bkK:'ARCHIVO PERSONAL',bkT:'También escribo fantasía',bkS:'Historias sobre la familia, para niños y para adultos. Mundos mágicos con algo muy real en el centro: las personas que queremos.',bkC:'Avísame cuando salgan',soon:'Muy pronto',
-coK:'INTERCOMUNICADOR',coT:'Hablemos',coS:'Respondo por WhatsApp o por correo, normalmente en menos de un día.',talk:'Hablar por WhatsApp',tbc:'por confirmar',mail:'Correo<small>por confirmar</small>',faqK:'MANUAL DEL OPERADOR',faqT:'Preguntas frecuentes',
+draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
+mL:'Técnica radióloga · Venezuela → Alemania',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
+apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
+svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
+popular:'El más pedido',free:'Gratis',book:'Reservar',group:'En grupo, hasta 8 personas',one:'Individual',pp:'por persona',
+bkK:'Libros',bkT:'También escribo fantasía',bkS:'Historias sobre la familia, para niños y para adultos. Mundos mágicos con algo muy real en el centro: las personas que queremos.',bkC:'Avísame cuando salgan',bkW:'Fantasía',
+coK:'Contacto',coT:'Hablemos',coS:'Respondo por WhatsApp o por correo, normalmente en menos de un día.',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',faqT:'Preguntas frecuentes',
 priv:'Privacidad',pause:'Pausar animaciones',play:'Reanudar animaciones',close:'Cerrar',
 waMsg:'Hola Maverly, vi tu web y quiero información.',waBook:'Hola Maverly, quiero reservar: ',waBooks:'Hola Maverly, quiero saber cuándo salen tus libros.',
 impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección postal por confirmar.</p><p>Contacto: correo por confirmar.</p>',
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
-draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',role:'Radiologie-Fachkraft',ready:'BEREIT',busy:'AUFNAHME',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-kick:'VENEZUELA · DEUTSCHLAND · ES / DE',h1:'Radiologie <em>von innen</em>',lead:'Ich bin Radiologie-Fachkraft und habe in Venezuela und Deutschland gearbeitet. Ich unterrichte und begleite dich online, auf Spanisch und Deutsch.',cta1:'Beratung buchen',cta2:'Was du lernst',
-ovRole:'RADIOLOGIE-FACHKRAFT',ovSer:'SERIE 1',win:'FENSTER',w0:'FARBE',w1:'CT',w2:'RÖNTGEN',
-protK:'PROTOKOLL WÄHLEN',whoT:'Wer bist du?',whoS:'Wähle deine Situation und ich zeige dir, was du lernst und welches Angebot passt.',flowK:'ABLAUF',howT:'Buchen dauert 2 Minuten',
-apT:'Was du lernst',apS:'Jede Person kommt mit einem anderen Ziel. Wähle deins.',learnL:'Du lernst',fit:'EMPFOHLENE UNTERSUCHUNG',
-wlK:'ARBEITSLISTE',svT:'Online-Kurse und Beratung',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',cS:'ANGEBOT',cD:'DAUER',cM:'FORMAT',cP:'PREIS',
-svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',popular:'AM MEISTEN GEBUCHT',free:'Kostenlos',seatsL:'Maximal 8 Plätze',book:'Buchen',group:'Gruppe',pp:'pro Person',
-bkK:'PERSÖNLICHES ARCHIV',bkT:'Ich schreibe auch Fantasy',bkS:'Geschichten über Familie, für Kinder und Erwachsene. Magische Welten mit etwas sehr Echtem im Mittelpunkt: den Menschen, die wir lieben.',bkC:'Sag mir Bescheid, wenn sie erscheinen',soon:'Bald',
-coK:'GEGENSPRECHANLAGE',coT:'Lass uns reden',coS:'Ich antworte per WhatsApp oder E-Mail, meist innerhalb eines Tages.',talk:'Per WhatsApp sprechen',tbc:'wird bestätigt',mail:'E-Mail<small>wird bestätigt</small>',faqK:'BEDIENUNGSANLEITUNG',faqT:'Häufige Fragen',
+draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
+apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
+svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
+popular:'Am meisten gebucht',free:'Kostenlos',book:'Buchen',group:'In der Gruppe, bis 8 Personen',one:'Einzeln',pp:'pro Person',
+bkK:'Bücher',bkT:'Ich schreibe auch Fantasy',bkS:'Geschichten über Familie, für Kinder und Erwachsene. Magische Welten mit etwas sehr Echtem im Mittelpunkt: den Menschen, die wir lieben.',bkC:'Sag mir Bescheid, wenn sie erscheinen',bkW:'Fantasy',
+coK:'Kontakt',coT:'Lass uns reden',coS:'Ich antworte per WhatsApp oder E-Mail, meist innerhalb eines Tages.',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',faqT:'Häufige Fragen',
 priv:'Datenschutz',pause:'Animationen pausieren',play:'Animationen fortsetzen',close:'Schließen',
 waMsg:'Hallo Maverly, ich habe deine Website gesehen und möchte Informationen.',waBook:'Hallo Maverly, ich möchte buchen: ',waBooks:'Hallo Maverly, ich möchte wissen, wann deine Bücher erscheinen.',
 impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, Postanschrift folgt.</p><p>Kontakt: E-Mail folgt.</p>',
 dsgT:'Datenschutz',dsgB:'<p>Diese Website verwendet keine Cookies und kein Tracking. Schriften und Bilder werden von dieser Website selbst geladen.</p><p>Bei einer Buchung verarbeitet der Kalender Cal.com deine Daten (Name, E-Mail, WhatsApp), bei der Zahlung Stripe oder PayPal. Sie werden nur für deinen Termin genutzt. Vollständiger Text folgt.</p>'
 }};
+const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Estudiantes',de:'Studium'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
+const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología con mirada europea',de:'Radiologie mit europäischem Blick'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
 const AUD=[
 {id:'ank',ic:'doc',svc:'ase',
  es:{n:'Hago mi Anerkennung',d:'Estoy en Alemania homologando mi título de radiología.',h:'Tu homologación en Alemania, paso a paso',w:'Para técnicos en radiología que están en el proceso de reconocimiento (Anerkennung) o a punto de empezarlo.',
@@ -484,76 +405,71 @@ const BOOKS={es:[['moon','Título por confirmar','Fantasía para niños'],['cast
 
 
 let L='es';try{const s=localStorage.getItem('mvLang');if(s==='de'||s==='es')L=s;else if((navigator.language||'').startsWith('de'))L='de';}catch(e){}
-let AUDSEL='ank';
+let AUDSEL='ank',CUR=0,auto;
 const t=k=>T[L][k];
 const wa=msg=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
 const bookHref=s=>CAL?CAL:wa(t('waBook')+s[L].n);
 const money=s=>s.free?t('free'):[s.eur&&s.eur+' €',s.usd&&s.usd+' USD'].filter(Boolean).join(' · ');
-const pcode=i=>'P0'+(i+1);
+const mqHTML=w=>Array(6).fill(`<span data-t="${w}"></span>`).join('');
+
+function dots(){
+  const g=$('dots');if(!g.childNodes.length)g.innerHTML=AUD.map(()=>`<g class="dot"><circle class="ring" r="13"/><circle class="c" r="6"/></g>`).join('');
+  [...g.children].forEach((d,i)=>{let k=i-CUR;if(k>2)k-=4;if(k<-2)k+=4;const ang=Math.PI/2-k*0.45;const x=500+440*Math.cos(ang),y=150+120*Math.sin(ang);d.style.transform=`translate(${x}px,${y}px)`;d.classList.toggle('on',i===CUR);});
+}
+function slide(i,user){
+  CUR=(i+AUD.length)%AUD.length;const a=AUD[CUR];
+  const mq=$('mq');$('mqt').innerHTML=mqHTML(WORD[a.id][L]);mq.classList.remove('swap');void mq.offsetWidth;mq.classList.add('swap');
+  $('ft').innerHTML=`<span class="swapx">${TITLE[a.id][L]}</span>`;
+  $('fd').innerHTML=`<span class="swapx" style="animation-delay:.08s">${a[L].w}</span>`;
+  $('fb').dataset.aud=a.id;
+  const h=$('himg');h.classList.remove('bump');void h.offsetWidth;h.classList.add('bump');
+  dots();
+  if(user)restart();
+}
+function restart(){clearInterval(auto);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)auto=setInterval(()=>{if(!document.body.classList.contains('still')&&!document.hidden&&$('v-inicio').classList.contains('on'))slide(CUR+1)},6000);}
+$('prev').onclick=()=>slide(CUR-1,1);$('next').onclick=()=>slide(CUR+1,1);
+let sx=null;$('stage').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+$('stage').addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)slide(CUR+(d<0?1:-1),1);sx=null;});
 
 function render(){
   document.documentElement.lang=L;
   document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(v!==undefined){if(v.includes('<'))e.innerHTML=v;else e.textContent=v;}});
-  document.querySelectorAll('[data-ih]').forEach(e=>e.innerHTML=t(e.dataset.ih));
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
-  $('statT').textContent=t('ready');
   $('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');
-  $('prots').innerHTML=AUD.map((a,i)=>`<li><button type="button" class="prot" data-aud="${a.id}"><span class="pc">${pcode(i)}</span><span><b>${a[L].n}</b><span>${a[L].d}</span></span>${svg('arrow')}</button></li>`).join('');
-  $('flow').innerHTML=STEPS[L].map(([k,b,s])=>`<div class="fl"><b>${b}</b><span>${s}</span></div>`).join('');
+  slide(CUR);
+  $('steps').innerHTML=STEPS[L].map(([k,b,s],i)=>`<div class="step"><div class="n" aria-hidden="true">0${i+1}</div><b>${b}</b><span>${s}</span></div>`).join('');
   renderLearn();
-  $('wl').innerHTML=SVC.map((s,i)=>`<div class="row" style="animation-delay:${.06*i}s"><div>${s.top?`<span class="tagt">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p></div><div class="cells"><span><b>${s.dur}</b> MIN</span><span>${s.fmt==='grp'?`<span class="seats" title="${t('seatsL')}">${'<i></i>'.repeat(8)}</span>${t('group')}`:'1:1'}</span><span class="pr">${money(s)}${s.fmt==='grp'?` <small>${t('pp')}</small>`:''}</span></div><a class="key${s.top?' go':''}" href="${bookHref(s)}" target="_blank" rel="noopener">${svg('cal')}${t('book')}</a></div>`).join('');
-  $('pol').innerHTML=POL[L].map(([k,s])=>`<div>${svg(k)}<span>${s}</span></div>`).join('');
-  $('shelf').innerHTML=BOOKS[L].map(([k,b,s])=>`<div class="book"><em>${t('soon')}</em>${svg(k)}<b>${b}</b><span>${s}</span></div>`).join('');
+  $('list').innerHTML=SVC.map((s,i)=>`<div class="it" style="animation-delay:${.06*i}s"><div>${s.top?`<span class="tg cap">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p></div><div class="m">${s.dur} min<br>${s.fmt==='grp'?t('group'):t('one')}</div><div class="pr">${money(s)}${s.fmt==='grp'?`<small>${t('pp')}</small>`:''}</div><a class="pill${s.top?' dk':''}" href="${bookHref(s)}" target="_blank" rel="noopener"><span>${t('book')}</span>${ARW}</a></div>`).join('');
+  $('pol').innerHTML=POL[L].map(([k,s])=>`<div>${s}</div>`).join('');
+  $('mqb').innerHTML=mqHTML(t('bkW'));
+  $('shelf').innerHTML=BOOKS[L].map(([k,b,s])=>`<div class="book"><div class="cv">${svg(k)}</div><div><b>${b}</b><span>${s}</span></div></div>`).join('');
   $('faq').innerHTML=FAQ[L].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
   const w=wa(t('waMsg'));$('waLink').href=w;$('waFab').href=w;$('bkCta').href=wa(t('waBooks'));
 }
 function renderLearn(){
-  $('psel').innerHTML=AUD.map((a,i)=>`<button type="button" class="key" role="tab" aria-selected="${a.id===AUDSEL}" data-aud="${a.id}">${pcode(i)} · ${a[L].n}</button>`).join('');
-  const i=AUD.findIndex(x=>x.id===AUDSEL),a=AUD[i],s=SVC.find(x=>x.id===a.svc);
-  $('learn').innerHTML=`<div class="panel"><span class="ovl">${pcode(i)} · ${a[L].n.toUpperCase()}</span><h2>${a[L].h}</h2><p class="sub">${a[L].w}</p><p style="margin-top:14px;font-weight:600">${t('learnL')}:</p><ul class="llist">${a[L].L.map((x,j)=>`<li style="animation-delay:${.06*j}s"><span>${x}</span></li>`).join('')}</ul>${a[L].x?`<p class="note">${a[L].x}</p>`:''}</div><aside class="panel rec"><span class="ovl">${t('fit')}</span><h3>${s[L].n}</h3><p style="margin-top:6px">${s[L].d}</p><div class="price">${money(s)}</div><a class="key go" href="${bookHref(s)}" target="_blank" rel="noopener">${svg('cal')}${t('book')}</a></aside>`;
+  $('tabs').innerHTML=AUD.map(a=>`<button type="button" role="tab" aria-selected="${a.id===AUDSEL}" data-aud="${a.id}">${a[L].n}</button>`).join('');
+  const a=AUD.find(x=>x.id===AUDSEL),s=SVC.find(x=>x.id===a.svc);
+  $('learn').innerHTML=`<div><h2>${a[L].h}</h2><p class="w">${a[L].w}</p><ul class="ll">${a[L].L.map((x,j)=>`<li style="animation-delay:${.05*j}s"><b>0${j+1}</b><span>${x}</span></li>`).join('')}</ul>${a[L].x?`<p class="note">${a[L].x}</p>`:''}</div><aside class="rec"><span class="cap kk">${t('fit')}</span><h3>${s[L].n}</h3><p>${s[L].d}</p><div class="pr">${money(s)}</div><a class="pill dk" href="${bookHref(s)}" target="_blank" rel="noopener"><span>${t('book')}</span>${ARW}</a></aside>`;
 }
 
-/* ventana: color -> TAC -> rayos X */
-function setWin(v){
-  const g=Math.min(1,v/50),x=Math.max(0,(v-50)/50);
-  $('imgG').style.opacity=g;$('imgX').style.opacity=x;
-  $('wv').textContent=Math.round(400+v*16);$('lv').textContent=Math.round(40-v*.8);
-  $('imgN').textContent=String(1+Math.round(v*.47)).padStart(2,'0');
-}
-$('win').addEventListener('input',e=>setWin(+e.target.value));
-$('bands').innerHTML='<i></i>'.repeat(16);
-[...$('bands').children].forEach((b,i)=>b.style.animationDelay=(.25+i*.06)+'s');
-
-const VIEWS=['inicio','aprende','servicios','libros','contacto'];
-let busyT;
-function busy(){document.body.classList.add('busy');$('statT').textContent=t('busy');clearTimeout(busyT);busyT=setTimeout(()=>{document.body.classList.remove('busy');$('statT').textContent=t('ready');},700);}
+const VIEWS=['inicio','aprende','clases','libros','contacto'];
 function go(v,push=true){
   if(!VIEWS.includes(v))v='inicio';
   VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
-  document.querySelectorAll('.fk').forEach(b=>{const on=b.dataset.go===v;b.setAttribute('aria-selected',on);});
-  if(v==='inicio'){const s=$('scr');s.classList.remove('recon');void s.offsetWidth;s.classList.add('recon');}
-  busy();
+  document.querySelectorAll('.lk[data-go]').forEach(b=>{if(b.dataset.go===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');});
   if(push&&location.hash!=='#'+v)history.pushState(null,'','#'+v);
   window.scrollTo({top:0,behavior:'smooth'});
 }
 document.addEventListener('click',e=>{
-  const a=e.target.closest('[data-aud]');if(a){AUDSEL=a.dataset.aud;renderLearn();if(!a.closest('#psel'))go('aprende');else busy();return;}
+  const a=e.target.closest('[data-aud]');if(a){e.preventDefault();AUDSEL=a.dataset.aud;renderLearn();if(!a.closest('#tabs'))go('aprende');return;}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return;}
   const l=e.target.closest('[data-lang]');if(l){L=l.dataset.lang;try{localStorage.setItem('mvLang',L);}catch(e){}render();return;}
   const d=e.target.closest('[data-dlg]');if(d){$('dlgT').textContent=t(d.dataset.dlg+'T');$('dlgB').innerHTML=t(d.dataset.dlg+'B');$('dlg').showModal();}
 });
-document.addEventListener('keydown',e=>{const m=/^F([1-5])$/.exec(e.key);if(m){e.preventDefault();const b=document.querySelectorAll('.fk')[m[1]-1];b.classList.add('down');setTimeout(()=>b.classList.remove('down'),140);go(VIEWS[m[1]-1]);}});
 $('still').addEventListener('click',()=>{document.body.classList.toggle('still');$('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');});
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('away',document.hidden));
 window.addEventListener('popstate',()=>go(location.hash.slice(1),false));
-function clocks(){const f=z=>new Intl.DateTimeFormat('es',{hour:'2-digit',minute:'2-digit',hour12:false,timeZone:z}).format(new Date());document.querySelectorAll('.cl1').forEach(e=>e.textContent=f('Europe/Berlin'));document.querySelectorAll('.cl2').forEach(e=>e.textContent=f('America/Caracas'));}
-clocks();setInterval(clocks,30000);
-$('stars').innerHTML=Array.from({length:24},(_,i)=>`<span style="left:${(i*37)%100}%;top:${(i*53)%100}%;animation-delay:${-(i%7)*.5}s"></span>`).join('');
-render();setWin(0);go(location.hash.slice(1)||'inicio',false);
-/* arranque: solo la primera vez por sesión */
-(()=>{const b=$('boot');let seen=false;try{seen=sessionStorage.getItem('mvBoot');sessionStorage.setItem('mvBoot','1');}catch(e){}
- if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches){b.remove();return;}
- setTimeout(()=>{b.classList.add('off');setTimeout(()=>b.remove(),600);},1250);})();
+render();go(location.hash.slice(1)||'inicio',false);restart();
 </script>
 </body>
 </html>
