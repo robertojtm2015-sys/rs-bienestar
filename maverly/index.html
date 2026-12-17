@@ -33,9 +33,10 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .nr{justify-content:flex-end}
 .lk{position:relative;text-decoration:none;color:var(--ink2);padding:6px 0;transition:color .3s}
 .lk:hover,.lk[aria-current=page]{color:var(--ink)}
+.lk.home{display:inline-flex;align-items:center;gap:6px}.lk.home svg{width:15px;height:15px;margin-top:-2px}
 .lk[aria-current=page]::before{content:'';position:absolute;left:-11px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--acc)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo svg{width:34px;height:34px}
+.logo svg{width:34px;height:34px;overflow:visible}
 .logo span{font-family:'Oswald';font-weight:500;font-size:19px;letter-spacing:.06em}
 .lang{display:flex;gap:2px;font-family:'Oswald';font-weight:500;font-size:12px;letter-spacing:.1em}
 .lang button{padding:4px 6px;color:var(--ink3);border-radius:4px}
@@ -132,7 +133,8 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
   .orbit{left:-2%;right:-2%;bottom:8%}
   .arr{bottom:0;width:38px;height:38px}
   .foot{grid-template-columns:1fr;text-align:center;gap:12px;padding-bottom:34px}
-  .foot h1{white-space:normal;font-size:clamp(32px,9vw,44px);order:-1}
+  .foot h1{white-space:normal;font-size:clamp(32px,9vw,44px)}
+  .foot>div{order:-1}
   .foot p{margin:0 auto;min-height:0}
   .foot .act{justify-self:center}
   .meta{font-size:10px;letter-spacing:.1em}
@@ -151,6 +153,18 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .sh .t{font-family:'Oswald';font-weight:300;font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-.01em}
 .sh p{color:var(--ink2);max-width:36em}
 .kk{color:var(--ink3)}
+.areas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:900px){.areas{grid-template-columns:repeat(4,1fr);gap:18px}}
+.area{border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s}
+.area:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(30,111,217,.10);border-color:#cfe0f7}
+.area .ai{width:48px;height:48px;border-radius:14px;background:#eaf2fd;color:var(--acc);display:grid;place-items:center;margin-bottom:14px}
+.area .ai svg{width:26px;height:26px}
+.area b{display:block;font-family:'Oswald';font-weight:500;font-size:19px;line-height:1.15}
+.area span{display:block;color:var(--ink2);font-size:14px;margin-top:6px}
+.ecg{display:block;width:min(420px,80%);height:28px;margin:6px auto 0}
+.ecg path{fill:none;stroke:var(--acc);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ecg 4s linear infinite}
+@keyframes ecg{0%{stroke-dashoffset:1;opacity:1}65%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.back{margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .steps{display:grid;border-top:1px solid var(--line)}
 @media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
 .step{padding:22px 22px 22px 0;border-bottom:1px solid var(--line)}
@@ -239,11 +253,12 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
   <div class="wrap">
     <nav class="nav" aria-label="Principal">
       <div class="nl cap">
+        <a class="lk home" href="#inicio" data-go="inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Inicio</span></a>
         <a class="lk" href="#aprende" data-go="aprende" data-i="t2">Aprende</a>
         <a class="lk" href="#clases" data-go="clases" data-i="t3">Clases</a>
         <a class="lk" href="#libros" data-go="libros" data-i="t4">Libros</a>
       </div>
-      <a class="logo" href="#inicio" data-go="inicio" aria-label="Maverly Tenías, inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#111214" stroke-width="1.4"/><path d="M9.5 23V11l7.5 8.6L24.5 11v12" fill="none" stroke="#111214" stroke-width="2" stroke-linejoin="round"/></svg><span>MAVERLY</span></a>
+      <a class="logo" href="#inicio" data-go="inicio" aria-label="Maverly Tenías, inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#111214" stroke-width="1.4"/><path d="M9.5 23V11l7.5 8.6L24.5 11v12" fill="none" stroke="#111214" stroke-width="2" stroke-linejoin="round"/><circle cx="28" cy="6" r="6" fill="#1e6fd9"/><path d="M28 3v6M25 6h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg><span>MAVERLY</span></a>
       <div class="nr cap">
         <a class="lk" href="#contacto" data-go="contacto" data-i="t5">Contacto</a>
         <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
@@ -251,7 +266,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       </div>
     </nav>
     <nav class="mrow cap" aria-label="Secciones">
-      <a class="lk" href="#inicio" data-go="inicio" data-i="t1">Inicio</a>
+      <a class="lk home" href="#inicio" data-go="inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Inicio</span></a>
       <a class="lk" href="#aprende" data-go="aprende" data-i="t2">Aprende</a>
       <a class="lk" href="#clases" data-go="clases" data-i="t3">Clases</a>
       <a class="lk" href="#libros" data-go="libros" data-i="t4">Libros</a>
@@ -273,9 +288,13 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     </div>
     <div class="foot" aria-live="polite">
       <p id="fd"></p>
-      <h1 id="ft">Maverly Tenías</h1>
+      <div><h1 id="ft">Maverly Tenías</h1><svg class="ecg" viewBox="0 0 420 28" aria-hidden="true"><path pathLength="1" d="M0 16h150l8-6 8 6h10l6-14 8 24 7-16 5 6h14l8-5 8 5H420"/></svg></div>
       <a class="pill act" id="fb" href="#aprende"><span data-i="det">Ver detalles</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
     </div>
+  </div></div>
+  <div class="sec health"><div class="wrap">
+    <div class="sh"><span class="cap kk" data-i="hK">Áreas de salud que enseño</span><h2 class="t" data-i="hT">Imagen médica, explicada claro</h2></div>
+    <div class="areas" id="areas"></div>
   </div></div>
   <div class="sec"><div class="wrap">
     <div class="sh"><span class="cap kk" data-i="howK">Cómo funciona</span><h2 class="t" data-i="howT">Reservar toma dos minutos</h2></div>
@@ -289,6 +308,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <div class="sh"><span class="cap kk" data-i="apK">Qué vas a aprender</span><h1 class="t" data-i="apT">Una ruta para cada meta</h1><p data-i="apS">Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.</p></div>
     <div class="tabs cap" role="tablist" aria-label="Tu caso" id="tabs"></div>
     <div class="lg" id="learn"></div>
+    <div class="back"><a class="pill" href="#inicio" data-go="inicio"><span data-i="backH">Volver al inicio</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i></a></div>
   </div></div>
 </section>
 
@@ -298,6 +318,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <div class="list" id="list"></div>
     <p class="small" data-i="svN">Precios de muestra.</p>
     <div class="pol" id="pol"></div>
+    <div class="back"><a class="pill" href="#inicio" data-go="inicio"><span data-i="backH">Volver al inicio</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i></a></div>
   </div></div>
 </section>
 
@@ -308,6 +329,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       <div class="sh"><span class="cap kk" data-i="bkK">Libros</span><h1 class="t" data-i="bkT">También escribo fantasía</h1><p data-i="bkS">Historias sobre la familia, para niños y para adultos.</p></div>
       <div class="shelf" id="shelf"></div>
       <div style="margin-top:30px"><a class="pill" id="bkCta" href="#" target="_blank" rel="noopener"><span data-i="bkC">Avísame cuando salgan</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+      <div class="back"><a class="pill" href="#inicio" data-go="inicio"><span data-i="backH">Volver al inicio</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i></a></div>
     </div>
   </div>
 </section>
@@ -320,7 +342,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       <div class="rows"><div><span>WhatsApp</span><span data-i="tbc">por confirmar</span></div><div><span>Instagram</span><span data-i="tbc2">por confirmar</span></div><div><span data-i="mailL">Correo</span><span data-i="tbc3">por confirmar</span></div></div>
     </div>
     <div class="faq"><h2 class="os" style="font-weight:300;font-size:34px;margin-bottom:18px" data-i="faqT">Preguntas frecuentes</h2><div id="faq"></div></div>
-  </div></div>
+  </div><div class="wrap"><div class="back"><a class="pill" href="#inicio" data-go="inicio"><span data-i="backH">Volver al inicio</span><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></i></a></div></div></div>
 </section>
 </main>
 
@@ -367,7 +389,7 @@ const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela → Alemania',hK:'Áreas de salud que enseño',hT:'Imagen médica, explicada claro',backH:'Volver al inicio',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
 svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
@@ -380,7 +402,7 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',hK:'Gesundheitsbereiche, die ich unterrichte',hT:'Medizinische Bildgebung, klar erklärt',backH:'Zurück zum Start',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
 svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
@@ -392,6 +414,9 @@ waMsg:'Hallo Maverly, ich habe deine Website gesehen und möchte Informationen.'
 impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, Postanschrift folgt.</p><p>Kontakt: E-Mail folgt.</p>',
 dsgT:'Datenschutz',dsgB:'<p>Diese Website verwendet keine Cookies und kein Tracking. Schriften und Bilder werden von dieser Website selbst geladen.</p><p>Bei einer Buchung verarbeitet der Kalender Cal.com deine Daten (Name, E-Mail, WhatsApp), bei der Zahlung Stripe oder PayPal. Sie werden nur für deinen Termin genutzt. Vollständiger Text folgt.</p>'
 }};
+const AREAS={es:[['xray','Rayos X','Radiografía convencional: posicionamiento y calidad de imagen.'],['ct','Tomografía (TAC)','Cómo funciona el escáner, cortes y contraste.'],['mri','Resonancia magnética','Seguridad, preparación del paciente y secuencias básicas.'],['shield','Protección radiológica','Cuidar al paciente y al personal de la radiación.']],de:[['xray','Röntgen','Konventionelles Röntgen: Einstelltechnik und Bildqualität.'],['ct','Computertomographie (CT)','Wie der Scanner funktioniert, Schichten und Kontrastmittel.'],['mri','Magnetresonanztomographie (MRT)','Sicherheit, Patientenvorbereitung und Grundsequenzen.'],['shield','Strahlenschutz','Patienten und Personal vor Strahlung schützen.']]};
+IC.ct='<circle cx="12" cy="11" r="7.5"/><circle cx="12" cy="11" r="3"/><path d="M2 20h20M7 20v-2M17 20v-2"/>';
+IC.mri='<rect x="3" y="5" width="18" height="12" rx="6"/><rect x="8" y="8.5" width="8" height="5" rx="2.5"/><path d="M4 21h16"/>';
 const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Estudiantes',de:'Studium'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
 const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología con mirada europea',de:'Radiologie mit europäischem Blick'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
 const AUD=[
@@ -463,6 +488,7 @@ function render(){
   document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
   $('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');
   slide(CUR);
+  $('areas').innerHTML=AREAS[L].map(([k,b,s])=>`<div class="area"><span class="ai">${svg(k)}</span><b>${b}</b><span>${s}</span></div>`).join('');
   $('steps').innerHTML=STEPS[L].map(([k,b,s],i)=>`<div class="step"><div class="n" aria-hidden="true">0${i+1}</div><b>${b}</b><span>${s}</span></div>`).join('');
   renderLearn();
   $('list').innerHTML=SVC.map((s,i)=>`<div class="it" style="animation-delay:${.06*i}s"><div>${s.top?`<span class="tg cap">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p></div><div class="m">${s.dur} min<br>${s.fmt==='grp'?t('group'):t('one')}</div><div class="pr">${money(s)}${s.fmt==='grp'?`<small>${t('pp')}</small>`:''}</div><a class="pill${s.top?' dk':''}" href="${bookHref(s)}" target="_blank" rel="noopener"><span>${t('book')}</span>${ARW}</a></div>`).join('');
