@@ -1,0 +1,10 @@
+import { chromium } from '/opt/npm-tools/node_modules/playwright/index.mjs';
+import fs from 'fs';
+const axe=fs.readFileSync('node_modules/axe-core/axe.min.js','utf8');
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.goto('http://localhost:8091/index-preview.html');await p.waitForTimeout(3500);
+await p.evaluate(()=>scrollTo(0,420));await p.waitForTimeout(500);await p.screenshot({path:'/tmp/m1.jpg',quality:75});
+await p.tap('#ratePill');await p.waitForTimeout(2200);await p.screenshot({path:'/tmp/m2.jpg',quality:75});
+await p.addScriptTag({content:axe});const ax=await p.evaluate(async()=>(await axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa','wcag22aa','best-practice']})).violations.map(v=>v.id+':'+v.nodes.map(n=>n.target).join('|')));
+await p.tap('#waTipX');await p.tap('.tab[data-go=agendar]');await p.waitForTimeout(900);await p.screenshot({path:'/tmp/m3.jpg',quality:75,clip:{x:0,y:0,width:390,height:220}});
+console.log(JSON.stringify({ax,errs,pill:await p.evaluate(()=>!document.getElementById('ratePill').hidden)}));await b.close();
