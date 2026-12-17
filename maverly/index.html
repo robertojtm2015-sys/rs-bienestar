@@ -154,7 +154,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .sh p{color:var(--ink2);max-width:36em}
 .kk{color:var(--ink3)}
 .areas{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media (min-width:900px){.areas{grid-template-columns:repeat(4,1fr);gap:18px}}
+@media (min-width:900px){.areas{grid-template-columns:repeat(3,1fr);gap:18px}}
 .area{border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s}
 .area:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(30,111,217,.10);border-color:#cfe0f7}
 .area .ai{width:48px;height:48px;border-radius:14px;background:#eaf2fd;color:var(--acc);display:grid;place-items:center;margin-bottom:14px}
@@ -318,7 +318,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <p class="small" data-i="inN">Lista de congresos, cursos y fabricantes por confirmar con Maverly.</p>
   </div></div>
   <div class="sec health"><div class="wrap">
-    <div class="sh"><span class="cap kk" data-i="hK">Áreas de salud que enseño</span><h2 class="t" data-i="hT">Imagen médica, explicada claro</h2></div>
+    <div class="sh"><span class="cap kk" data-i="hK">Áreas en las que trabajo y enseño</span><h2 class="t" data-i="hT">Seis áreas de la imagen médica</h2></div>
     <div class="areas" id="areas"></div>
   </div></div>
   <div class="sec"><div class="wrap">
@@ -414,7 +414,7 @@ const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas de salud que enseño',hT:'Imagen médica, explicada claro',backH:'Volver al inicio',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas en las que trabajo y enseño',hT:'Seis áreas de la imagen médica',backH:'Volver al inicio',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
 svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
@@ -427,7 +427,7 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Gesundheitsbereiche, die ich unterrichte',hT:'Medizinische Bildgebung, klar erklärt',backH:'Zurück zum Start',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Bereiche, in denen ich arbeite und unterrichte',hT:'Sechs Bereiche der medizinischen Bildgebung',backH:'Zurück zum Start',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
 svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
@@ -439,7 +439,10 @@ waMsg:'Hallo Maverly, ich habe deine Website gesehen und möchte Informationen.'
 impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, Postanschrift folgt.</p><p>Kontakt: E-Mail folgt.</p>',
 dsgT:'Datenschutz',dsgB:'<p>Diese Website verwendet keine Cookies und kein Tracking. Schriften und Bilder werden von dieser Website selbst geladen.</p><p>Bei einer Buchung verarbeitet der Kalender Cal.com deine Daten (Name, E-Mail, WhatsApp), bei der Zahlung Stripe oder PayPal. Sie werden nur für deinen Termin genutzt. Vollständiger Text folgt.</p>'
 }};
-const AREAS={es:[['xray','Rayos X','Radiografía convencional: posicionamiento y calidad de imagen.'],['ct','Tomografía (TAC)','Cómo funciona el escáner, cortes y contraste.'],['mri','Resonancia magnética','Seguridad, preparación del paciente y secuencias básicas.'],['shield','Protección radiológica','Cuidar al paciente y al personal de la radiación.']],de:[['xray','Röntgen','Konventionelles Röntgen: Einstelltechnik und Bildqualität.'],['ct','Computertomographie (CT)','Wie der Scanner funktioniert, Schichten und Kontrastmittel.'],['mri','Magnetresonanztomographie (MRT)','Sicherheit, Patientenvorbereitung und Grundsequenzen.'],['shield','Strahlenschutz','Patienten und Personal vor Strahlung schützen.']]};
+const AREAS={es:[['xray','Rayos X','Radiografía convencional: posicionamiento y calidad de imagen.'],['mammo','Mamografía','Detección precoz del cáncer de mama: posicionamiento, compresión y trato a la paciente.'],['ct','Tomografía (TAC)','Cortes, protocolos y uso del contraste.'],['mri','Resonancia magnética','Seguridad del imán, preparación del paciente y secuencias básicas.'],['nuc','Medicina nuclear','Radiofármacos, gammagrafía y PET, con protección radiológica.'],['dexa','Densitometría','Medición de la densidad ósea (DXA) para detectar osteoporosis.']],de:[['xray','Röntgen','Konventionelles Röntgen: Einstelltechnik und Bildqualität.'],['mammo','Mammographie','Brustkrebs-Früherkennung: Einstellung, Kompression und Umgang mit Patientinnen.'],['ct','Computertomographie (CT)','Schichten, Protokolle und Kontrastmittel.'],['mri','Magnetresonanztomographie (MRT)','Magnetsicherheit, Patientenvorbereitung und Grundsequenzen.'],['nuc','Nuklearmedizin','Radiopharmaka, Szintigraphie und PET, mit Strahlenschutz.'],['dexa','Knochendichtemessung','Messung der Knochendichte (DXA) zur Erkennung von Osteoporose.']]};
+IC.mammo='<path d="M5 4h14M5 20h14M8 4v4M16 4v4"/><path d="M6 8h12v2.5c0 3-2.7 5.5-6 5.5s-6-2.5-6-5.5z"/>';
+IC.nuc='<circle cx="12" cy="12" r="1.8"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/>';
+IC.dexa='<path d="M7 5a2 2 0 1 1 3 1.7v10.6A2 2 0 1 1 7 19M17 5a2 2 0 1 0-3 1.7v10.6A2 2 0 1 0 17 19"/><path d="M3 21h18"/>';
 IC.ct='<circle cx="12" cy="11" r="7.5"/><circle cx="12" cy="11" r="3"/><path d="M2 20h20M7 20v-2M17 20v-2"/>';
 IC.mri='<rect x="3" y="5" width="18" height="12" rx="6"/><rect x="8" y="8.5" width="8" height="5" rx="2.5"/><path d="M4 21h16"/>';
 const PILLARS={es:[['globe','Congresos internacionales','Lo último en imagen médica, contado de primera mano.'],['cap','Weiterbildungen','Formación continua en Alemania, al ritmo de los cambios.'],['ct','Capacitación de fabricantes','Entrenamiento en los equipos de TAC, resonancia y rayos X con quienes los fabrican.']],de:[['globe','Internationale Kongresse','Das Neueste aus der medizinischen Bildgebung, aus erster Hand.'],['cap','Weiterbildungen','Kontinuierliche Fortbildung in Deutschland.'],['ct','Herstellerschulungen','Training an CT-, MRT- und Röntgengeräten bei den Herstellern selbst.']]};
