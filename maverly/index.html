@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maverly Tenías · Radiología: clases y asesorías online</title>
 <meta name="description" content="Técnica radióloga con experiencia en Venezuela y Alemania. Clases y asesorías online en español y alemán: Anerkennung, estudiantes de radiología, colegas y pacientes.">
 <meta name="theme-color" content="#ffffff">
@@ -16,7 +16,9 @@
 @font-face{font-family:'DM Sans';font-weight:500 700;font-display:swap;src:url(fonts/dm-sans-latin-600-normal.woff2) format('woff2')}
 :root{--ink:#111214;--ink2:#5d6166;--ink3:#6a6f75;--line:#e6e6e3;--pale:#f3f3f1;--bg:#ffffff;--acc:#1e6fd9;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%;overflow-x:clip}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden;max-width:100%}
+@supports (overflow:clip){html{overflow-x:clip}}
+main,header,footer,section{max-width:100vw}
 body{font:400 15.5px/1.6 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh}
 img,svg{display:block;max-width:100%}
 a{color:inherit}
@@ -228,10 +230,12 @@ header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdro
 .it .pill{justify-self:start}
 .it .pr{font-family:'Anton';font-size:28px;line-height:1}
 .it .pr small{display:block;font-family:'DM Sans';font-size:12.5px;color:var(--ink3);margin-top:4px}
+.crt{display:inline-flex;align-items:center;gap:5px;color:var(--acc);font-weight:600;font-size:13.5px}.crt svg{width:16px;height:16px}
 .tg{display:inline-block;margin-bottom:8px;color:var(--acc)}
+.pol svg{flex:none;width:20px;height:20px;color:var(--acc);margin-top:2px}
 .pol{display:grid;margin-top:30px;border-top:1px solid var(--line)}
-@media (min-width:860px){.pol{grid-template-columns:repeat(3,1fr)}}
-.pol div{padding:16px 16px 16px 0;color:var(--ink2);font-size:14.5px;border-bottom:1px solid var(--line)}
+@media (min-width:860px){.pol{grid-template-columns:repeat(2,1fr)}}
+.pol div{display:flex;gap:10px;align-items:flex-start;padding:16px 16px 16px 0;color:var(--ink2);font-size:14.5px;border-bottom:1px solid var(--line)}
 .small{color:var(--ink3);font-size:13px;margin-top:16px}
 
 .bk{position:relative;overflow:hidden}
@@ -271,6 +275,7 @@ dialog::backdrop{background:rgba(17,18,20,.45)}
 dialog h2{font-family:'Oswald';font-weight:300;font-size:32px;margin-bottom:8px}
 dialog p{color:var(--ink2);margin-top:8px}
 dialog .pill{margin-top:18px}
+@media (max-width:380px){.wrap{width:calc(100% - 28px)}.logo span{font-size:16px}.logo svg{width:30px;height:30px}.rbtn{padding:8px 10px;gap:6px;font-size:10.5px;letter-spacing:.08em}.lang{font-size:11px}.nr{gap:6px}.mrow{justify-content:flex-start;gap:14px}.mrow .lk{font-size:10.5px;letter-spacing:.08em}.foot h1{font-size:30px}.areas{grid-template-columns:1fr}.fbook{font-size:11.5px;padding:8px 12px}}
 body.still *,body.still *::before,body.still *::after,body.away *,body.away *::before,body.away *::after{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -306,7 +311,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
 <main>
 <section class="view on" id="v-inicio" aria-label="Inicio">
   <div class="hero"><div class="wrap show">
-    <div class="meta cap"><span data-i="mL">Técnica radióloga · Venezuela → Alemania</span><span class="r" data-i="mR">Clases y asesorías online · ES / DE</span></div>
+    <div class="meta cap"><span data-i="mL">Técnica radióloga · Venezuela → Alemania</span><span class="r" data-i="mR">Online para Latinoamérica y Alemania</span></div>
     <div class="stage" id="stage">
       <div class="mq" id="mq" aria-hidden="true"><div class="tr" id="mqt"></div></div>
       <div class="orbit" aria-hidden="true"><svg viewBox="0 0 1000 300"><path class="back" d="M60 150A440 120 0 0 1 940 150"/><path class="front" d="M60 150A440 120 0 0 0 940 150"/><g id="dots"></g></svg></div>
@@ -424,11 +429,11 @@ const xrHTML='<div class="xr"><img src="img/mav-cut-s.webp" width="480" height="
 const ARW='<i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>';
 const T={es:{
 draft:'Versión de prueba: precios, contactos y foto por confirmar.',t1:'Inicio',t2:'Aprende',t3:'Clases',t4:'Libros',t5:'Contacto',
-mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas en las que trabajo y enseño',hT:'Seis áreas de la imagen médica',backH:'Volver al inicio',modL:'Reservar este módulo',waMod:'Hola Maverly, quiero reservar el módulo de ',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Clases y asesorías online · ES / DE',det:'Ver detalles',
+mL:'Técnica radióloga · Venezuela → Alemania',inK:'Formación e innovación',inT:'Siempre al día con la tecnología',inS:'Congresos internacionales, Weiterbildungen y capacitaciones con los fabricantes de los equipos de imagen. Lo que aprendo, te lo enseño.',inN:'Lista de congresos, cursos y fabricantes por confirmar con Maverly.',tbcI:'por confirmar',hK:'Áreas en las que trabajo y enseño',hT:'Seis áreas de la imagen médica',backH:'Volver al inicio',modL:'Reservar este módulo',waMod:'Hola Maverly, quiero reservar el módulo de ',b1:'Cráneo',b4:'Clavícula',b5:'Costillas',b6:'Húmero',b7:'Cúbito y radio',mR:'Online para Latinoamérica y Alemania',det:'Ver detalles',
 howK:'Cómo funciona',howT:'Reservar toma dos minutos',cta1:'Reservar asesoría',
 apK:'Qué vas a aprender',apT:'Una ruta para cada meta',apS:'Elige tu caso: te muestro qué vas a aprender y qué servicio te conviene.',fit:'Te recomiendo',
-svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Eliges día y hora, pagas en el momento y recibes el enlace de la videollamada por correo.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
-popular:'El más pedido',free:'Gratis',book:'Reservar',group:'En grupo, hasta 8 personas',one:'Individual',pp:'por persona',
+svK:'Clases y asesorías',svT:'Online, en vivo y a tu hora',svS:'Desde cualquier país de Latinoamérica o desde Alemania: eliges día y hora, pagas en el momento y recibes el enlace por correo. Cada servicio incluye certificado de participación.',svN:'Precios de muestra. En euros para quien vive en Europa y en dólares para Latinoamérica.',
+popular:'El más pedido',certL:'Incluye certificado',free:'Gratis',book:'Reservar',group:'En grupo, hasta 8 personas',one:'Individual',pp:'por persona',
 bkK:'Libros',bkT:'También escribo fantasía',bkS:'Historias sobre la familia, para niños y para adultos. Mundos mágicos con algo muy real en el centro: las personas que queremos.',bkC:'Avísame cuando salgan',bkW:'Fantasía',
 coK:'Contacto',coT:'Hablemos',coS:'Respondo por WhatsApp o por correo, normalmente en menos de un día.',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',faqT:'Preguntas frecuentes',
 priv:'Privacidad',pause:'Pausar animaciones',play:'Reanudar animaciones',close:'Cerrar',
@@ -437,11 +442,11 @@ impT:'Impressum',impB:'<p>Angaben gemäß § 5 DDG: Maverly Tenías, dirección 
 dsgT:'Privacidad',dsgB:'<p>Esta web no usa cookies ni rastreadores. Las fuentes y las imágenes se cargan desde el propio sitio.</p><p>Al reservar, tus datos (nombre, correo, WhatsApp) los procesa la agenda Cal.com y, al pagar, Stripe o PayPal. Se usan solo para tu cita. Texto completo por confirmar.</p>'
 },de:{
 draft:'Testversion: Preise, Kontaktdaten und Foto werden noch bestätigt.',t1:'Start',t2:'Lernen',t3:'Kurse',t4:'Bücher',t5:'Kontakt',
-mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Bereiche, in denen ich arbeite und unterrichte',hT:'Sechs Bereiche der medizinischen Bildgebung',backH:'Zurück zum Start',modL:'Dieses Modul buchen',waMod:'Hallo Maverly, ich möchte das Modul buchen: ',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online-Kurse und Beratung · ES / DE',det:'Details ansehen',
+mL:'Radiologie-Fachkraft · Venezuela → Deutschland',inK:'Fortbildung und Innovation',inT:'Immer auf dem neuesten Stand der Technik',inS:'Internationale Kongresse, Weiterbildungen und Schulungen bei den Herstellern der Bildgebungsgeräte. Was ich lerne, gebe ich weiter.',inN:'Liste der Kongresse, Kurse und Hersteller wird mit Maverly bestätigt.',tbcI:'wird bestätigt',hK:'Bereiche, in denen ich arbeite und unterrichte',hT:'Sechs Bereiche der medizinischen Bildgebung',backH:'Zurück zum Start',modL:'Dieses Modul buchen',waMod:'Hallo Maverly, ich möchte das Modul buchen: ',b1:'Schädel',b4:'Schlüsselbein',b5:'Rippen',b6:'Oberarm',b7:'Elle und Speiche',mR:'Online für Lateinamerika und Deutschland',det:'Details ansehen',
 howK:'So funktioniert es',howT:'Buchen dauert zwei Minuten',cta1:'Beratung buchen',
 apK:'Was du lernst',apT:'Ein Weg für jedes Ziel',apS:'Wähle deine Situation: Ich zeige dir, was du lernst und welches Angebot passt.',fit:'Meine Empfehlung',
-svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Du wählst Tag und Uhrzeit, bezahlst direkt und bekommst den Link zur Videokonferenz per E-Mail.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
-popular:'Am meisten gebucht',free:'Kostenlos',book:'Buchen',group:'In der Gruppe, bis 8 Personen',one:'Einzeln',pp:'pro Person',
+svK:'Kurse und Beratung',svT:'Online, live und zu deiner Zeit',svS:'Aus jedem Land Lateinamerikas oder aus Deutschland: Tag und Uhrzeit wählen, direkt bezahlen, Link per E-Mail. Jedes Angebot mit Teilnahmebescheinigung.',svN:'Beispielpreise. In Euro für Europa, in US-Dollar für Lateinamerika.',
+popular:'Am meisten gebucht',certL:'Mit Bescheinigung',free:'Kostenlos',book:'Buchen',group:'In der Gruppe, bis 8 Personen',one:'Einzeln',pp:'pro Person',
 bkK:'Bücher',bkT:'Ich schreibe auch Fantasy',bkS:'Geschichten über Familie, für Kinder und Erwachsene. Magische Welten mit etwas sehr Echtem im Mittelpunkt: den Menschen, die wir lieben.',bkC:'Sag mir Bescheid, wenn sie erscheinen',bkW:'Fantasy',
 coK:'Kontakt',coT:'Lass uns reden',coS:'Ich antworte per WhatsApp oder E-Mail, meist innerhalb eines Tages.',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',faqT:'Häufige Fragen',
 priv:'Datenschutz',pause:'Animationen pausieren',play:'Animationen fortsetzen',close:'Schließen',
@@ -453,24 +458,25 @@ const AREAS={es:[['xray','Rayos X','Radiografía convencional: posicionamiento y
 IC.mammo='<path d="M5 4h14M5 20h14M8 4v4M16 4v4"/><path d="M6 8h12v2.5c0 3-2.7 5.5-6 5.5s-6-2.5-6-5.5z"/>';
 IC.nuc='<circle cx="12" cy="12" r="1.8"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/>';
 IC.dexa='<path d="M7 5a2 2 0 1 1 3 1.7v10.6A2 2 0 1 1 7 19M17 5a2 2 0 1 0-3 1.7v10.6A2 2 0 1 0 17 19"/><path d="M3 21h18"/>';
+IC.cert='<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 8.5h10M7 12h6"/><circle cx="16.5" cy="16.5" r="2.6"/><path d="M15.2 18.6 14.5 22l2-1 2 1-.7-3.4"/>';
 IC.ct='<circle cx="12" cy="11" r="7.5"/><circle cx="12" cy="11" r="3"/><path d="M2 20h20M7 20v-2M17 20v-2"/>';
 IC.mri='<rect x="3" y="5" width="18" height="12" rx="6"/><rect x="8" y="8.5" width="8" height="5" rx="2.5"/><path d="M4 21h16"/>';
 const PILLARS={es:[['globe','Congresos internacionales','Lo último en imagen médica, contado de primera mano.'],['cap','Weiterbildungen','Formación continua en Alemania, al ritmo de los cambios.'],['ct','Capacitación de fabricantes','Entrenamiento en los equipos de TAC, resonancia y rayos X con quienes los fabrican.']],de:[['globe','Internationale Kongresse','Das Neueste aus der medizinischen Bildgebung, aus erster Hand.'],['cap','Weiterbildungen','Kontinuierliche Fortbildung in Deutschland.'],['ct','Herstellerschulungen','Training an CT-, MRT- und Röntgengeräten bei den Herstellern selbst.']]};
 /* Formación real: completar con los datos de Maverly. Formato: [año, nombre, tipo, lugar u organizador] */
 const CERTS=[];
-const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Estudiantes',de:'Studium'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
-const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología con mirada europea',de:'Radiologie mit europäischem Blick'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
+const WORD={ank:{es:'Anerkennung',de:'Anerkennung'},est:{es:'Latinoamérica',de:'Lateinamerika'},col:{es:'Colegas',de:'Kollegen'},pac:{es:'Pacientes',de:'Patienten'}};
+const TITLE={ank:{es:'Tu Anerkennung en Alemania',de:'Deine Anerkennung'},est:{es:'Radiología actualizada para Latinoamérica',de:'Aktuelle Radiologie für Lateinamerika'},col:{es:'Más seguridad en alemán',de:'Mehr Sicherheit auf Deutsch'},pac:{es:'Llega tranquilo a tu estudio',de:'Entspannt zur Untersuchung'}};
 const AUD=[
+{id:'est',ic:'cap',svc:'gru',
+ es:{n:'Trabajo o estudio en Latinoamérica',d:'Quiero aplicar en mi país técnicas y estándares actualizados.',h:'Radiología actualizada, para aplicar en tu país',w:'Para técnicos, tecnólogos y estudiantes en Venezuela y toda Latinoamérica que quieren llevar a su hospital o clínica lo que se hace en Europa.',
+ L:['Posicionamiento en radiología convencional, explicado con casos.','Principios de TAC y resonancia magnética, sin complicaciones.','Protección radiológica: cómo cuidar al paciente y cuidarte tú.','Calidad de imagen: qué hace buena una placa y cómo corregir errores comunes.','Cómo se trabaja en un servicio de radiología en Europa.','Cómo adaptar estos estándares a los equipos y recursos de tu centro en Latinoamérica.','Qué necesitarías si algún día quieres ejercer en Alemania.']},
+ de:{n:'Ich arbeite oder studiere in Lateinamerika',d:'Ich möchte aktuelle Techniken und Standards in meinem Land anwenden.',h:'Aktuelle Radiologie für dein Land',w:'Für Fachkräfte und Studierende in Venezuela und ganz Lateinamerika, die europäische Standards in ihre Klinik bringen wollen.',
+ L:['Einstelltechnik im konventionellen Röntgen, mit Fallbeispielen.','Grundlagen von CT und MRT, verständlich erklärt.','Strahlenschutz: Patienten und dich selbst schützen.','Bildqualität: was eine gute Aufnahme ausmacht und typische Fehler.','Wie eine Radiologie in Europa arbeitet.','Wie du diese Standards an die Geräte und Mittel deiner Klinik in Lateinamerika anpasst.','Was du brauchst, wenn du einmal in Deutschland arbeiten willst.']}},
 {id:'ank',ic:'doc',svc:'ase',
  es:{n:'Hago mi Anerkennung',d:'Estoy en Alemania homologando mi título de radiología.',h:'Tu homologación en Alemania, paso a paso',w:'Para técnicos en radiología que están en el proceso de reconocimiento (Anerkennung) o a punto de empezarlo.',
  L:['Cómo funciona el reconocimiento del título y qué oficina lo lleva en tu estado.','Qué documentos se piden y cómo traducirlos y ordenarlos sin perder tiempo.','Qué esperar si te piden una prueba de conocimientos (Kenntnisprüfung) o un periodo de adaptación (Anpassungslehrgang).','El alemán que de verdad se usa en un servicio de radiología.','Cómo buscar puesto y preparar tu Lebenslauf y la entrevista.','Lo que nadie te cuenta de los primeros meses de trabajo.']},
  de:{n:'Ich bin in der Anerkennung',d:'Ich lasse meinen Radiologie-Abschluss in Deutschland anerkennen.',h:'Deine Anerkennung in Deutschland, Schritt für Schritt',w:'Für Radiologie-Fachkräfte im Anerkennungsverfahren oder kurz davor.',
  L:['Wie die Anerkennung funktioniert und welche Stelle in deinem Bundesland zuständig ist.','Welche Unterlagen verlangt werden und wie du sie übersetzt und ordnest.','Was dich bei einer Kenntnisprüfung oder einem Anpassungslehrgang erwartet.','Das Deutsch, das in einer Radiologie wirklich gesprochen wird.','Wie du eine Stelle findest und Lebenslauf und Vorstellungsgespräch vorbereitest.','Was dir niemand über die ersten Monate im Job erzählt.']}},
-{id:'est',ic:'cap',svc:'gru',
- es:{n:'Estudio en Latinoamérica',d:'Estudio radiología o imagenología y quiero formarme mejor.',h:'Radiología práctica, con mirada europea',w:'Para estudiantes y técnicos jóvenes en Venezuela y Latinoamérica.',
- L:['Posicionamiento en radiología convencional, explicado con casos.','Principios de TAC y resonancia magnética, sin complicaciones.','Protección radiológica: cómo cuidar al paciente y cuidarte tú.','Calidad de imagen: qué hace buena una placa y cómo corregir errores comunes.','Cómo se trabaja en un servicio de radiología en Europa.','Qué necesitarías si algún día quieres ejercer en Alemania.']},
- de:{n:'Ich studiere in Lateinamerika',d:'Ich studiere Radiologie und möchte mich weiterbilden.',h:'Praktische Radiologie mit europäischem Blick',w:'Für Studierende und junge Fachkräfte in Venezuela und Lateinamerika.',
- L:['Einstelltechnik im konventionellen Röntgen, mit Fallbeispielen.','Grundlagen von CT und MRT, verständlich erklärt.','Strahlenschutz: Patienten und dich selbst schützen.','Bildqualität: was eine gute Aufnahme ausmacht und typische Fehler.','Wie eine Radiologie in Europa arbeitet.','Was du brauchst, wenn du einmal in Deutschland arbeiten willst.']}},
 {id:'col',ic:'badge',svc:'ale',
  es:{n:'Ya trabajo en Alemania',d:'Trabajo en radiología y quiero más seguridad en alemán.',h:'Más seguridad en tu día a día',w:'Para colegas latinos que ya trabajan en un hospital o consulta en Alemania.',
  L:['Vocabulario técnico y frases para hablar con pacientes y médicos.','Cómo se documenta y se comunica dentro del equipo.','Protección radiológica según la práctica alemana (Strahlenschutz).','Situaciones difíciles: pacientes nerviosos, niños y urgencias.','Cómo seguir formándote con Fortbildungen y crecer.']},
@@ -492,8 +498,8 @@ const SVC=[
 {id:'gru',dur:60,fmt:'grp',usd:12,es:{n:'Clase grupal en vivo por tema',d:'Posicionamiento, TAC, resonancia, protección radiológica. Con preguntas en vivo.'},de:{n:'Live-Gruppenkurs nach Thema',d:'Einstelltechnik, CT, MRT, Strahlenschutz. Mit Fragen live.'}}
 ];
 const STEPS={es:[['cal','Elige día y hora','La agenda te muestra las horas libres en tu zona horaria.'],['card','Paga al reservar','Con tarjeta o PayPal. La cita se confirma al instante.'],['video','Conéctate','Recibes el enlace de Google Meet y un recordatorio.']],de:[['cal','Tag und Uhrzeit wählen','Der Kalender zeigt freie Termine in deiner Zeitzone.'],['card','Beim Buchen bezahlen','Per Karte oder PayPal. Der Termin ist sofort bestätigt.'],['video','Verbinden','Du bekommst den Google-Meet-Link und eine Erinnerung.']]};
-const POL={es:[['clock','Cambios gratis hasta 24 horas antes.'],['users','Clases grupales con cupo limitado, para que todos pregunten.'],['shield','Nunca uso imágenes ni datos de pacientes reales.']],de:[['clock','Kostenlos umbuchen bis 24 Stunden vorher.'],['users','Gruppenkurse mit begrenzten Plätzen, damit alle fragen können.'],['shield','Ich verwende nie Bilder oder Daten echter Patienten.']]};
-const FAQ={es:[['¿Las clases son en vivo?','Sí, por Google Meet. Al reservar recibes el enlace por correo, con recordatorios antes de la clase.'],['¿Cómo pago desde Venezuela o Latinoamérica?','Con tarjeta o PayPal. Si no tienes ninguno de los dos, escríbeme por WhatsApp y buscamos otra forma.'],['¿En qué horario atiendes?','La agenda te muestra las horas libres en tu propia zona horaria, así no tienes que calcular la diferencia con Alemania.'],['¿Puedo cambiar mi cita?','Sí, gratis hasta 24 horas antes, desde el enlace que llega en tu correo.'],['¿Puedes interpretar mis resultados?','No. Te explico cómo es un estudio y cómo prepararte, pero los resultados y diagnósticos le corresponden a tu médico.']],de:[['Ist der Unterricht live?','Ja, per Google Meet. Nach der Buchung bekommst du den Link per E-Mail, mit Erinnerungen vor dem Termin.'],['Wie bezahle ich aus Venezuela oder Lateinamerika?','Per Karte oder PayPal. Wenn du beides nicht hast, schreib mir per WhatsApp und wir finden einen anderen Weg.'],['Zu welchen Zeiten?','Der Kalender zeigt freie Termine in deiner eigenen Zeitzone.'],['Kann ich meinen Termin ändern?','Ja, kostenlos bis 24 Stunden vorher, über den Link in deiner E-Mail.'],['Kannst du meine Befunde deuten?','Nein. Ich erkläre, wie eine Untersuchung abläuft und wie du dich vorbereitest. Befunde und Diagnosen gehören zu deiner Ärztin oder deinem Arzt.']]};
+const POL={es:[['cert','Certificado de participación en cada módulo, curso o asesoría.'],['clock','Cambios gratis hasta 24 horas antes.'],['users','Clases grupales con cupo limitado, para que todos pregunten.'],['shield','Nunca uso imágenes ni datos de pacientes reales.']],de:[['cert','Teilnahmebescheinigung für jedes Modul, jeden Kurs und jede Beratung.'],['clock','Kostenlos umbuchen bis 24 Stunden vorher.'],['users','Gruppenkurse mit begrenzten Plätzen, damit alle fragen können.'],['shield','Ich verwende nie Bilder oder Daten echter Patienten.']]};
+const FAQ={es:[['¿Recibo un certificado?','Sí. Al terminar cada módulo, curso o asesoría recibes un certificado de participación en PDF, con tu nombre, las horas y los temas vistos. Lo emite Maverly Tenías; no es un título oficial.'],['¿Las clases son en vivo?','Sí, por Google Meet. Al reservar recibes el enlace por correo, con recordatorios antes de la clase.'],['¿Cómo pago desde Venezuela o Latinoamérica?','Con tarjeta o PayPal. Si no tienes ninguno de los dos, escríbeme por WhatsApp y buscamos otra forma.'],['¿En qué horario atiendes?','La agenda te muestra las horas libres en tu propia zona horaria, así no tienes que calcular la diferencia con Alemania.'],['¿Puedo cambiar mi cita?','Sí, gratis hasta 24 horas antes, desde el enlace que llega en tu correo.'],['¿Puedes interpretar mis resultados?','No. Te explico cómo es un estudio y cómo prepararte, pero los resultados y diagnósticos le corresponden a tu médico.']],de:[['Bekomme ich eine Bescheinigung?','Ja. Nach jedem Modul, Kurs oder jeder Beratung bekommst du eine Teilnahmebescheinigung als PDF mit deinem Namen, den Stunden und den Themen. Sie wird von Maverly Tenías ausgestellt und ist kein staatlicher Abschluss.'],['Ist der Unterricht live?','Ja, per Google Meet. Nach der Buchung bekommst du den Link per E-Mail, mit Erinnerungen vor dem Termin.'],['Wie bezahle ich aus Venezuela oder Lateinamerika?','Per Karte oder PayPal. Wenn du beides nicht hast, schreib mir per WhatsApp und wir finden einen anderen Weg.'],['Zu welchen Zeiten?','Der Kalender zeigt freie Termine in deiner eigenen Zeitzone.'],['Kann ich meinen Termin ändern?','Ja, kostenlos bis 24 Stunden vorher, über den Link in deiner E-Mail.'],['Kannst du meine Befunde deuten?','Nein. Ich erkläre, wie eine Untersuchung abläuft und wie du dich vorbereitest. Befunde und Diagnosen gehören zu deiner Ärztin oder deinem Arzt.']]};
 const BOOKS={es:[['moon','Título por confirmar','Fantasía para niños'],['castle','Título por confirmar','Fantasía para adultos'],['tree','Título por confirmar','Una historia de familia']],de:[['moon','Titel folgt','Fantasy für Kinder'],['castle','Titel folgt','Fantasy für Erwachsene'],['tree','Titel folgt','Eine Familiengeschichte']]};
 
 
@@ -536,8 +542,8 @@ function render(){
   $('areas').innerHTML=AREAS[L].map(([k,b,s])=>`<div class="area"><span class="ai">${svg(k)}</span><b>${b}</b><span>${s}</span><a class="amod" href="${CAL||wa(t('waMod')+b)}" target="_blank" rel="noopener">${t('modL')} →</a></div>`).join('');
   $('steps').innerHTML=STEPS[L].map(([k,b,s],i)=>`<div class="step"><div class="n" aria-hidden="true">0${i+1}</div><b>${b}</b><span>${s}</span></div>`).join('');
   renderLearn();
-  $('list').innerHTML=SVC.map((s,i)=>`<div class="it" style="animation-delay:${.06*i}s"><div>${s.top?`<span class="tg cap">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p></div><div class="m">${s.dur} min<br>${s.fmt==='grp'?t('group'):t('one')}</div><div class="pr">${money(s)}${s.fmt==='grp'?`<small>${t('pp')}</small>`:''}</div><a class="pill${s.top?' dk':''}" href="${bookHref(s)}" target="_blank" rel="noopener"><span>${t('book')}</span>${ARW}</a></div>`).join('');
-  $('pol').innerHTML=POL[L].map(([k,s])=>`<div>${s}</div>`).join('');
+  $('list').innerHTML=SVC.map((s,i)=>`<div class="it" style="animation-delay:${.06*i}s"><div>${s.top?`<span class="tg cap">${t('popular')}</span>`:''}<h2>${s[L].n}</h2><p>${s[L].d}</p></div><div class="m">${s.dur} min<br>${s.fmt==='grp'?t('group'):t('one')}${s.free?'':`<br><span class="crt">${svg('cert')} ${t('certL')}</span>`}</div><div class="pr">${money(s)}${s.fmt==='grp'?`<small>${t('pp')}</small>`:''}</div><a class="pill${s.top?' dk':''}" href="${bookHref(s)}" target="_blank" rel="noopener"><span>${t('book')}</span>${ARW}</a></div>`).join('');
+  $('pol').innerHTML=POL[L].map(([k,s])=>`<div>${svg(k)}<span>${s}</span></div>`).join('');
   $('mqb').innerHTML=mqHTML(t('bkW'));
   $('shelf').innerHTML=BOOKS[L].map(([k,b,s])=>`<div class="book"><div class="cv">${svg(k)}</div><div><b>${b}</b><span>${s}</span></div></div>`).join('');
   $('faq').innerHTML=FAQ[L].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
