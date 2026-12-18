@@ -10,6 +10,7 @@
 <link rel="preload" href="fonts/familjen-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:'Familjen';font-weight:600;font-display:swap;src:url(fonts/familjen-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Michroma';font-weight:400;font-display:swap;src:url(fonts/michroma.woff2) format('woff2')}
 @font-face{font-family:'Schibsted';font-weight:400;font-display:swap;src:url(fonts/schibsted-grotesk-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Schibsted';font-weight:500 700;font-display:swap;src:url(fonts/schibsted-grotesk-latin-600-normal.woff2) format('woff2')}
 :root{--bg:#F1F3EF;--card:#FAFBF8;--ink:#151915;--ink2:#4B534B;--ink3:#5F685F;--line:#D9DED5;--line2:#C6CDC2;--fr:#1F6B4E;--fr2:#17573F;--frl:#E2ECE5;--sand:#D9D3C4;--sand2:#ECE8DE;--sage:#9AA59A;--dk:#151915;--ease:cubic-bezier(.16,1,.3,1)}
@@ -109,15 +110,36 @@ header{position:sticky;top:0;z-index:40;background:rgba(241,243,239,.9);backdrop
 @keyframes dp{50%{opacity:.3}}
 .plus{font-family:'Schibsted',sans-serif;font-size:12px;font-weight:700;fill:currentColor;animation:pl 1.4s var(--ease) forwards}
 @keyframes pl{from{opacity:0;transform:translateY(6px)}20%{opacity:1}to{opacity:0;transform:translateY(-16px)}}
-.hub .core{fill:#17573F;stroke:#2E8A64;stroke-width:1.2}
-.hub .ht{font-family:'Schibsted',system-ui,sans-serif;font-size:21px;font-weight:700;fill:#F4F7F2;text-anchor:middle;letter-spacing:-.01em}
-.hub .hs{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;font-weight:400;fill:#BFDCCB;text-anchor:middle}
-.hub .bar{fill:#6FD3A4;opacity:.75;transition:y .6s var(--ease),height .6s var(--ease)}
-.halo{fill:none;stroke:#3C6B55;stroke-width:1;stroke-dasharray:2 7;transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
-.halo.h2{stroke:#2C4A3B;stroke-dasharray:14 10;animation-duration:26s;animation-direction:reverse}
-.pl{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:rp 1s var(--ease) forwards}
-@keyframes rp{from{transform:scale(.9);opacity:.9}to{transform:scale(1.9);opacity:0}}
+.hub{transition:transform .8s var(--ease)}
+.hub .core{fill:url(#cg);stroke:#2E8A64;stroke-width:1.2}
+.hub .trace{fill:none;stroke:#9BF0C6;stroke-width:2;stroke-dasharray:90 910;stroke-linecap:round;animation:trace 3.2s linear infinite;filter:drop-shadow(0 0 4px #6FD3A4)}
+@keyframes trace{to{stroke-dashoffset:-1000}}
+.hub .scan{fill:#9BF0C6;opacity:.07;animation:scan 3.6s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(106px)}100%{transform:translateY(0)}}
+.hub .ht{font-family:'Michroma',system-ui,sans-serif;font-size:17px;fill:#F4FBF6;text-anchor:middle;letter-spacing:.02em}
+.hub .hs{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;fill:#BFDCCB;text-anchor:middle}
+.hub .hst{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;font-weight:600;fill:#9BF0C6;text-anchor:middle}
+.hub .hm{font-family:'Michroma',system-ui,sans-serif;font-size:8.5px;fill:#8FC7AC;letter-spacing:.04em}
+.hub .cur{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hub .bar{fill:#6FD3A4;opacity:.8;transform-box:fill-box;transform-origin:50% 100%;animation:eq 1s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
+.rA{fill:none;stroke:#3C6B55;stroke-width:1;stroke-dasharray:2 7;transform-box:fill-box;transform-origin:center;animation:spin 50s linear infinite}
+.rB{fill:none;stroke:#6FD3A4;stroke-width:2.5;stroke-dasharray:70 26 16 26 120 40;opacity:.55;transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite reverse}
+.rC{fill:none;stroke:#2C5A44;stroke-width:7;stroke-dasharray:1 5;transform-box:fill-box;transform-origin:center;animation:spin 80s linear infinite}
+.sweep{transform-origin:0 0;animation:spin 5s linear infinite}
+.orb{animation:spin 9s linear infinite;transform-origin:0 0}.orb circle{fill:#E8FFF4;filter:drop-shadow(0 0 4px #6FD3A4)}
+.orb.o2{animation-duration:13s;animation-direction:reverse}.orb.o3{animation-duration:7s}
+.hub.hit .core{animation:hitc .6s var(--ease)}
+@keyframes hitc{30%{stroke:#9BF0C6;stroke-width:3}}
+.pl{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:rp 1.1s var(--ease) forwards}
+.pl.p2{animation-delay:.18s;opacity:0}
+@keyframes rp{from{transform:scale(1);opacity:.9}to{transform:scale(2.3);opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
+.en{cursor:pointer}.en:hover .bx{stroke:currentColor}
+#hub{cursor:pointer}
+.spoke.hv{stroke:var(--z);stroke-width:1.8}
+.lg .hint{margin-left:auto;color:#8F9A8D}
 #pk .glow{opacity:.28}
 #eco.sm .en .tt{font-size:13px}
 .lg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:#B8C2B5}

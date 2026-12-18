@@ -9,7 +9,7 @@ draft:'Versión de prueba: precios de referencia y contactos por confirmar.',boo
 kick:'Estudio digital venezolano · Leipzig',h1:'Automatiza tu negocio. <em>Crece.</em>',lead:'Webs rápidas para el celular, reels y redes creadas con IA, WhatsApp que responde solo y agendas que se llenan sin que muevas un dedo. Para negocios de Venezuela, Latinoamérica y Alemania.',seeP:'Ver proyectos',tryB:'Prueba el bot',
 facts:[['4','webs de clientes entregadas'],['2','países: Venezuela y Alemania'],['24/7','tu negocio atiende solo']],
 ecoT:'Así trabaja un negocio automatizado',ecoL:'en vivo',cA:'tareas hechas solas',cB:'horas ahorradas',ecoN:'Simulación basada en los flujos reales de mis proyectos: R,S, Maverly, COCOTEO, Comunidad Hub y la fábrica de reels.',hub:'Tu negocio',hubS:'con IA',
-N:{spark:['IA creativa','{n} reels listos'],phone:['Tu celular','{n} aprobados'],share:['Redes','{n} publicados'],web:['Web','{n} visitas hoy'],wa:['WhatsApp','{n} mensajes'],bot:['Bot IA','{n} respuestas'],cal:['Agenda','{n} citas hoy'],bell:['Recordatorios','{n} enviados'],sheet:['Registro','{n} clientes'],ticket:['Entradas QR','{n} vendidas'],bag:['Tienda','{n} pedidos'],chart:['Informe','+{n} % este mes']},Z:['Atraer','Atender','Vender y medir'],hubB:'con inteligencia artificial',
+N:{spark:['IA creativa','{n} reels listos'],phone:['Tu celular','{n} aprobados'],share:['Redes','{n} publicados'],web:['Web','{n} visitas hoy'],wa:['WhatsApp','{n} mensajes'],bot:['Bot IA','{n} respuestas'],cal:['Agenda','{n} citas hoy'],bell:['Recordatorios','{n} enviados'],sheet:['Registro','{n} clientes'],ticket:['Entradas QR','{n} vendidas'],bag:['Tienda','{n} pedidos'],chart:['Informe','+{n} % este mes']},Z:['Atraer','Atender','Vender y medir'],hubB:'con inteligencia artificial',ecoS:['Analizando mensajes…','Generando contenido…','Optimizando la agenda…','Leyendo el mercado…','Aprendiendo de tus clientes…'],ecoBu:'Sincronizando 12 módulos…',ecoH:'Toca un módulo o el núcleo y míralo trabajar.',
 EV:[['R,S · Carúpano','wa','cal','Un paciente reservó odontología para el viernes 10:00'],['R,S · Carúpano','cal','sheet','La cita se anotó en el historial del paciente'],['R,S · Carúpano','sheet','bell','Recordatorio enviado por WhatsApp un día antes'],['Fábrica de reels','spark','phone','La IA terminó un reel: «3 mitos de la ortodoncia»'],['Fábrica de reels','phone','share','El cliente lo aprobó desde su celular. Publicado en Instagram'],['Isla COCOTEO','web','ticket','Se vendió una entrada. QR enviado por correo'],['Maverly Tenías','web','cal','Reservaron el módulo de resonancia desde Chile'],['Comunidad Hub','spark','share','Noticia del día publicada en 4 comunidades'],['Tienda online','wa','bag','Nuevo pedido desde el catálogo de WhatsApp'],['Bot IA','wa','bot','«¿Precio de la limpieza?» Respondido en 2 segundos'],['Informe mensual','sheet','chart','Informe listo: +38 % de mensajes este mes'],['Maverly Tenías','bot','sheet','Nuevo alumno registrado con su certificado']],
 bK:'Pruébalo tú',bT:'Escríbele al bot como si fueras un cliente',bS:'Así atiende un negocio automatizado a cualquier hora: responde precios, agenda citas y manda ejemplos. Toca una opción o escribe lo que quieras.',bTicks:['Responde en segundos, de día y de noche','Conoce los servicios y precios del negocio','Agenda citas y las anota solas','Si algo es complejo, pasa la conversación a una persona'],online:'en línea · responde al instante',ph:'Escribe un mensaje',
 fK:'Proyectos destacados',fT:'Webs reales, para clientes reales',allP:'Ver los 11 proyectos',
@@ -28,7 +28,7 @@ draft:'Testversion: Richtpreise, Kontaktdaten werden noch bestätigt.',bookC:'Ge
 kick:'Venezolanisches Digitalstudio · Leipzig',h1:'Automatisiere dein Business. <em>Wachse.</em>',lead:'Schnelle mobile Websites, Reels und Social Media mit KI, WhatsApp, das selbst antwortet, und Kalender, die sich von allein füllen. Für Unternehmen in Venezuela, Lateinamerika und Deutschland.',seeP:'Projekte ansehen',tryB:'Bot testen',
 facts:[['4','Kunden-Websites geliefert'],['2','Länder: Venezuela und Deutschland'],['24/7','dein Business antwortet selbst']],
 ecoT:'So arbeitet ein automatisiertes Unternehmen',ecoL:'live',cA:'Aufgaben automatisch erledigt',cB:'Stunden gespart',ecoN:'Simulation auf Basis echter Abläufe meiner Projekte: R,S, Maverly, COCOTEO, Comunidad Hub und die Reel-Fabrik.',hub:'Dein Business',hubS:'mit KI',
-N:{spark:['KI-Kreativ','{n} Reels fertig'],phone:['Dein Handy','{n} freigegeben'],share:['Social Media','{n} veröffentlicht'],web:['Website','{n} Besuche heute'],wa:['WhatsApp','{n} Nachrichten'],bot:['KI-Bot','{n} Antworten'],cal:['Kalender','{n} Termine heute'],bell:['Erinnerungen','{n} gesendet'],sheet:['Register','{n} Kunden'],ticket:['QR-Tickets','{n} verkauft'],bag:['Shop','{n} Bestellungen'],chart:['Bericht','+{n} % diesen Monat']},Z:['Gewinnen','Betreuen','Verkaufen & messen'],hubB:'mit künstlicher Intelligenz',
+N:{spark:['KI-Kreativ','{n} Reels fertig'],phone:['Dein Handy','{n} freigegeben'],share:['Social Media','{n} veröffentlicht'],web:['Website','{n} Besuche heute'],wa:['WhatsApp','{n} Nachrichten'],bot:['KI-Bot','{n} Antworten'],cal:['Kalender','{n} Termine heute'],bell:['Erinnerungen','{n} gesendet'],sheet:['Register','{n} Kunden'],ticket:['QR-Tickets','{n} verkauft'],bag:['Shop','{n} Bestellungen'],chart:['Bericht','+{n} % diesen Monat']},Z:['Gewinnen','Betreuen','Verkaufen & messen'],hubB:'mit künstlicher Intelligenz',ecoS:['Analysiere Nachrichten…','Erstelle Inhalte…','Optimiere den Kalender…','Lese den Markt…','Lerne von deinen Kunden…'],ecoBu:'Synchronisiere 12 Module…',ecoH:'Tippe auf ein Modul oder den Kern und sieh zu.',
 EV:[['R,S · Carúpano','wa','cal','Ein Patient hat Freitag 10:00 Zahnarzt gebucht'],['R,S · Carúpano','cal','sheet','Termin im Patientenverlauf gespeichert'],['R,S · Carúpano','sheet','bell','Erinnerung einen Tag vorher per WhatsApp'],['Reel-Fabrik','spark','phone','Die KI hat ein Reel fertig: „3 Mythen der Kieferorthopädie“'],['Reel-Fabrik','phone','share','Kunde hat am Handy freigegeben. Auf Instagram online'],['Isla COCOTEO','web','ticket','Ticket verkauft. QR per E-Mail verschickt'],['Maverly Tenías','web','cal','MRT-Modul aus Chile gebucht'],['Comunidad Hub','spark','share','Tagesnachricht in 4 Communities veröffentlicht'],['Online-Shop','wa','bag','Neue Bestellung aus dem WhatsApp-Katalog'],['KI-Bot','wa','bot','„Preis für die Reinigung?“ In 2 Sekunden beantwortet'],['Monatsbericht','sheet','chart','Bericht fertig: +38 % Nachrichten diesen Monat'],['Maverly Tenías','bot','sheet','Neuer Teilnehmer mit Bescheinigung registriert']],
 bK:'Probier es aus',bT:'Schreib dem Bot, als wärst du ein Kunde',bS:'So betreut ein automatisiertes Unternehmen rund um die Uhr: Preise, Termine, Beispiele. Tippe eine Option an oder schreib, was du willst.',bTicks:['Antwortet in Sekunden, Tag und Nacht','Kennt Leistungen und Preise','Bucht Termine und trägt sie selbst ein','Bei komplexen Fragen übernimmt ein Mensch'],online:'online · antwortet sofort',ph:'Nachricht schreiben',
 fK:'Ausgewählte Projekte',fT:'Echte Websites für echte Kunden',allP:'Alle 11 Projekte ansehen',
@@ -47,7 +47,7 @@ draft:'Test version: reference prices, contact details to be confirmed.',bookC:'
 kick:'Venezuelan digital studio · Leipzig',h1:'Automate your business. <em>Grow.</em>',lead:'Fast mobile-first websites, reels and social media made with AI, WhatsApp that answers on its own and calendars that fill up without you lifting a finger. For businesses in Venezuela, Latin America and Germany.',seeP:'See projects',tryB:'Try the bot',
 facts:[['4','client websites delivered'],['2','countries: Venezuela and Germany'],['24/7','your business answers on its own']],
 ecoT:'How an automated business works',ecoL:'live',cA:'tasks done automatically',cB:'hours saved',ecoN:'Simulation based on the real workflows of my projects: R,S, Maverly, COCOTEO, Comunidad Hub and the reel factory.',hub:'Your business',hubS:'with AI',
-N:{spark:['Creative AI','{n} reels ready'],phone:['Your phone','{n} approved'],share:['Social media','{n} published'],web:['Website','{n} visits today'],wa:['WhatsApp','{n} messages'],bot:['AI bot','{n} replies'],cal:['Calendar','{n} bookings today'],bell:['Reminders','{n} sent'],sheet:['Records','{n} clients'],ticket:['QR tickets','{n} sold'],bag:['Shop','{n} orders'],chart:['Report','+{n} % this month']},Z:['Attract','Serve','Sell & measure'],hubB:'with artificial intelligence',
+N:{spark:['Creative AI','{n} reels ready'],phone:['Your phone','{n} approved'],share:['Social media','{n} published'],web:['Website','{n} visits today'],wa:['WhatsApp','{n} messages'],bot:['AI bot','{n} replies'],cal:['Calendar','{n} bookings today'],bell:['Reminders','{n} sent'],sheet:['Records','{n} clients'],ticket:['QR tickets','{n} sold'],bag:['Shop','{n} orders'],chart:['Report','+{n} % this month']},Z:['Attract','Serve','Sell & measure'],hubB:'with artificial intelligence',ecoS:['Analysing messages…','Creating content…','Optimising the calendar…','Reading the market…','Learning from your customers…'],ecoBu:'Syncing 12 modules…',ecoH:'Tap a module or the core and watch it work.',
 EV:[['R,S · Carúpano','wa','cal','A patient booked a dental visit for Friday 10:00'],['R,S · Carúpano','cal','sheet','The booking was added to the patient record'],['R,S · Carúpano','sheet','bell','WhatsApp reminder sent one day before'],['Reel factory','spark','phone','The AI finished a reel: “3 orthodontics myths”'],['Reel factory','phone','share','The client approved it on their phone. Live on Instagram'],['Isla COCOTEO','web','ticket','Ticket sold. QR code sent by email'],['Maverly Tenías','web','cal','MRI module booked from Chile'],['Comunidad Hub','spark','share','Daily news published in 4 communities'],['Online shop','wa','bag','New order from the WhatsApp catalogue'],['AI bot','wa','bot','“How much is a cleaning?” Answered in 2 seconds'],['Monthly report','sheet','chart','Report ready: +38 % messages this month'],['Maverly Tenías','bot','sheet','New student registered with certificate']],
 bK:'Try it yourself',bT:'Message the bot as if you were a customer',bS:'This is how an automated business serves customers at any hour: it answers prices, books appointments and shows examples. Tap an option or type anything.',bTicks:['Replies in seconds, day and night','Knows the business’s services and prices','Books appointments and records them','Hands complex questions over to a person'],online:'online · replies instantly',ph:'Type a message',
 fK:'Featured projects',fT:'Real websites for real clients',allP:'See all 11 projects',
@@ -164,52 +164,91 @@ const NODES=['spark','phone','share','web','wa','bot','cal','bell','sheet','tick
 const ZC=['#6FD3A4','#8EC9E6','#E7C98A'];
 const zone=k=>Math.floor(NODES.indexOf(k)/4);
 const VAL={spark:3,phone:2,share:5,web:148,wa:23,bot:41,cal:6,bell:6,sheet:212,ticket:37,bag:4,chart:38};
-let SM=false,VW=780,VH=544,CX=390,CY=272,NW=152,NH=58;
-function geo(){SM=$('eco').clientWidth<600;if(SM){VW=360;VH=720;CX=180;CY=360;NW=164;NH=62;}else{VW=780;VH=544;CX=390;CY=272;NW=152;NH=58;}}
-const pos=k=>{const i=NODES.indexOf(k);if(SM){const r=Math.floor(i/2),c=i%2;const Y=[56,144,232,488,576,664][r];return [c?273:87,Y];}const a=-Math.PI/2+i*Math.PI/6;return [CX+312*Math.cos(a),CY+215*Math.sin(a)];};
-let evI=0,evT,cA=0,raf=0;
+let SM=false,VW=780,VH=560,CX=390,CY=280,NW=152,NH=58,HS=1,GEN=0,VIS=true;
+function geo(){SM=$('eco').clientWidth<600;if(SM){VW=360;VH=740;CX=180;CY=370;NW=164;NH=62;HS=.92;}else{VW=780;VH=560;CX=390;CY=280;NW=152;NH=58;HS=1;}}
+const pos=k=>{const i=NODES.indexOf(k);if(SM){const r=Math.floor(i/2),c=i%2;const Y=[50,138,226,514,602,690][r];return [c?273:87,Y];}const a=-Math.PI/2+i*Math.PI/6;return [CX+312*Math.cos(a),CY+222*Math.sin(a)];};
+let evI=0,evT,cA=0,stT;
 const fmt=n=>n.toLocaleString(LOC());
 const val=k=>t('N')[k][1].replace('{n}',fmt(VAL[k]));
+const paused=()=>document.body.classList.contains('still')||document.hidden||!VIS;
+const arc=(r,a0,a1)=>{const p=a=>[(r*Math.cos(a*Math.PI/180)).toFixed(1),(r*Math.sin(a*Math.PI/180)).toFixed(1)];const [x0,y0]=p(a0),[x1,y1]=p(a1);return `M0 0L${x0} ${y0}A${r} ${r} 0 0 1 ${x1} ${y1}Z`;};
 function buildEco(){
-  geo();cancelAnimationFrame(raf);
+  geo();GEN++;clearTimeout(stT);
   const N=t('N');
-  let s=`<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${t('ecoT')}"><defs><pattern id="dp" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2C352C"/></pattern><radialGradient id="hg"><stop offset="0" stop-color="#1F6B4E" stop-opacity=".55"/><stop offset="1" stop-color="#1F6B4E" stop-opacity="0"/></radialGradient></defs><rect width="${VW}" height="${VH}" fill="url(#dp)"/><circle cx="${CX}" cy="${CY}" r="${SM?150:190}" fill="url(#hg)"/>`;
+  let s=`<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${t('ecoT')}"><defs><pattern id="dp" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2C352C"/></pattern><radialGradient id="hg"><stop offset="0" stop-color="#1F6B4E" stop-opacity=".6"/><stop offset="1" stop-color="#1F6B4E" stop-opacity="0"/></radialGradient><radialGradient id="spot"><stop offset="0" stop-color="#6FD3A4" stop-opacity=".16"/><stop offset="1" stop-color="#6FD3A4" stop-opacity="0"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD3A4" stop-opacity="0"/><stop offset="1" stop-color="#6FD3A4" stop-opacity=".38"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7A55"/><stop offset=".55" stop-color="#14523A"/><stop offset="1" stop-color="#0E3826"/></linearGradient><pattern id="hx" width="14" height="24" patternUnits="userSpaceOnUse"><path d="M7 0l7 4v8l-7 4-7-4V4z" fill="none" stroke="#6FD3A4" stroke-width=".6"/></pattern><clipPath id="cc"><rect x="-114" y="-64" width="228" height="128" rx="22"/></clipPath></defs><rect width="${VW}" height="${VH}" fill="url(#dp)"/><circle id="spotc" cx="${CX}" cy="${CY}" r="170" fill="url(#spot)"/><circle cx="${CX}" cy="${CY}" r="${SM?160:210}" fill="url(#hg)"/><g id="pt"></g>`;
   NODES.forEach((k,i)=>{const [x,y]=pos(k);const dx=CX-x,dy=CY-y,sg=i%2?1:-1;const mx=(x+CX)/2-dy*.12*sg,my=(y+CY)/2+dx*.12*sg;s+=`<path class="spoke" id="s-${k}" style="--z:${ZC[zone(k)]}" d="M${x.toFixed(1)} ${y.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${CX} ${CY}"/>`;});
-  s+=`<g class="hub" transform="translate(${CX} ${CY})"><circle class="halo" r="${SM?92:112}"/><circle class="halo h2" r="${SM?74:90}"/><g id="pulse"></g><rect class="core" x="-104" y="-56" width="208" height="112" rx="20"/><text class="ht" y="-16">${t('hub')}</text><text class="hs" y="4">${t('hubB')}</text>`;
-  for(let j=0;j<12;j++)s+=`<rect class="bar" id="hb${j}" x="${-66+j*11.4}" y="${36-(8+j*1.6)}" width="7" height="${8+j*1.6}" rx="2"/>`;
-  s+=`</g>`;
-  NODES.forEach(k=>{const [x,y]=pos(k),x0=x-NW/2,y0=y-NH/2,z=zone(k);s+=`<g class="en" id="n-${k}" style="color:${ZC[z]}" transform="translate(${x0.toFixed(1)} ${y0.toFixed(1)})"><rect class="bx" width="${NW}" height="${NH}" rx="13"/><rect class="tile" x="10" y="${(NH-32)/2}" width="32" height="32" rx="9"/><svg class="ic" x="16" y="${(NH-20)/2}" width="20" height="20" viewBox="0 0 24 24">${IC[k]}</svg><text class="tt" x="52" y="${NH/2-4}">${N[k][0]}</text><text class="tv" x="52" y="${NH/2+13}" id="v-${k}">${val(k)}</text><circle class="dot" cx="${NW-12}" cy="12" r="3.5"/><g id="p-${k}"></g></g>`;});
-  s+=`<g id="pk"></g></svg><div class="lg">${t('Z').map((z,i)=>`<span><i style="background:${ZC[i]}"></i>${z}</span>`).join('')}</div>`;
-  $('eco').innerHTML=s;$('eco').classList.toggle('sm',SM);$('feed').innerHTML='';evI=0;clearTimeout(evT);nextEv();
+  s+=`<g id="pk"></g><g transform="translate(${CX} ${CY}) scale(${HS})"><g class="hub" id="hub">
+<circle class="rA" r="146"/><circle class="rB" r="130"/><circle class="rC" r="114"/>
+<path class="sweep" d="${arc(146,-55,0)}" fill="url(#sw)"/>
+<g class="orb o1"><circle cx="146" cy="0" r="3.2"/></g><g class="orb o2"><circle cx="0" cy="130" r="2.6"/></g><g class="orb o3"><circle cx="-114" cy="0" r="2.2"/></g>
+<g id="pulse"></g>
+<rect class="core" x="-114" y="-64" width="228" height="128" rx="22"/>
+<rect x="-114" y="-64" width="228" height="128" fill="url(#hx)" opacity=".14" clip-path="url(#cc)"/>
+<rect class="scan" x="-114" y="-64" width="228" height="22" clip-path="url(#cc)"/>
+<rect class="trace" x="-114" y="-64" width="228" height="128" rx="22" pathLength="1000"/>
+<text class="hm" x="-96" y="-42">${{es:"IA",de:"KI",en:"AI"}[L]} <tspan id="hAi">98</tspan>%</text><text class="hm" x="96" y="-42" text-anchor="end"><tspan id="hMs">12</tspan> ms</text>
+<text class="ht" y="-12">${t('hub')}</text>
+<text class="hs" y="7">${t('hubB')}</text>
+<text class="hst" y="27"><tspan id="hSt">${t('ecoS')[0]}</tspan><tspan class="cur">▍</tspan></text>`;
+  for(let j=0;j<18;j++)s+=`<rect class="bar" x="${-80+j*9.5}" y="36" width="5" height="18" rx="1.5" style="animation-duration:${(.7+((j*37)%9)/10).toFixed(2)}s;animation-delay:-${((j*13)%10)/10}s"/>`;
+  s+=`</g></g>`;
+  NODES.forEach(k=>{const [x,y]=pos(k),x0=x-NW/2,y0=y-NH/2,z=zone(k);s+=`<g class="en" id="n-${k}" data-n="${k}" style="color:${ZC[z]}" transform="translate(${x0.toFixed(1)} ${y0.toFixed(1)})"><rect class="bx" width="${NW}" height="${NH}" rx="13"/><rect class="tile" x="10" y="${(NH-32)/2}" width="32" height="32" rx="9"/><svg class="ic" x="16" y="${(NH-20)/2}" width="20" height="20" viewBox="0 0 24 24">${IC[k]}</svg><text class="tt" x="52" y="${NH/2-4}">${N[k][0]}</text><text class="tv" x="52" y="${NH/2+13}" id="v-${k}">${val(k)}</text><circle class="dot" cx="${NW-12}" cy="12" r="3.5"/><g id="p-${k}"></g></g>`;});
+  s+=`</svg><div class="lg">${t('Z').map((z,i)=>`<span><i style="background:${ZC[i]}"></i>${z}</span>`).join('')}<span class="hint">${t('ecoH')}</span></div>`;
+  $('eco').innerHTML=s;$('eco').classList.toggle('sm',SM);$('feed').innerHTML='';evI=0;clearTimeout(evT);
+  particles(GEN);statusLoop(0);metrics(GEN);nextEv();
+}
+function setSt(txt){const e=$('hSt');if(e)e.textContent=txt;}
+function statusLoop(i){clearTimeout(stT);if(!paused())setSt(t('ecoS')[i%t('ecoS').length]);stT=setTimeout(()=>statusLoop(i+1),3200);}
+function metrics(g){if(g!==GEN)return;if(!paused()){const a=$('hAi'),m=$('hMs');if(a)a.textContent=96+Math.floor(Math.random()*4);if(m)m.textContent=8+Math.floor(Math.random()*9);}setTimeout(()=>metrics(g),900);}
+/* partículas de datos que viajan hacia el núcleo */
+function particles(g){
+  const G=$('pt');if(!G||reduced)return;const n=SM?26:42,P=[];
+  for(let i=0;i<n;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',(Math.random()*1.4+.6).toFixed(1));c.setAttribute('fill',ZC[i%3]);G.append(c);P.push({c,a:Math.random()*6.283,d:120+Math.random()*300,v:.25+Math.random()*.6});}
+  const sx=SM?.55:1,sy=SM?1:.72;let last=0;
+  const step=ts=>{if(g!==GEN)return;const dt=Math.min(50,ts-(last||ts));last=ts;if(!paused()){for(const p of P){p.d-=p.v*dt*.06;p.a+=.0006*dt;if(p.d<70*HS){p.d=260+Math.random()*160;p.a=Math.random()*6.283;}p.c.setAttribute('cx',(CX+Math.cos(p.a)*p.d*sx).toFixed(1));p.c.setAttribute('cy',(CY+Math.sin(p.a)*p.d*sy).toFixed(1));p.c.setAttribute('opacity',Math.min(.8,(p.d-70*HS)/120).toFixed(2));}}requestAnimationFrame(step);};
+  requestAnimationFrame(step);
 }
 function plus(k){const g=$('p-'+k);if(!g)return;g.innerHTML=`<text class="plus" x="${NW-30}" y="2">+1</text>`;}
-function pulse(c){const g=$('pulse');if(!g)return;g.innerHTML=`<circle class="pl" r="60" style="stroke:${c}"/>`;for(let j=0;j<12;j++){const b=$('hb'+j);if(b){const h=6+Math.random()*26;b.setAttribute('y',36-h);b.setAttribute('height',h);}}}
-function anim(from,to,done){
-  const pk=$('pk');const P1=$('s-'+from),P2=$('s-'+to);if(!pk||!P1||!P2||reduced){done&&done();return;}
-  const c=ZC[zone(from)],c2=ZC[zone(to)];
-  pk.innerHTML=`<circle class="glow" r="11"/>`+[0,1,2,3,4].map(i=>`<circle class="tr" r="${4-i*.6}" opacity="${.8-i*.15}"/>`).join('')+`<circle class="core2" r="4.5"/>`;
-  const els=[...pk.children],hist=[];const L1=P1.getTotalLength(),L2=P2.getTotalLength();
-  P1.classList.add('on');let acc=0,last=null,half=false;const D=1600;
-  const step=ts=>{if(last!==null&&!document.body.classList.contains('still'))acc+=ts-last;last=ts;const p=Math.min(1,acc/D);let pt,col=c;
-    if(p<.5){const q=p*2,e=q*q*(3-2*q);pt=P1.getPointAtLength(L1*e);}else{if(!half){half=true;P1.classList.remove('on');P2.classList.add('on');pulse(c);}const q=(p-.5)*2,e=q*q*(3-2*q);pt=P2.getPointAtLength(L2*(1-e));col=c2;}
-    hist.unshift([pt.x,pt.y]);hist.length=Math.min(hist.length,14);
-    els.forEach((el,i)=>{let h=hist[0];if(el.classList.contains('tr')){const tI=[0,1,2,3,4][els.indexOf(el)-1];h=hist[Math.min(hist.length-1,(tI+1)*2)];}el.setAttribute('cx',h[0]);el.setAttribute('cy',h[1]);el.setAttribute('fill',col);});
-    if(p<1)raf=requestAnimationFrame(step);else{pk.innerHTML='';P2.classList.remove('on');done&&done();}};
-  raf=requestAnimationFrame(step);
+function pulse(c){const g=$('pulse');if(!g)return;g.innerHTML=`<circle class="pl" r="70" style="stroke:${c}"/><circle class="pl p2" r="70" style="stroke:${c}"/>`;const h=$('hub');if(h){h.classList.remove('hit');void h.getBBox();h.classList.add('hit');}}
+/* un paquete recorre una línea: hacia el núcleo (in) o desde el núcleo (out) */
+function shoot(k,dir,col,dur,done){
+  const pk=$('pk'),P=$('s-'+k);if(!pk||!P||reduced){done&&done();return;}
+  const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.innerHTML=`<circle class="glow" r="11" fill="${col}"/>`+[0,1,2,3,4].map(i=>`<circle r="${(4-i*.6).toFixed(1)}" opacity="${(.8-i*.15).toFixed(2)}" fill="${col}"/>`).join('')+`<circle r="4.5" fill="${col}"/>`;pk.append(g);
+  const els=[...g.children],hist=[],L=P.getTotalLength(),my=GEN;P.classList.add('on');let acc=0,last=null;
+  const step=ts=>{if(my!==GEN)return;if(last!==null&&!paused())acc+=ts-last;last=ts;const q=Math.min(1,acc/dur),e=q*q*(3-2*q);const pt=P.getPointAtLength(dir==='in'?L*e:L*(1-e));hist.unshift([pt.x,pt.y]);hist.length=Math.min(hist.length,12);
+    els.forEach((el,i)=>{const h=(i>=1&&i<=5)?hist[Math.min(hist.length-1,i*2)]:hist[0];el.setAttribute('cx',h[0]);el.setAttribute('cy',h[1]);});
+    if(q<1)requestAnimationFrame(step);else{g.remove();P.classList.remove('on');done&&done();}};
+  requestAnimationFrame(step);
 }
+function hit(b,txt,proj){
+  VAL[b]+=1;const v=$('v-'+b);if(v)v.textContent=val(b);plus(b);
+  const n=$('n-'+b);if(n){n.classList.add('hot');setTimeout(()=>n.classList.remove('hot'),900);}
+  cA+=1;$('cA').textContent=cA;$('cB').textContent=fmt(Math.round(cA*1.5)/10);
+  if(txt){const f=$('feed');const d=document.createElement('div');d.className='it';d.innerHTML=`<b style="color:${ZC[zone(b)]}">${proj}</b>${txt}`;f.prepend(d);while(f.children.length>4)f.lastChild.remove();}
+}
+function anim(a,b,done){const ca=ZC[zone(a)],cb=ZC[zone(b)];const n=$('n-'+a);n&&n.classList.add('hot');
+  shoot(a,'in',ca,800,()=>{pulse(ca);setSt('→ '+t('N')[b][0]);n&&n.classList.remove('hot');shoot(b,'out',cb,800,done);});}
 function nextEv(){
-  if(document.body.classList.contains('still')||document.hidden){evT=setTimeout(nextEv,800);return;}
-  const E=t('EV'),ev=E[evI%E.length];evI++;
-  const [proj,a,b,txt]=ev;
-  ['n-'+a,'n-'+b].forEach(id=>{const n=$(id);n&&n.classList.add('hot');});
-  anim(a,b,()=>{
-    VAL[b]+=1;const v=$('v-'+b);if(v)v.textContent=val(b);plus(b);
-    const f=$('feed');if(!f)return;const d=document.createElement('div');d.className='it';d.innerHTML=`<b style="color:${ZC[zone(b)]}">${proj}</b>${txt}`;f.prepend(d);while(f.children.length>4)f.lastChild.remove();
-    cA+=1+(evI%3);$('cA').textContent=cA;$('cB').textContent=fmt(Math.round(cA*1.5)/10);
-    setTimeout(()=>['n-'+a,'n-'+b].forEach(id=>{const n=$(id);n&&n.classList.remove('hot');}),700);
-  });
-  evT=setTimeout(nextEv,reduced?4000:2600);
+  if(paused()){evT=setTimeout(nextEv,800);return;}
+  const E=t('EV'),[proj,a,b,txt]=E[evI%E.length];evI++;
+  anim(a,b,()=>hit(b,txt,proj));
+  evT=setTimeout(nextEv,reduced?4000:2800);
 }
+/* interacción: tocar un módulo o el núcleo */
+let lastTap=0;
+function burst(){const now=Date.now();if(now-lastTap<900)return;lastTap=now;setSt(t('ecoBu'));pulse('#6FD3A4');NODES.forEach((k,i)=>setTimeout(()=>shoot(k,'out',ZC[zone(k)],700,()=>hit(k)),i*60));}
+document.addEventListener('click',e=>{
+  if(!e.target.closest('#eco'))return;
+  const n=e.target.closest('.en');if(n){const k=n.dataset.n,c=ZC[zone(k)];n.classList.add('hot');setSt(t('N')[k][0]+' · '+val(k));shoot(k,'in',c,700,()=>{pulse(c);n.classList.remove('hot');const o=NODES[(NODES.indexOf(k)+4+Math.floor(Math.random()*8))%12];shoot(o,'out',ZC[zone(o)],700,()=>hit(o));});return;}
+  if(e.target.closest('#hub'))burst();
+});
+document.addEventListener('pointermove',e=>{
+  const eco=$('eco');if(!eco||reduced)return;const sv=eco.querySelector('svg');if(!sv)return;const r=sv.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)return;
+  const px=(e.clientX-r.left)/r.width*VW,py=(e.clientY-r.top)/r.height*VH;const sp=$('spotc');if(sp){sp.setAttribute('cx',px.toFixed(0));sp.setAttribute('cy',py.toFixed(0));}
+  const h=$('hub');if(h)h.style.transform=`translate(${((px-CX)/VW*16).toFixed(1)}px,${((py-CY)/VH*12).toFixed(1)}px)`;
+  const ov=e.target.closest&&e.target.closest('.en');document.querySelectorAll('#eco .spoke.hv').forEach(p=>p.classList.remove('hv'));if(ov){const p=$('s-'+ov.dataset.n);p&&p.classList.add('hv');}
+},{passive:true});
+if('IntersectionObserver' in window)new IntersectionObserver(es=>{VIS=es[0].isIntersecting;}).observe(document.querySelector('.eco'));
 let lastSM=null;addEventListener('resize',()=>{const v=$('eco').clientWidth<600;if(lastSM!==null&&v!==lastSM)buildEco();lastSM=v;});
 /* bot de demostración */
 function addMsg(txt,who){const m=document.createElement('div');m.className='m '+who;m.textContent=txt;$('msgs').append(m);$('msgs').scrollTop=1e5;return m;}
