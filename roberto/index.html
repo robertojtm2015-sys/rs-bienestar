@@ -94,20 +94,37 @@ header{position:sticky;top:0;z-index:40;background:rgba(241,243,239,.9);backdrop
 @keyframes bl{50%{box-shadow:0 0 0 8px rgba(111,211,164,0)}}
 .ecog{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 @media (min-width:980px){.ecog{grid-template-columns:minmax(0,1.45fr) minmax(0,.55fr)}}
-#eco svg{width:100%;height:auto}
-.en rect{fill:#1E241E;stroke:#3A443A;stroke-width:1.2;transition:fill .4s,stroke .4s}
-.en.hot rect{fill:#24392D;stroke:#6FD3A4}
-.en text{font-family:'Schibsted',sans-serif;font-size:12.5px;font-weight:600;fill:#E8ECE6}
-.en .s{font-size:10px;font-weight:400;fill:#9BA59A}
-.en .ic path,.en .ic circle,.en .ic rect{fill:none;stroke:#6FD3A4;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.spoke{fill:none;stroke:#323B32;stroke-width:1.2}
-.hub circle.a{fill:#1F6B4E}.hub circle.b{fill:none;stroke:#6FD3A4;stroke-width:1;stroke-dasharray:3 6;animation:spin 30s linear infinite}
-.hub text{font-family:'Familjen',sans-serif;font-size:17px;font-weight:600;fill:#F1F3EF;text-anchor:middle;letter-spacing:-.02em}
-.hub .s{font-family:'Schibsted',sans-serif;font-size:10.5px;font-weight:400;fill:#CFE3D6}
+#eco svg{width:100%;height:auto;overflow:visible}
+.spoke{fill:none;stroke:#2F392F;stroke-width:1.3;transition:stroke .4s}
+.spoke.on{stroke:var(--z);stroke-width:1.8;stroke-dasharray:4 7;animation:dash .9s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+.en .bx{fill:#1B211B;stroke:#343E34;stroke-width:1.2;transition:fill .5s,stroke .5s}
+.en.hot .bx{fill:#20291F;stroke:currentColor}
+.en .tile{fill:currentColor;fill-opacity:.14}
+.en .ic path,.en .ic circle,.en .ic rect,.en .ic line,.en .ic polyline{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.en .tt{font-family:'Schibsted',system-ui,sans-serif;font-size:13.5px;font-weight:600;fill:#EEF2EC}
+.en .tv{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;font-weight:400;fill:#A3AEA1;font-variant-numeric:tabular-nums}
+.en .dot{fill:currentColor;opacity:.35}
+.en.hot .dot{opacity:1;animation:dp 1s ease-in-out infinite}
+@keyframes dp{50%{opacity:.3}}
+.plus{font-family:'Schibsted',sans-serif;font-size:12px;font-weight:700;fill:currentColor;animation:pl 1.4s var(--ease) forwards}
+@keyframes pl{from{opacity:0;transform:translateY(6px)}20%{opacity:1}to{opacity:0;transform:translateY(-16px)}}
+.hub .core{fill:#17573F;stroke:#2E8A64;stroke-width:1.2}
+.hub .ht{font-family:'Schibsted',system-ui,sans-serif;font-size:21px;font-weight:700;fill:#F4F7F2;text-anchor:middle;letter-spacing:-.01em}
+.hub .hs{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;font-weight:400;fill:#BFDCCB;text-anchor:middle}
+.hub .bar{fill:#6FD3A4;opacity:.75;transition:y .6s var(--ease),height .6s var(--ease)}
+.halo{fill:none;stroke:#3C6B55;stroke-width:1;stroke-dasharray:2 7;transform-box:fill-box;transform-origin:center;animation:spin 40s linear infinite}
+.halo.h2{stroke:#2C4A3B;stroke-dasharray:14 10;animation-duration:26s;animation-direction:reverse}
+.pl{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:rp 1s var(--ease) forwards}
+@keyframes rp{from{transform:scale(.9);opacity:.9}to{transform:scale(1.9);opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
-.pk{fill:#6FD3A4}
-#eco.sm .en text{font-size:11.5px}#eco.sm .en .s{font-size:9.5px}
-.feed{display:flex;flex-direction:column;gap:8px;min-height:240px}
+#pk .glow{opacity:.28}
+#eco.sm .en .tt{font-size:13px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12.5px;color:#B8C2B5}
+.lg span{display:inline-flex;align-items:center;gap:7px}
+.lg i{width:9px;height:9px;border-radius:3px}
+.feed{display:flex;flex-direction:column;gap:8px}
+@media (min-width:980px){.feed{min-height:240px}}
 .feed .it{border:1px solid #323B32;border-radius:10px;padding:10px 12px;font-size:13.5px;color:#CBD3C8;animation:fin .5s var(--ease) both}
 .feed .it b{display:block;font-size:11.5px;font-weight:600;color:#6FD3A4;margin-bottom:2px}
 @keyframes fin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
@@ -280,7 +297,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <div class="top">
       <a class="logo" href="#inicio" data-go="inicio" aria-label="R/J estudio, inicio"><b>R<i>/</i>J</b><span>estudio</span></a>
       <span class="sp"></span>
-      <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <div class="lang" role="group" aria-label="Idioma / Sprache / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
       <a class="btn sm" href="#contacto" data-go="contacto" data-al="bookC" aria-label="Agendar llamada"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="bookC">Agendar llamada</span></a>
     </div>
     <nav class="tabs" role="tablist" aria-label="Secciones">
@@ -291,7 +308,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       <button class="tab" role="tab" type="button" data-go="contacto" aria-selected="false" aria-controls="v-contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="t5">Agenda</span></button>
     </nav>
     <div class="r">
-      <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <div class="lang" role="group" aria-label="Idioma / Sprache / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
       <a class="btn sm" href="#contacto" data-go="contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i="bookC">Agendar llamada</span></a>
     </div>
   </div>
