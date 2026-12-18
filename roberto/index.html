@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roberto J. · Webs, automatización e IA para negocios</title>
+<meta name="description" content="Roberto J., desde Leipzig: webs rápidas para el móvil, agendas y registros automáticos, WhatsApp y redes sociales para negocios en Latinoamérica y Alemania.">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0d12'/%3E%3Ccircle cx='9' cy='16' r='3.5' fill='%236d8bff'/%3E%3Ccircle cx='23' cy='9' r='3.5' fill='%233ee6b5'/%3E%3Ccircle cx='23' cy='23' r='3.5' fill='%23e8ecf3'/%3E%3Cpath d='M12 14.5l8-4M12 17.5l8 4' stroke='%23e8ecf3' stroke-width='1.6'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Syne';font-weight:600 700;font-display:swap;src:url(fonts/syne-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Syne';font-weight:800;font-display:swap;src:url(fonts/syne-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Onest';font-weight:400;font-display:swap;src:url(fonts/onest-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Onest';font-weight:500 700;font-display:swap;src:url(fonts/onest-latin-600-normal.woff2) format('woff2')}
+:root{--bg:#0b0d12;--s1:#11151d;--s2:#171c26;--line:#232b38;--tx:#e8ecf3;--tx2:#a3aec0;--tx3:#7f8aa0;--ac:#6d8bff;--mint:#3ee6b5;--warm:#ffb454;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
+@supports (overflow:clip){html{overflow-x:clip}}
+body{font:400 16px/1.6 'Onest',system-ui,sans-serif;color:var(--tx);background:var(--bg);min-height:100vh}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(60% 40% at 85% 0%,rgba(109,139,255,.14),transparent 70%),radial-gradient(50% 35% at 0% 30%,rgba(62,230,181,.07),transparent 70%);z-index:-1}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:8px}
+.sy{font-family:'Syne',system-ui,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:.98}
+.k{font-size:12.5px;font-weight:600;color:var(--mint);letter-spacing:.06em}
+.ico path,.ico circle,.ico rect,.ico line,.ico polyline{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo b{font-family:'Syne';font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.sp{flex:1}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;font-size:12.5px;font-weight:600}
+.lang button{padding:4px 9px;border-radius:999px;color:var(--tx2)}
+.lang button[aria-pressed=true]{background:var(--tx);color:var(--bg)}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--mint);color:#04241b;font-weight:600;border-radius:999px;padding:10px 16px;text-decoration:none;font-size:14.5px;transition:transform .4s var(--ease),box-shadow .4s var(--ease);box-shadow:0 8px 24px rgba(62,230,181,.22)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(62,230,181,.32)}
+.cta svg{width:17px;height:17px}
+.gh{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--tx);transition:border-color .3s,background .3s}
+.gh:hover{border-color:var(--ac);background:rgba(109,139,255,.08)}
+.tabs{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:0 0 10px}
+.tab{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 7px;border-radius:12px;font-size:12px;font-weight:600;color:var(--tx2);transition:color .35s}
+.tab svg{width:20px;height:20px}
+.tab[aria-selected=true]{color:var(--tx)}
+.pill{position:absolute;z-index:0;top:0;left:0;height:calc(100% - 10px);border-radius:12px;background:var(--s2);border:1px solid var(--line);transition:transform .5s var(--ease),width .5s var(--ease)}
+.pill::after{content:'';position:absolute;left:30%;right:30%;bottom:-1px;height:2px;border-radius:2px;background:var(--mint)}
+@media (min-width:880px){
+  .hd{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px}
+  .top{height:70px}
+  .tabs{display:flex;justify-content:center;padding:0}
+  .tab{flex-direction:row;gap:7px;padding:9px 14px;font-size:14px}
+  .tab svg{width:17px;height:17px}
+  .pill{height:100%}
+  .hd .r{display:flex;align-items:center;gap:12px}
+  .top .lang,.top .cta{display:none}
+}
+@media (max-width:879px){.hd .r{display:none}}
+@media (max-width:420px){.top .cta span{display:none}.top .cta{padding:10px 12px}.num b{font-size:20px}.num span{font-size:12px}}
+@media (max-width:360px){.tab{font-size:10.5px}.logo b{font-size:16px}}
+
+.view{display:none}
+.view.on{display:block;animation:vin .7s var(--ease) both}
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.sec{padding:40px 0}
+.h2{font-weight:700;font-size:clamp(28px,6.4vw,50px);overflow-wrap:break-word;hyphens:auto;margin:8px 0 10px;text-wrap:balance}
+.sub{color:var(--tx2);max-width:38em}
+
+/* héroe */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;padding:28px 0 10px}
+@media (min-width:960px){.hero .st h1{font-size:clamp(46px,5.2vw,74px)}.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px;padding:60px 0 30px}}
+.hero h1{font-size:clamp(34px,10vw,92px);white-space:nowrap}
+.hero h1 .dot{color:var(--mint)}
+.hero .tag{font-family:'Syne';font-weight:700;font-size:clamp(22px,5.4vw,34px);line-height:1.12;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+.hero .tag em{font-style:normal;background:linear-gradient(90deg,var(--ac),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--tx2);margin-top:14px;font-size:17px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero .st>*{animation:up .9s var(--ease) both}
+.hero .st>*:nth-child(2){animation-delay:.1s}.hero .st>*:nth-child(3){animation-delay:.2s}.hero .st>*:nth-child(4){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+
+/* flujo de automatización */
+.flow{position:relative;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,var(--s1),#0d1017);padding:14px;overflow:hidden;animation:up 1s var(--ease) both .25s}
+.flow::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:18px 18px}
+.flow .bar{position:relative;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--tx3);padding:2px 4px 10px}
+.flow .bar i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:bl 1.6s steps(2) infinite}
+@keyframes bl{50%{opacity:.3}}
+.flow svg{position:relative;width:100%;height:auto}
+.nd rect{fill:#151b26;stroke:#2c3646;stroke-width:1.2}
+.nd text{font-family:'Onest',sans-serif;font-size:13px;font-weight:600;fill:#e8ecf3}
+.nd .s{font-size:10.5px;font-weight:400;fill:#8f9bb0}
+.nd .ic{fill:none;stroke:#6d8bff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nd.m rect{stroke:#3ee6b5}.nd.m .ic{stroke:#3ee6b5}
+.ln{fill:none;stroke:#2c3646;stroke-width:1.6;stroke-dasharray:4 5}
+.pk{fill:#3ee6b5;filter:drop-shadow(0 0 5px #3ee6b5)}
+.pk.b{fill:#6d8bff;filter:drop-shadow(0 0 5px #6d8bff)}
+.log{position:relative;margin-top:8px;font-size:12.5px;color:var(--tx2);min-height:3.2em;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.log b{color:var(--mint);font-weight:600}
+
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+.num{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:14px 12px;background:var(--s1)}
+.num b{display:block;font-family:'Syne';font-weight:800;font-size:clamp(22px,5.6vw,36px);line-height:1;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.num span{display:block;color:var(--tx2);font-size:13px;margin-top:6px}
+
+/* proyectos */
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px 0 6px;margin:16px 0 12px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--tx2);transition:all .3s}
+.chips button[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.grid{display:grid;gap:16px}
+@media (min-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;background:var(--s1);overflow:hidden;animation:up .6s var(--ease) both;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-5px);border-color:#34405a;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--s2)}
+.thumb>img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
+.card:hover .thumb>img{transform:scale(1.04)}
+.thumb .ph{position:absolute;right:10px;bottom:-16px;width:24%;border-radius:12px;border:3px solid #0b0d12;box-shadow:0 10px 24px rgba(0,0,0,.5);transition:transform .8s var(--ease)}
+.card:hover .thumb .ph{transform:translateY(-10px)}
+.cover{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
+.cover::before{content:'';position:absolute;inset:-30%;background:conic-gradient(from var(--a,0deg),var(--c1),var(--c2),var(--c1));filter:blur(40px);opacity:.55;animation:rot 14s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.cover svg{position:relative;width:56px;height:56px;color:#fff}
+.cover b{position:absolute;left:16px;bottom:12px;font-family:'Syne';font-weight:800;font-size:22px;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.badge{position:absolute;left:12px;top:12px;font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;background:rgba(11,13,18,.82);border:1px solid var(--line);backdrop-filter:blur(6px);display:flex;align-items:center;gap:6px}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--mint)}
+.badge.dev i{background:var(--warm)}
+.badge.per i{background:var(--ac)}
+.cb{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.cb h2,.cb h3{font-family:'Syne';font-weight:700;font-size:21px;line-height:1.15;letter-spacing:-.01em}
+.cb .wh{color:var(--tx3);font-size:13.5px;margin-top:-6px}
+.cb ul{list-style:none;padding:0;display:grid;gap:5px;color:var(--tx2);font-size:14.5px}
+.cb li{display:grid;grid-template-columns:16px 1fr;gap:8px}
+.cb li::before{content:'';width:6px;height:6px;margin-top:9px;border-radius:2px;background:var(--ac)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:12px;color:var(--tx2);border:1px solid var(--line);border-radius:8px;padding:3px 8px}
+.go{display:inline-flex;align-items:center;gap:6px;color:var(--mint);font-weight:600;font-size:14.5px;text-decoration:none;align-self:flex-start}
+.go svg{width:16px;height:16px;transition:transform .3s var(--ease)}
+.go:hover svg{transform:translate(3px,-3px)}
+
+/* servicios */
+.svcs{display:grid;gap:14px;margin-top:22px}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.svcs{grid-template-columns:repeat(3,1fr)}}
+.sv{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--s1);animation:up .6s var(--ease) both;position:relative;overflow:hidden}
+.sv .ic2{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(109,139,255,.12);color:var(--ac);margin-bottom:14px}
+.sv .ic2 svg{width:24px;height:24px}
+.sv h2{font-family:'Syne';font-weight:700;font-size:21px;line-height:1.15}
+.sv p{color:var(--tx2);font-size:14.5px;margin-top:8px}
+.sv .for{margin-top:12px;font-size:13px;color:var(--tx3)}
+.sv .for b{color:var(--tx2);font-weight:600}
+.steps{display:grid;gap:10px;margin-top:30px;counter-reset:s}
+@media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
+.stp{border-top:2px solid var(--line);padding:16px 4px 4px;position:relative}
+.stp::before{counter-increment:s;content:'0' counter(s);font-family:'Syne';font-weight:800;font-size:15px;color:var(--mint)}
+.stp b{display:block;font-family:'Syne';font-weight:700;font-size:19px;margin-top:6px}
+.stp span{color:var(--tx2);font-size:14.5px}
+
+/* sobre mí */
+.ab{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media (min-width:900px){.ab{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:50px;align-items:start}}
+.ab p{color:var(--tx2);margin-top:12px;font-size:16.5px}
+.facts{display:grid;gap:10px}
+.fact{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--s1)}
+.fact svg{flex:none;width:22px;height:22px;color:var(--mint);margin-top:2px}
+.fact b{display:block;font-weight:600}
+.fact span{color:var(--tx2);font-size:14px}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.stack span{font-size:13.5px;border:1px solid var(--line);border-radius:10px;padding:6px 11px;background:var(--s1)}
+
+/* contacto */
+.cbox{border:1px solid var(--line);border-radius:26px;padding:28px 22px;background:linear-gradient(135deg,rgba(109,139,255,.14),rgba(62,230,181,.08));text-align:center}
+.cbox .h2{margin-top:0}
+.cbox .btns{justify-content:center}
+.rows{display:grid;gap:10px;margin-top:22px}
+@media (min-width:760px){.rows{grid-template-columns:repeat(3,1fr)}}
+.rows div{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--s1)}
+.rows b{display:block;font-size:13px;color:var(--tx3);font-weight:600}
+.rows span{color:var(--tx2)}
+
+footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0 96px;color:var(--tx3);font-size:13.5px}
+.fr{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between}
+footer button{color:var(--tx2);text-decoration:underline;text-underline-offset:3px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.4);animation:pu 2.8s ease-in-out infinite}
+@keyframes pu{0%,100%{box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 0 rgba(37,211,102,.45)}50%{box-shadow:0 10px 26px rgba(0,0,0,.4),0 0 0 14px rgba(37,211,102,0)}}
+.wa svg{width:28px;height:28px}
+.draft{background:#1b1607;color:#e9d9a5;font-size:12.5px;text-align:center;padding:5px 10px}
+body.still *,body.still *::before,body.still *::after,body.away *,body.away *::before,body.away *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="draft" aria-label="Aviso" data-i="draft">Versión de prueba: contactos por confirmar.</aside>
+<header>
+  <div class="wrap hd">
+    <div class="top">
+      <a class="logo" href="#inicio" data-go="inicio" aria-label="Roberto J., inicio"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#171c26" stroke="#2c3646"/><circle cx="10" cy="17" r="3.6" fill="#6d8bff"/><circle cx="24" cy="10" r="3.6" fill="#3ee6b5"/><circle cx="24" cy="24" r="3.6" fill="#e8ecf3"/><path d="M13.2 15.4l7.6-3.8M13.2 18.6l7.6 3.8" stroke="#a3aec0" stroke-width="1.5"/></svg><b>Roberto J.</b></a>
+      <span class="sp"></span>
+      <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="cta" href="#contacto" data-go="contacto" aria-label="Hablemos" data-al="talk"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="talk">Hablemos</span></a>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Secciones" id="tabs">
+      <span class="pill" id="pill" aria-hidden="true"></span>
+      <button class="tab" role="tab" type="button" data-go="inicio" aria-selected="true" aria-controls="v-inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Inicio</span></button>
+      <button class="tab" role="tab" type="button" data-go="proyectos" aria-selected="false" aria-controls="v-proyectos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span data-i="t2">Proyectos</span></button>
+      <button class="tab" role="tab" type="button" data-go="servicios" aria-selected="false" aria-controls="v-servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/></svg><span data-i="t3">Servicios</span></button>
+      <button class="tab" role="tab" type="button" data-go="sobre" aria-selected="false" aria-controls="v-sobre"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.4-6.5 8-6.5s7 2 8 6.5"/></svg><span data-i="t4">Sobre mí</span></button>
+      <button class="tab" role="tab" type="button" data-go="contacto" aria-selected="false" aria-controls="v-contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="t5">Contacto</span></button>
+    </nav>
+    <div class="r">
+      <div class="lang" role="group" aria-label="Idioma / Sprache"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="de" aria-pressed="false">DE</button></div>
+      <a class="cta" href="#contacto" data-go="contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="talk">Hablemos</span></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="view on" id="v-inicio" aria-label="Inicio">
+  <div class="hero">
+    <div class="st">
+      <span class="k" data-i="kick">LEIPZIG · LATINOAMÉRICA · ALEMANIA</span>
+      <h1 class="sy">Roberto J<span class="dot">.</span></h1>
+      <p class="tag" data-ih="tag">Webs, automatización e <em>IA</em> para negocios que quieren crecer.</p>
+      <p data-i="lead">Diseño webs rápidas pensadas para el móvil, conecto la agenda, WhatsApp y las redes, y dejo que el trabajo repetitivo se haga solo.</p>
+      <div class="btns">
+        <a class="cta" href="#proyectos" data-go="proyectos"><span data-i="seeP">Ver proyectos</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="gh" href="#servicios" data-go="servicios" data-i="seeS">Qué puedo hacer por ti</a>
+      </div>
+    </div>
+    <div class="flow" aria-label="Ejemplo de automatización" role="img">
+      <div class="bar"><i></i><span data-i="flowT">Automatización en marcha: una cita, de principio a fin</span></div>
+      <svg viewBox="0 0 520 330" id="fsvg" aria-hidden="true">
+        <path id="p1" class="ln" d="M130 60 H200"/>
+        <path id="p2" class="ln" d="M330 60 H390"/>
+        <path id="p3" class="ln" d="M455 88 V140 Q455 165 430 165 H330"/>
+        <path id="p4" class="ln" d="M200 165 H130"/>
+        <path id="p5" class="ln" d="M65 193 V245 Q65 270 90 270 H200"/>
+        <path id="p6" class="ln" d="M330 270 H390"/>
+        <g class="nd"><rect x="10" y="32" width="120" height="56" rx="14"/><path class="ic" d="M40 60a10 10 0 0 1-14.5 8.9L22 70l1.8-5A10 10 0 1 1 40 60z"/><text x="50" y="57">WhatsApp</text><text class="s" x="50" y="73" data-i="n1">escribe un cliente</text></g>
+        <g class="nd"><rect x="200" y="32" width="130" height="56" rx="14"/><rect class="ic" x="215" y="49" width="20" height="16" rx="4"/><path class="ic" d="M225 49v-4M221 57h.01M229 57h.01"/><text x="243" y="57">Bot</text><text class="s" x="243" y="73" data-i="n2">responde al instante</text></g>
+        <g class="nd"><rect x="390" y="32" width="120" height="56" rx="14"/><rect class="ic" x="404" y="48" width="18" height="17" rx="3"/><path class="ic" d="M404 54h18M409 45v5M417 45v5"/><text x="430" y="57" data-i="n3a">Agenda</text><text class="s" x="430" y="73" data-i="n3">elige día y hora</text></g>
+        <g class="nd m"><rect x="200" y="137" width="130" height="56" rx="14"/><rect class="ic" x="214" y="153" width="20" height="22" rx="3"/><path class="ic" d="M218 160h12M218 165h12M218 170h8"/><text x="243" y="162" data-i="n4a">Registro</text><text class="s" x="243" y="178" data-i="n4">se anota solo</text></g>
+        <g class="nd"><rect x="10" y="137" width="120" height="56" rx="14"/><path class="ic" d="M20 165a10 10 0 1 1 3 7M20 165v5h5"/><text x="46" y="162" data-i="n5a">Historial</text><text class="s" x="46" y="178" data-i="n5">del cliente</text></g>
+        <g class="nd"><rect x="200" y="242" width="130" height="56" rx="14"/><path class="ic" d="M216 260a8 8 0 0 1 16 0c0 7 3 9 3 9h-22s3-2 3-9M221 274a3 3 0 0 0 6 0"/><text x="243" y="267" data-i="n6a">Recordatorio</text><text class="s" x="243" y="283" data-i="n6">un día antes</text></g>
+        <g class="nd m"><rect x="390" y="242" width="126" height="56" rx="14"/><path class="ic" d="M402 270l5 5 10-11"/><text x="424" y="267" data-i="n7a">Cita lista</text><text class="s" x="424" y="283" data-i="n7">sin trabajo manual</text></g>
+        <circle class="pk" r="5"><animateMotion dur="1.4s" begin="0s;fsvg_end.end+0.6s" id="a1" fill="freeze"><mpath href="#p1"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="a1.end" id="a2" fill="freeze"><mpath href="#p2"/></animateMotion></circle>
+        <circle class="pk" r="5"><animateMotion dur="1.6s" begin="a2.end" id="a3" fill="freeze"><mpath href="#p3"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="a3.end" id="a4" fill="freeze"><mpath href="#p4"/></animateMotion></circle>
+        <circle class="pk" r="5"><animateMotion dur="1.6s" begin="a4.end" id="a5" fill="freeze"><mpath href="#p5"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="a5.end" id="fsvg_end" fill="freeze"><mpath href="#p6"/></animateMotion></circle>
+      </svg>
+      <div class="log" id="log" aria-live="off"></div>
+    </div>
+  </div>
+  <div class="nums" id="nums"></div>
+  <div class="sec">
+    <span class="k" data-i="featK">PROYECTOS DESTACADOS</span>
+    <h2 class="sy h2" data-i="featT">Webs reales, para clientes reales</h2>
+    <div class="grid" id="feat"></div>
+    <div class="btns"><a class="gh" href="#proyectos" data-go="proyectos" data-i="allP">Ver todos los proyectos</a></div>
+  </div>
+</section>
+
+<section class="view" id="v-proyectos" aria-label="Proyectos">
+  <div class="sec">
+    <span class="k" data-i="pK">PROYECTOS</span>
+    <h1 class="sy h2" data-i="pT">Lo que he construido</h1>
+    <p class="sub" data-i="pS">Webs de clientes en Venezuela y Alemania, automatizaciones y apps propias. Cada proyecto dice en qué estado está.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="all"></div>
+  </div>
+</section>
+
+<section class="view" id="v-servicios" aria-label="Servicios">
+  <div class="sec">
+    <span class="k" data-i="sK">SERVICIOS</span>
+    <h1 class="sy h2" data-i="sT">Qué puedo hacer por tu negocio</h1>
+    <p class="sub" data-i="sS">Para consultorios, profesionales, tiendas y mayoristas en Latinoamérica y Alemania.</p>
+    <div class="svcs" id="svcs"></div>
+    <h2 class="sy h2" style="margin-top:44px" data-i="howT">Cómo trabajamos</h2>
+    <div class="steps" id="steps"></div>
+    <div class="btns" style="margin-top:28px"><a class="cta" href="#contacto" data-go="contacto"><span data-i="quote">Pide tu propuesta</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="view" id="v-sobre" aria-label="Sobre mí">
+  <div class="sec ab">
+    <div>
+      <span class="k" data-i="aK">SOBRE MÍ</span>
+      <h1 class="sy h2" data-i="aT">Venezolano en Leipzig, construyendo con IA</h1>
+      <p data-i="a1">Soy Roberto. Vivo en Leipzig desde 2019 y trabajo entre dos mundos: negocios de Venezuela y Latinoamérica que necesitan crecer en internet, y clientes en Alemania que piden calidad y orden.</p>
+      <p data-i="a2">Construyo webs y automatizaciones con herramientas de inteligencia artificial como copiloto. Eso me permite entregar rápido, cuidar el diseño y dejar sistemas que funcionan solos. Estudio programación cada día para seguir creciendo.</p>
+      <p data-i="a3">Antes de esto trabajé en logística y producción en Alemania, también como Teamleiter. De ahí traigo el orden, la puntualidad y el trabajo en equipo.</p>
+      <div class="stack" id="stack"></div>
+    </div>
+    <div class="facts" id="facts"></div>
+  </div>
+</section>
+
+<section class="view" id="v-contacto" aria-label="Contacto">
+  <div class="sec">
+    <div class="cbox">
+      <span class="k" data-i="cK">CONTACTO</span>
+      <h1 class="sy h2" data-i="cT">Cuéntame qué necesitas</h1>
+      <p class="sub" style="margin:0 auto" data-i="cS">Te respondo en menos de un día con una idea clara y un precio. En español o en alemán.</p>
+      <div class="btns"><a class="cta" id="waLink" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="waB">Escribir por WhatsApp</span></a></div>
+    </div>
+    <div class="rows"><div><b>WhatsApp</b><span data-i="tbc">por confirmar</span></div><div><b data-i="mailL">Correo</b><span data-i="tbc2">por confirmar</span></div><div><b>LinkedIn</b><span data-i="tbc3">por confirmar</span></div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fr"><span>© 2026 Roberto J. · Leipzig</span><button type="button" id="still" data-i="pause">Pausar animaciones</button></div>
+  <a class="wa" id="waFab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5 0-1.1.2-3.6-.8-3-1.2-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.3 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+</footer>
+
+<script>
+const PHONE=''; // WhatsApp de Roberto con código de país, solo dígitos
+const $=id=>document.getElementById(id);
+const IC={
+web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',
+cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/>',
+bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5M9 13h.01M15 13h.01M9.5 16h5"/>',
+share:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/>',
+box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>',
+film:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',
+brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/>',
+ticket:'<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/>',
+cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/>',
+game:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M17.5 14h.01"/>',
+news:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/>',
+pin:'<path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+lang:'<path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8M13 21l4-10 4 10M14.5 17h5"/>',
+spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/>',
+team:'<circle cx="9" cy="8" r="3"/><path d="M3 20c.6-3.5 3-5.5 6-5.5s5.4 2 6 5.5M16 5a3 3 0 0 1 0 6M18 14.5c1.6.6 2.7 2.2 3 5.5"/>',
+arr:'<path d="M7 17L17 7M9 7h8v8"/>'
+};
+const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+const T={es:{
+draft:'Versión de prueba: contactos por confirmar.',talk:'Hablemos',t1:'Inicio',t2:'Proyectos',t3:'Servicios',t4:'Sobre mí',t5:'Contacto',
+kick:'LEIPZIG · LATINOAMÉRICA · ALEMANIA',tag:'Webs, automatización e <em>IA</em> para negocios que quieren crecer.',lead:'Diseño webs rápidas pensadas para el móvil, conecto la agenda, WhatsApp y las redes, y dejo que el trabajo repetitivo se haga solo.',seeP:'Ver proyectos',seeS:'Qué puedo hacer por ti',
+flowT:'Automatización en marcha: una cita, de principio a fin',n1:'escribe un cliente',n2:'responde al instante',n3a:'Agenda',n3:'elige día y hora',n4a:'Registro',n4:'se anota solo',n5a:'Historial',n5:'del cliente',n6a:'Recordatorio',n6:'un día antes',n7a:'Cita lista',n7:'sin trabajo manual',
+log:['<b>08:02</b> Nuevo mensaje por WhatsApp: «¿Tienen cita el viernes?»','<b>08:02</b> El bot responde con horarios y el enlace de la agenda','<b>08:04</b> Cita reservada: viernes, 10:00','<b>08:04</b> Anotada en la hoja de registro con su historial','<b>Jueves 10:00</b> Recordatorio enviado al cliente','<b>Viernes</b> El cliente llega. Nadie tuvo que escribir nada a mano.'],
+nums:[['4','webs de clientes entregadas'],['2','países: Venezuela y Alemania'],['ES/DE','webs en dos idiomas']],
+featK:'PROYECTOS DESTACADOS',featT:'Webs reales, para clientes reales',allP:'Ver todos los proyectos',
+pK:'PROYECTOS',pT:'Lo que he construido',pS:'Webs de clientes en Venezuela y Alemania, automatizaciones y apps propias. Cada proyecto dice en qué estado está.',
+f:{all:'Todos',web:'Webs',auto:'Automatización',app:'Apps',cont:'Contenido y juegos'},st:{live:'En línea',prev:'Vista previa',dev:'En desarrollo',per:'Proyecto personal',del:'Entregado'},see:'Ver la web',
+sK:'SERVICIOS',sT:'Qué puedo hacer por tu negocio',sS:'Para consultorios, profesionales, tiendas y mayoristas en Latinoamérica y Alemania.',for:'Ideal para',howT:'Cómo trabajamos',quote:'Pide tu propuesta',
+aK:'SOBRE MÍ',aT:'Venezolano en Leipzig, construyendo con IA',a1:'Soy Roberto. Vivo en Leipzig desde 2019 y trabajo entre dos mundos: negocios de Venezuela y Latinoamérica que necesitan crecer en internet, y clientes en Alemania que piden calidad y orden.',a2:'Construyo webs y automatizaciones con herramientas de inteligencia artificial como copiloto. Eso me permite entregar rápido, cuidar el diseño y dejar sistemas que funcionan solos. Estudio programación cada día para seguir creciendo.',a3:'Antes de esto trabajé en logística y producción en Alemania, también como Teamleiter. De ahí traigo el orden, la puntualidad y el trabajo en equipo.',
+cK:'CONTACTO',cT:'Cuéntame qué necesitas',cS:'Te respondo en menos de un día con una idea clara y un precio. En español o en alemán.',waB:'Escribir por WhatsApp',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',
+pause:'Pausar animaciones',play:'Reanudar animaciones',waMsg:'Hola Roberto, vi tu portafolio y quiero información.'
+},de:{
+draft:'Testversion: Kontaktdaten werden noch bestätigt.',talk:'Kontakt',t1:'Start',t2:'Projekte',t3:'Leistungen',t4:'Über mich',t5:'Kontakt',
+kick:'LEIPZIG · LATEINAMERIKA · DEUTSCHLAND',tag:'Websites, Automatisierung und <em>KI</em> für Unternehmen, die wachsen wollen.',lead:'Ich gestalte schnelle, mobile Websites, verbinde Terminkalender, WhatsApp und Social Media und lasse wiederkehrende Arbeit automatisch laufen.',seeP:'Projekte ansehen',seeS:'Was ich für dich tun kann',
+flowT:'Automatisierung live: ein Termin von Anfang bis Ende',n1:'Kunde schreibt',n2:'antwortet sofort',n3a:'Kalender',n3:'Tag und Uhrzeit',n4a:'Register',n4:'trägt sich ein',n5a:'Verlauf',n5:'des Kunden',n6a:'Erinnerung',n6:'einen Tag vorher',n7a:'Termin fertig',n7:'ohne Handarbeit',
+log:['<b>08:02</b> Neue WhatsApp-Nachricht: „Habt ihr Freitag einen Termin?“','<b>08:02</b> Der Bot antwortet mit Zeiten und dem Kalender-Link','<b>08:04</b> Termin gebucht: Freitag, 10:00','<b>08:04</b> Im Register mit Verlauf eingetragen','<b>Donnerstag 10:00</b> Erinnerung an den Kunden gesendet','<b>Freitag</b> Der Kunde kommt. Niemand musste etwas von Hand schreiben.'],
+nums:[['4','Kunden-Websites geliefert'],['2','Länder: Venezuela und Deutschland'],['ES/DE','zweisprachige Websites']],
+featK:'AUSGEWÄHLTE PROJEKTE',featT:'Echte Websites für echte Kunden',allP:'Alle Projekte ansehen',
+pK:'PROJEKTE',pT:'Was ich gebaut habe',pS:'Kunden-Websites in Venezuela und Deutschland, Automatisierungen und eigene Apps. Bei jedem Projekt steht, in welchem Stand es ist.',
+f:{all:'Alle',web:'Websites',auto:'Automatisierung',app:'Apps',cont:'Content und Spiele'},st:{live:'Online',prev:'Vorschau',dev:'In Entwicklung',per:'Privates Projekt',del:'Geliefert'},see:'Website ansehen',
+sK:'LEISTUNGEN',sT:'Was ich für dein Unternehmen tun kann',sS:'Für Praxen, Selbstständige, Läden und Großhändler in Lateinamerika und Deutschland.',for:'Ideal für',howT:'So arbeiten wir',quote:'Angebot anfragen',
+aK:'ÜBER MICH',aT:'Venezolaner in Leipzig, der mit KI baut',a1:'Ich bin Roberto. Ich lebe seit 2019 in Leipzig und arbeite zwischen zwei Welten: Unternehmen in Venezuela und Lateinamerika, die online wachsen wollen, und Kunden in Deutschland, die Qualität und Ordnung erwarten.',a2:'Ich baue Websites und Automatisierungen mit KI-Werkzeugen als Copilot. So liefere ich schnell, achte auf das Design und hinterlasse Systeme, die von selbst laufen. Ich lerne jeden Tag Programmieren, um weiter zu wachsen.',a3:'Davor habe ich in Deutschland in Logistik und Produktion gearbeitet, auch als Teamleiter. Daher kommen Ordnung, Pünktlichkeit und Teamarbeit.',
+cK:'KONTAKT',cT:'Erzähl mir, was du brauchst',cS:'Ich antworte innerhalb eines Tages mit einer klaren Idee und einem Preis. Auf Spanisch oder Deutsch.',waB:'Per WhatsApp schreiben',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',
+pause:'Animationen pausieren',play:'Animationen fortsetzen',waMsg:'Hallo Roberto, ich habe dein Portfolio gesehen und möchte Informationen.'
+}};
+const RS='https://robertojtm2015-sys.github.io/rs-bienestar/';
+const P=[
+{id:'rs',cat:['web','auto'],st:'live',img:'rs',url:RS,feat:1,
+ es:{n:'R,S Bienestar',w:'Centro de salud emocional y bucal · Carúpano, Venezuela',L:['Web pensada para el móvil e internet lento','Agenda en línea con registro automático de pacientes','Cotizador, calificaciones y botón de WhatsApp']},
+ de:{n:'R,S Bienestar',w:'Zentrum für emotionale und Zahngesundheit · Carúpano, Venezuela',L:['Mobile Website für langsames Internet','Online-Terminbuchung mit automatischem Patientenregister','Kostenrechner, Bewertungen und WhatsApp-Button']},tags:['HTML/CSS/JS','Google Apps Script','PWA']},
+{id:'mav',cat:['web'],st:'prev',img:'maverly',url:RS+'maverly/',feat:1,
+ es:{n:'Maverly Tenías',w:'Clases y asesorías de radiología · Leipzig',L:['Web bilingüe español y alemán','Portada animada con escáner de rayos X','Reserva de módulos y asesorías con certificado']},
+ de:{n:'Maverly Tenías',w:'Radiologie-Kurse und Beratung · Leipzig',L:['Zweisprachige Website (Spanisch/Deutsch)','Animierte Startseite mit Röntgen-Scan','Buchung von Modulen und Beratung mit Bescheinigung']},tags:['ES/DE','Animación','Diseño']},
+{id:'hum',cat:['web'],st:'del',img:'humberto',feat:1,
+ es:{n:'Humberto Mayz',w:'Portafolio de técnico radiólogo · Leipzig',L:['Portafolio bilingüe con video de portada','Preparación para la Kenntnisprüfung','Secciones de actualidad, áreas y servicios']},
+ de:{n:'Humberto Mayz',w:'Portfolio eines Radiologie-Fachmanns · Leipzig',L:['Zweisprachiges Portfolio mit Hero-Video','Vorbereitung auf die Kenntnisprüfung','Aktuelles, Fachbereiche und Leistungen']},tags:['ES/DE','Video','Portafolio']},
+{id:'avr',cat:['web'],st:'del',img:'avril',
+ es:{n:'Avril Alejandra',w:'Comunicadora social · Venezuela',L:['Portafolio editorial de fotos y video','Galería escalonada con animación','Paquetes y diagnóstico gratis por WhatsApp']},
+ de:{n:'Avril Alejandra',w:'Kommunikationsdesignerin · Venezuela',L:['Redaktionelles Foto- und Video-Portfolio','Gestaffelte, animierte Galerie','Pakete und kostenlose Erstberatung per WhatsApp']},tags:['Portafolio','Galería','Marca']},
+{id:'hub',cat:['auto','cont'],st:'dev',ic:'news',c:['#6d8bff','#2a3f8f'],
+ es:{n:'Comunidad Hub',w:'Contenido automatizado para 4 comunidades latinas en Leipzig',L:['Genera y organiza publicaciones para cuatro cuentas','Noticias y guías para latinos en Alemania','Avanza hacia una redacción con agentes de IA']},
+ de:{n:'Comunidad Hub',w:'Automatisierte Inhalte für 4 Latino-Communities in Leipzig',L:['Erstellt und plant Beiträge für vier Accounts','Nachrichten und Ratgeber für Latinos in Deutschland','Auf dem Weg zu einer Redaktion mit KI-Agenten']},tags:['Automatización','IA','Redes']},
+{id:'reel',cat:['cont','auto'],st:'dev',ic:'film',c:['#ff7a59','#8f2a4a'],
+ es:{n:'Fábrica de reels',w:'Canales temáticos en español, alemán e inglés',L:['Reels de tecnología, ciencia, autos y más','Una voz y un estilo por canal','Producción por lotes para redes y YouTube']},
+ de:{n:'Reel-Fabrik',w:'Themenkanäle auf Spanisch, Deutsch und Englisch',L:['Reels zu Technik, Wissenschaft, Autos und mehr','Eigene Stimme und eigener Stil pro Kanal','Serienproduktion für Social Media und YouTube']},tags:['Video','IA','ES/DE/EN']},
+{id:'job',cat:['app'],st:'dev',ic:'brief',c:['#3ee6b5','#0f5c4a'],
+ es:{n:'JobPilot',w:'App para buscar empleo de forma inteligente',L:['Varios perfiles, cada uno con su cuenta','Postulaciones organizadas y con seguimiento','Pensada para la búsqueda masiva en una ciudad']},
+ de:{n:'JobPilot',w:'App für eine intelligente Jobsuche',L:['Mehrere Profile mit eigenem Konto','Bewerbungen organisiert und nachverfolgt','Für die breite Suche in einer ganzen Stadt']},tags:['App','Automatización']},
+{id:'coco',cat:['app','web'],st:'dev',ic:'ticket',c:['#ffb454','#b8461f'],
+ es:{n:'Isla COCOTEO',w:'Web y sistema de entradas propio · Leipzig',L:['Venta de entradas sin ticketera externa','Estética caribeña y web en tres idiomas','Tienda de ropa de la fiesta']},
+ de:{n:'Isla COCOTEO',w:'Website und eigenes Ticketsystem · Leipzig',L:['Ticketverkauf ohne externen Anbieter','Karibisches Design, Website in drei Sprachen','Merch-Shop zur Party']},tags:['Entradas','Tienda','3 idiomas']},
+{id:'ing',cat:['app'],st:'dev',ic:'cap',c:['#a78bfa','#4c2a8f'],
+ es:{n:'Ingeniero 2027',w:'Mi app para aprender programación',L:['Estilo Duolingo: retos, conexiones y escritura','Incluye mis propios proyectos para estudiarlos','Meta: ser ingeniero en 2027']},
+ de:{n:'Ingeniero 2027',w:'Meine App zum Programmieren lernen',L:['Wie Duolingo: Rätsel, Verbindungen, Schreiben','Mit meinen eigenen Projekten zum Lernen','Ziel: 2027 Ingenieur werden']},tags:['App','Aprendizaje']},
+{id:'game',cat:['cont'],st:'per',ic:'game',c:['#38bdf8','#0b4a6e'],
+ es:{n:'Er Patio \u2019e la Casa',w:'Videojuego de 8 bits ambientado en Carúpano',L:['Un buzo y un submarino en el fondo del mar','Misiones muy venezolanas y habla carupanera','Proyecto personal, sin publicar']},
+ de:{n:'Er Patio \u2019e la Casa',w:'8-Bit-Spiel in Carúpano, Venezuela',L:['Ein Taucher und ein U-Boot am Meeresgrund','Typisch venezolanische Missionen','Privates Projekt, nicht veröffentlicht']},tags:['Juego','8 bits']}
+];
+const SV={es:[['web','Webs profesionales','Rápidas, pensadas para el móvil y para internet lento, en uno o dos idiomas.','consultorios, profesionales y tiendas'],['cal','Agenda y registro automático','Tus clientes reservan solos y cada cita queda anotada con su historial.','consultorios y servicios con citas'],['bot','WhatsApp y bots','Respuestas automáticas, catálogo y atención fuera de horario.','negocios que reciben muchas preguntas'],['share','Redes sociales automatizadas','Contenido con tu marca, programado y medido cada mes.','marcas que quieren publicar sin perder tiempo'],['box','Automatización para mayoristas','Catálogo, pedidos y redes ordenados para vender a más clientes y más lejos.','distribuidoras y comercializadoras'],['spark','IA para tu negocio','Un asistente que conoce tu empresa y responde en tu web y en WhatsApp.','quien quiere atender mejor con menos esfuerzo']],
+de:[['web','Professionelle Websites','Schnell, für Smartphones und langsames Internet gemacht, ein- oder zweisprachig.','Praxen, Selbstständige und Läden'],['cal','Terminbuchung und automatisches Register','Kunden buchen selbst, jeder Termin wird mit Verlauf gespeichert.','Praxen und Dienstleister mit Terminen'],['bot','WhatsApp und Bots','Automatische Antworten, Katalog und Service außerhalb der Öffnungszeiten.','Unternehmen mit vielen Anfragen'],['share','Automatisierte Social Media','Inhalte im eigenen Design, geplant und monatlich ausgewertet.','Marken, die posten wollen, ohne Zeit zu verlieren'],['box','Automatisierung für Großhändler','Katalog, Bestellungen und Social Media geordnet, um mehr Kunden zu erreichen.','Großhändler und Vertriebe'],['spark','KI für dein Unternehmen','Ein Assistent, der dein Unternehmen kennt und auf Website und WhatsApp antwortet.','alle, die besser mit weniger Aufwand betreuen wollen']]};
+const STEPS={es:[['Conversación','Me cuentas tu negocio y lo que necesitas.'],['Propuesta','Te mando una idea clara, plazos y precio.'],['Diseño','Construyo y te muestro avances en un enlace.'],['Entrega','Publicamos y te acompaño después.']],de:[['Gespräch','Du erzählst mir von deinem Unternehmen.'],['Angebot','Du bekommst Idee, Zeitplan und Preis.'],['Umsetzung','Ich baue und zeige Zwischenstände per Link.'],['Übergabe','Wir gehen online und ich begleite dich weiter.']]};
+const FACTS={es:[['pin','Leipzig, desde 2019','Venezolano, trabajando para Latinoamérica y Alemania'],['lang','Idiomas','Español nativo · Alemán B1 (B2 oral) · Inglés básico'],['spark','IA como copiloto','Construyo con herramientas como Claude Code'],['team','Experiencia en equipo','Logística y producción en Alemania, también como Teamleiter']],de:[['pin','Leipzig, seit 2019','Venezolaner, arbeite für Lateinamerika und Deutschland'],['lang','Sprachen','Spanisch Muttersprache · Deutsch B1 (B2 mündlich) · Englisch Grundkenntnisse'],['spark','KI als Copilot','Ich baue mit Werkzeugen wie Claude Code'],['team','Teamerfahrung','Logistik und Produktion in Deutschland, auch als Teamleiter']]};
+const STACK=['HTML','CSS','JavaScript','Google Apps Script','GitHub Pages','Automatización','Claude Code','SEO básico','Accesibilidad'];
+
+let L='es';try{const s=localStorage.getItem('rjLang');if(s==='de'||s==='es')L=s;else if((navigator.language||'').startsWith('de'))L='de';}catch(e){}
+let F='all';
+const t=k=>T[L][k];
+const wa=m=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m);
+function card(p,i,h){h=h||3;
+  const d=p[L],st=t('st')[p.st];
+  const top=p.img?`<img src="img/${p.img}.webp" width="960" height="600" alt="${L==='es'?'Captura de la web de ':'Screenshot der Website von '}${d.n}" loading="lazy"><img class="ph" src="img/${p.img}-m.webp" width="360" height="720" alt="" loading="lazy">`:`<div class="cover" style="--c1:${p.c[0]};--c2:${p.c[1]}">${svg(p.ic)}<b>${d.n}</b></div>`;
+  return `<article class="card" style="animation-delay:${.05*i}s"><div class="thumb">${top}<span class="badge ${p.st==='dev'?'dev':p.st==='per'?'per':''}"><i></i>${st}</span></div><div class="cb"><h${h}>${d.n}</h${h}><p class="wh">${d.w}</p><ul>${d.L.map(x=>`<li>${x}</li>`).join('')}</ul><div class="tags">${p.tags.map(x=>`<span>${x}</span>`).join('')}</div>${p.url?`<a class="go" href="${p.url}" target="_blank" rel="noopener">${t('see')} ${svg('arr')}</a>`:''}</div></article>`;
+}
+function renderProjects(){
+  $('chips').innerHTML=Object.entries(t('f')).map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===F}">${v}</button>`).join('');
+  $('all').innerHTML=P.filter(p=>F==='all'||p.cat.includes(F)).map((p,i)=>card(p,i,2)).join('');
+}
+function render(){
+  document.documentElement.lang=L;
+  document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(typeof v==='string'){if(v.includes('<'))e.innerHTML=v;else e.textContent=v;}});
+  document.querySelectorAll('[data-ih]').forEach(e=>e.innerHTML=t(e.dataset.ih));
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
+  document.querySelectorAll('[data-al]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.al)));
+  $('still').textContent=document.body.classList.contains('still')?t('play'):t('pause');
+  $('nums').innerHTML=t('nums').map(([b,s])=>`<div class="num"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('feat').innerHTML=P.filter(p=>p.feat).map(card).join('');
+  renderProjects();
+  $('svcs').innerHTML=SV[L].map(([k,h,p,f],i)=>`<div class="sv" style="animation-delay:${.05*i}s"><span class="ic2">${svg(k)}</span><h2>${h}</h2><p>${p}</p><p class="for"><b>${t('for')}:</b> ${f}</p></div>`).join('');
+  $('steps').innerHTML=STEPS[L].map(([b,s])=>`<div class="stp"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('facts').innerHTML=FACTS[L].map(([k,b,s])=>`<div class="fact">${svg(k)}<div><b>${b}</b><span>${s}</span></div></div>`).join('');
+  $('stack').innerHTML=STACK.map(x=>`<span>${x}</span>`).join('');
+  const w=wa(t('waMsg'));$('waLink').href=w;$('waFab').href=w;
+  logI=0;stepLog();movePill();
+}
+let logI=0,logT;
+function stepLog(){clearTimeout(logT);const l=t('log');$('log').innerHTML=l[logI%l.length];logI++;if(!document.body.classList.contains('still'))logT=setTimeout(stepLog,1600);}
+const VIEWS=['inicio','proyectos','servicios','sobre','contacto'];
+function movePill(){const b=document.querySelector('.tab[aria-selected=true]');if(!b)return;const p=$('pill');p.style.width=b.offsetWidth+'px';p.style.transform=`translateX(${b.offsetLeft}px)`;}
+function go(v,push=true){
+  if(!VIEWS.includes(v))v='inicio';
+  VIEWS.forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.go===v));
+  movePill();
+  if(push&&location.hash!=='#'+v)history.pushState(null,'','#'+v);
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-f]');if(f){F=f.dataset.f;renderProjects();return;}
+  const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return;}
+  const l=e.target.closest('[data-lang]');if(l){L=l.dataset.lang;try{localStorage.setItem('rjLang',L);}catch(e){}render();}
+});
+$('still').addEventListener('click',()=>{const s=document.body.classList.toggle('still');$('still').textContent=s?t('play'):t('pause');const f=$('fsvg');s?f.pauseAnimations():f.unpauseAnimations();if(!s)stepLog();});
+document.addEventListener('visibilitychange',()=>document.body.classList.toggle('away',document.hidden));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){$('fsvg').pauseAnimations();document.body.classList.add('still');}
+window.addEventListener('popstate',()=>go(location.hash.slice(1),false));
+window.addEventListener('resize',movePill);
+render();go(location.hash.slice(1)||'inicio',false);
+if(document.fonts)document.fonts.ready.then(movePill);
+</script>
+</body>
+</html>
