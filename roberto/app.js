@@ -178,16 +178,13 @@ function buildEco(){
   let s=`<svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${t('ecoT')}"><defs><pattern id="dp" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2C352C"/></pattern><radialGradient id="hg"><stop offset="0" stop-color="#1F6B4E" stop-opacity=".6"/><stop offset="1" stop-color="#1F6B4E" stop-opacity="0"/></radialGradient><radialGradient id="spot"><stop offset="0" stop-color="#6FD3A4" stop-opacity=".16"/><stop offset="1" stop-color="#6FD3A4" stop-opacity="0"/></radialGradient><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FD3A4" stop-opacity="0"/><stop offset="1" stop-color="#6FD3A4" stop-opacity=".38"/></linearGradient><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7A55"/><stop offset=".55" stop-color="#14523A"/><stop offset="1" stop-color="#0E3826"/></linearGradient><pattern id="hx" width="14" height="24" patternUnits="userSpaceOnUse"><path d="M7 0l7 4v8l-7 4-7-4V4z" fill="none" stroke="#6FD3A4" stroke-width=".6"/></pattern><clipPath id="cc"><rect x="-114" y="-64" width="228" height="128" rx="22"/></clipPath></defs><rect width="${VW}" height="${VH}" fill="url(#dp)"/><circle id="spotc" cx="${CX}" cy="${CY}" r="170" fill="url(#spot)"/><circle cx="${CX}" cy="${CY}" r="${SM?160:210}" fill="url(#hg)"/><g id="pt"></g>`;
   NODES.forEach((k,i)=>{const [x,y]=pos(k);const dx=CX-x,dy=CY-y,sg=i%2?1:-1;const mx=(x+CX)/2-dy*.12*sg,my=(y+CY)/2+dx*.12*sg;s+=`<path class="spoke" id="s-${k}" style="--z:${ZC[zone(k)]}" d="M${x.toFixed(1)} ${y.toFixed(1)}Q${mx.toFixed(1)} ${my.toFixed(1)} ${CX} ${CY}"/>`;});
   s+=`<g id="pk"></g><g transform="translate(${CX} ${CY}) scale(${HS})"><g class="hub" id="hub">
-<circle class="rA" r="146"/><circle class="rB" r="130"/><circle class="rC" r="114"/>
-<path class="sweep" d="${arc(146,-55,0)}" fill="url(#sw)"/>
+<circle class="rA" r="146"/><circle class="rL" r="124"/>
 <g class="orb o1"><circle cx="146" cy="0" r="3.2"/></g><g class="orb o2"><circle cx="0" cy="130" r="2.6"/></g><g class="orb o3"><circle cx="-114" cy="0" r="2.2"/></g>
 <g id="pulse"></g>
 <circle class="hitA" r="120"/>
-<rect class="pill" x="-118" y="${SM?72:78}" width="236" height="50" rx="25"/>
-<rect class="trace" x="-118" y="${SM?72:78}" width="236" height="50" rx="25" pathLength="1000"/>
-<text class="ht" y="${SM?94:100}">${t('hub')}</text>
-<text class="hst" y="${SM?112:118}"><tspan id="hSt">${t('ecoS')[0]}</tspan><tspan class="cur">▍</tspan></text>
-<text class="hm" x="-88" y="-122" text-anchor="end">${{es:"IA",de:"KI",en:"AI"}[L]} <tspan id="hAi">98</tspan>%</text><text class="hm" x="88" y="-122"><tspan id="hMs">12</tspan> ms</text>`;
+<text class="ht" y="${SM?100:108}">${t('hub')}</text>
+<text class="hst" y="${SM?120:128}"><tspan id="hSt">${t('ecoS')[0]}</tspan></text>
+`;
 s+=`</g></g>`;
   NODES.forEach(k=>{const [x,y]=pos(k),x0=x-NW/2,y0=y-NH/2,z=zone(k);s+=`<g class="en" id="n-${k}" data-n="${k}" style="color:${ZC[z]}" transform="translate(${x0.toFixed(1)} ${y0.toFixed(1)})"><rect class="bx" width="${NW}" height="${NH}" rx="13"/><rect class="tile" x="10" y="${(NH-32)/2}" width="32" height="32" rx="9"/><svg class="ic" x="16" y="${(NH-20)/2}" width="20" height="20" viewBox="0 0 24 24">${IC[k]}</svg><text class="tt" x="52" y="${NH/2-4}">${N[k][0]}</text><text class="tv" x="52" y="${NH/2+13}" id="v-${k}">${val(k)}</text><circle class="dot" cx="${NW-12}" cy="12" r="3.5"/><g id="p-${k}"></g></g>`;});
   s+=`</svg><canvas id="orb" aria-hidden="true"></canvas><div class="lg">${t('Z').map((z,i)=>`<span><i style="background:${ZC[i]}"></i>${z}</span>`).join('')}<span class="hint">${t('ecoH')}</span></div>`;
@@ -205,7 +202,7 @@ function orb(g){
   const n=SM?300:480,P=[],G=2.39996;
   for(let i=0;i<n;i++){const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),a=i*G;P.push([Math.cos(a)*r,y,Math.sin(a)*r,i%9===0?(i%2?1:2):0]);}
   const E=[];for(let i=0;i<n;i++)for(let j=i+1;j<Math.min(n,i+40);j++){const dx=P[i][0]-P[j][0],dy=P[i][1]-P[j][1],dz=P[i][2]-P[j][2];if(dx*dx+dy*dy+dz*dz<(SM?.06:.04))E.push([i,j]);}
-  const COL=[[111,211,164],[142,201,230],[231,201,138]];
+  
   let rot=0,tilt=.35,last=0;const Q=new Array(n);
   const draw=ts=>{if(g!==GEN)return;const dt=Math.min(50,ts-(last||ts));last=ts;
     if(!paused()||!last){
@@ -219,7 +216,7 @@ function orb(g){
     for(const [i,j] of E){const a=Q[i],b=Q[j];const d=(a[2]+b[2])/2;if(d>.35)continue;ctx.strokeStyle=`rgba(111,211,164,${(.05+(.35-d)*.22).toFixed(3)})`;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();}
     for(const ang of [0,1.05,2.1]){ctx.strokeStyle='rgba(155,240,198,.16)';ctx.setLineDash([2*dpr,5*dpr]);ctx.beginPath();for(let t2=0;t2<=6.3;t2+=.12){const x=Math.cos(t2)*Math.cos(ang),z=Math.cos(t2)*Math.sin(ang),y=Math.sin(t2);const x1=x*cr+z*sr,z1=-x*sr+z*cr;const y2=y*cy-z1*sy,z2=y*sy+z1*cy;const f=2.6/(2.6+z2);t2?ctx.lineTo(x1*R*f,y2*R*f):ctx.moveTo(x1*R*f,y2*R*f);}ctx.stroke();ctx.setLineDash([]);}
     const wl=ORB.w>=0?1-ORB.w:9;
-    for(let i=0;i<n;i++){const q=Q[i],c=COL[P[i][3]];let al=.25+(1-q[2])*.38,rr=(.7+(1-q[2])*.9)*dpr;const lat=P[i][1];if(Math.abs(lat-wl)<.14){al=1;rr*=2.1;}
+    for(let i=0;i<n;i++){const q=Q[i],c=(window.ORBC||[[226,236,230],[226,236,230],[111,211,164]])[P[i][3]];let al=.25+(1-q[2])*.38,rr=(.7+(1-q[2])*.9)*dpr;const lat=P[i][1];if(Math.abs(lat-wl)<.14){al=1;rr*=2.1;}
       ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${Math.min(1,al).toFixed(2)})`;ctx.beginPath();ctx.arc(q[0],q[1],rr,0,7);ctx.fill();}
     const cg=ctx.createRadialGradient(0,0,0,0,0,R*.42);cg.addColorStop(0,'rgba(240,255,248,.95)');cg.addColorStop(.25,`rgba(155,240,198,${.55+ORB.p*.4})`);cg.addColorStop(1,'rgba(31,107,78,0)');ctx.fillStyle=cg;ctx.beginPath();ctx.arc(0,0,R*.42*(1+Math.sin(ts/600)*.06+ORB.p*.25),0,7);ctx.fill();
     ctx.strokeStyle='rgba(155,240,198,.55)';ctx.lineWidth=1.2*dpr;ctx.beginPath();ctx.ellipse(0,0,R*1.18,R*.34,-.35,0,7);ctx.stroke();
@@ -234,7 +231,7 @@ function metrics(g){if(g!==GEN)return;if(!paused()){const a=$('hAi'),m=$('hMs');
 /* partículas de datos que viajan hacia el núcleo */
 function particles(g){
   const G=$('pt');if(!G||reduced)return;const n=SM?26:42,P=[];
-  for(let i=0;i<n;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',(Math.random()*1.4+.6).toFixed(1));c.setAttribute('fill',ZC[i%3]);G.append(c);P.push({c,a:Math.random()*6.283,d:120+Math.random()*300,v:.25+Math.random()*.6});}
+  for(let i=0;i<n;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('r',(Math.random()*1.4+.6).toFixed(1));c.setAttribute('fill',i%4?'#CFE3D6':'#6FD3A4');G.append(c);P.push({c,a:Math.random()*6.283,d:120+Math.random()*300,v:.25+Math.random()*.6});}
   const sx=SM?.55:1,sy=SM?1:.72;let last=0;
   const step=ts=>{if(g!==GEN)return;const dt=Math.min(50,ts-(last||ts));last=ts;if(!paused()){for(const p of P){p.d-=p.v*dt*.06;p.a+=.0006*dt;if(p.d<70*HS){p.d=260+Math.random()*160;p.a=Math.random()*6.283;}p.c.setAttribute('cx',(CX+Math.cos(p.a)*p.d*sx).toFixed(1));p.c.setAttribute('cy',(CY+Math.sin(p.a)*p.d*sy).toFixed(1));p.c.setAttribute('opacity',Math.min(.8,(p.d-70*HS)/120).toFixed(2));}}requestAnimationFrame(step);};
   requestAnimationFrame(step);
