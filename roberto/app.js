@@ -182,20 +182,51 @@ function buildEco(){
 <path class="sweep" d="${arc(146,-55,0)}" fill="url(#sw)"/>
 <g class="orb o1"><circle cx="146" cy="0" r="3.2"/></g><g class="orb o2"><circle cx="0" cy="130" r="2.6"/></g><g class="orb o3"><circle cx="-114" cy="0" r="2.2"/></g>
 <g id="pulse"></g>
-<rect class="core" x="-114" y="-64" width="228" height="128" rx="22"/>
-<rect x="-114" y="-64" width="228" height="128" fill="url(#hx)" opacity=".14" clip-path="url(#cc)"/>
-<rect class="scan" x="-114" y="-64" width="228" height="22" clip-path="url(#cc)"/>
-<rect class="trace" x="-114" y="-64" width="228" height="128" rx="22" pathLength="1000"/>
-<text class="hm" x="-96" y="-42">${{es:"IA",de:"KI",en:"AI"}[L]} <tspan id="hAi">98</tspan>%</text><text class="hm" x="96" y="-42" text-anchor="end"><tspan id="hMs">12</tspan> ms</text>
-<text class="ht" y="-12">${t('hub')}</text>
-<text class="hs" y="7">${t('hubB')}</text>
-<text class="hst" y="27"><tspan id="hSt">${t('ecoS')[0]}</tspan><tspan class="cur">▍</tspan></text>`;
-  for(let j=0;j<18;j++)s+=`<rect class="bar" x="${-80+j*9.5}" y="36" width="5" height="18" rx="1.5" style="animation-duration:${(.7+((j*37)%9)/10).toFixed(2)}s;animation-delay:-${((j*13)%10)/10}s"/>`;
-  s+=`</g></g>`;
+<circle class="hitA" r="120"/>
+<rect class="pill" x="-118" y="${SM?72:78}" width="236" height="50" rx="25"/>
+<rect class="trace" x="-118" y="${SM?72:78}" width="236" height="50" rx="25" pathLength="1000"/>
+<text class="ht" y="${SM?94:100}">${t('hub')}</text>
+<text class="hst" y="${SM?112:118}"><tspan id="hSt">${t('ecoS')[0]}</tspan><tspan class="cur">▍</tspan></text>
+<text class="hm" x="-88" y="-122" text-anchor="end">${{es:"IA",de:"KI",en:"AI"}[L]} <tspan id="hAi">98</tspan>%</text><text class="hm" x="88" y="-122"><tspan id="hMs">12</tspan> ms</text>`;
+s+=`</g></g>`;
   NODES.forEach(k=>{const [x,y]=pos(k),x0=x-NW/2,y0=y-NH/2,z=zone(k);s+=`<g class="en" id="n-${k}" data-n="${k}" style="color:${ZC[z]}" transform="translate(${x0.toFixed(1)} ${y0.toFixed(1)})"><rect class="bx" width="${NW}" height="${NH}" rx="13"/><rect class="tile" x="10" y="${(NH-32)/2}" width="32" height="32" rx="9"/><svg class="ic" x="16" y="${(NH-20)/2}" width="20" height="20" viewBox="0 0 24 24">${IC[k]}</svg><text class="tt" x="52" y="${NH/2-4}">${N[k][0]}</text><text class="tv" x="52" y="${NH/2+13}" id="v-${k}">${val(k)}</text><circle class="dot" cx="${NW-12}" cy="12" r="3.5"/><g id="p-${k}"></g></g>`;});
-  s+=`</svg><div class="lg">${t('Z').map((z,i)=>`<span><i style="background:${ZC[i]}"></i>${z}</span>`).join('')}<span class="hint">${t('ecoH')}</span></div>`;
+  s+=`</svg><canvas id="orb" aria-hidden="true"></canvas><div class="lg">${t('Z').map((z,i)=>`<span><i style="background:${ZC[i]}"></i>${z}</span>`).join('')}<span class="hint">${t('ecoH')}</span></div>`;
   $('eco').innerHTML=s;$('eco').classList.toggle('sm',SM);$('feed').innerHTML='';evI=0;clearTimeout(evT);
-  particles(GEN);statusLoop(0);metrics(GEN);nextEv();
+  particles(GEN);orb(GEN);statusLoop(0);metrics(GEN);nextEv();
+}
+
+/* núcleo 3D: esfera de datos que gira, respira y reacciona */
+let ORB={p:0,w:-1,tx:0,ty:0};
+function orb(g){
+  const cv=$('orb'),sv=$('eco').querySelector('svg');if(!cv||!sv)return;
+  const ctx=cv.getContext('2d');const R0=88,OY=-22;let W=0,k=1,dpr=1;
+  const place=()=>{k=sv.clientWidth/VW;const sz=(R0+44)*2*HS*k;dpr=Math.min(2,devicePixelRatio||1);cv.width=sz*dpr;cv.height=sz*dpr;cv.style.width=sz+'px';cv.style.height=sz+'px';cv.style.left=(CX*k-sz/2)+'px';cv.style.top=((CY+OY*HS)*k-sz/2)+'px';W=sz;};
+  place();addEventListener('resize',place);
+  const n=SM?300:480,P=[],G=2.39996;
+  for(let i=0;i<n;i++){const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),a=i*G;P.push([Math.cos(a)*r,y,Math.sin(a)*r,i%9===0?(i%2?1:2):0]);}
+  const E=[];for(let i=0;i<n;i++)for(let j=i+1;j<Math.min(n,i+40);j++){const dx=P[i][0]-P[j][0],dy=P[i][1]-P[j][1],dz=P[i][2]-P[j][2];if(dx*dx+dy*dy+dz*dz<(SM?.06:.04))E.push([i,j]);}
+  const COL=[[111,211,164],[142,201,230],[231,201,138]];
+  let rot=0,tilt=.35,last=0;const Q=new Array(n);
+  const draw=ts=>{if(g!==GEN)return;const dt=Math.min(50,ts-(last||ts));last=ts;
+    if(!paused()||!last){
+    rot+=dt*.00035*(1+ORB.p*3);tilt+=(.35+ORB.ty*.5-tilt)*.05;const ry=rot+ORB.tx*.6;
+    ORB.p*=.965;if(ORB.w>=0){ORB.w+=dt*.0022;if(ORB.w>2.2)ORB.w=-1;}
+    const s=W*dpr/2,R=R0*HS*k*dpr*(1+ORB.p*.07),cy=Math.cos(tilt),sy=Math.sin(tilt),cr=Math.cos(ry),sr=Math.sin(ry);
+    ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,W*dpr,W*dpr);ctx.translate(s,s);
+    const gl=ctx.createRadialGradient(0,0,R*.1,0,0,R*1.45);gl.addColorStop(0,`rgba(111,211,164,${.28+ORB.p*.3})`);gl.addColorStop(.55,'rgba(31,107,78,.18)');gl.addColorStop(1,'rgba(31,107,78,0)');ctx.fillStyle=gl;ctx.beginPath();ctx.arc(0,0,R*1.45,0,7);ctx.fill();
+    for(let i=0;i<n;i++){const [x,y,z]=P[i];const x1=x*cr+z*sr,z1=-x*sr+z*cr;const y2=y*cy-z1*sy,z2=y*sy+z1*cy;const f=2.6/(2.6+z2);Q[i]=[x1*R*f,y2*R*f,z2,f];}
+    ctx.lineWidth=.7*dpr;
+    for(const [i,j] of E){const a=Q[i],b=Q[j];const d=(a[2]+b[2])/2;if(d>.35)continue;ctx.strokeStyle=`rgba(111,211,164,${(.05+(.35-d)*.22).toFixed(3)})`;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();}
+    for(const ang of [0,1.05,2.1]){ctx.strokeStyle='rgba(155,240,198,.16)';ctx.setLineDash([2*dpr,5*dpr]);ctx.beginPath();for(let t2=0;t2<=6.3;t2+=.12){const x=Math.cos(t2)*Math.cos(ang),z=Math.cos(t2)*Math.sin(ang),y=Math.sin(t2);const x1=x*cr+z*sr,z1=-x*sr+z*cr;const y2=y*cy-z1*sy,z2=y*sy+z1*cy;const f=2.6/(2.6+z2);t2?ctx.lineTo(x1*R*f,y2*R*f):ctx.moveTo(x1*R*f,y2*R*f);}ctx.stroke();ctx.setLineDash([]);}
+    const wl=ORB.w>=0?1-ORB.w:9;
+    for(let i=0;i<n;i++){const q=Q[i],c=COL[P[i][3]];let al=.25+(1-q[2])*.38,rr=(.7+(1-q[2])*.9)*dpr;const lat=P[i][1];if(Math.abs(lat-wl)<.14){al=1;rr*=2.1;}
+      ctx.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${Math.min(1,al).toFixed(2)})`;ctx.beginPath();ctx.arc(q[0],q[1],rr,0,7);ctx.fill();}
+    const cg=ctx.createRadialGradient(0,0,0,0,0,R*.42);cg.addColorStop(0,'rgba(240,255,248,.95)');cg.addColorStop(.25,`rgba(155,240,198,${.55+ORB.p*.4})`);cg.addColorStop(1,'rgba(31,107,78,0)');ctx.fillStyle=cg;ctx.beginPath();ctx.arc(0,0,R*.42*(1+Math.sin(ts/600)*.06+ORB.p*.25),0,7);ctx.fill();
+    ctx.strokeStyle='rgba(155,240,198,.55)';ctx.lineWidth=1.2*dpr;ctx.beginPath();ctx.ellipse(0,0,R*1.18,R*.34,-.35,0,7);ctx.stroke();
+    for(let m=0;m<3;m++){const a=ts/900*(1+m*.35)+m*2.1;const x=Math.cos(a)*R*1.18,y=Math.sin(a)*R*.34;const xr=x*Math.cos(-.35)-y*Math.sin(-.35),yr=x*Math.sin(-.35)+y*Math.cos(-.35);ctx.fillStyle=['#E8FFF4','#8EC9E6','#E7C98A'][m];ctx.shadowColor=ctx.fillStyle;ctx.shadowBlur=10*dpr;ctx.beginPath();ctx.arc(xr,yr,2.6*dpr,0,7);ctx.fill();ctx.shadowBlur=0;}
+    }
+    if(!reduced)requestAnimationFrame(draw);};
+  requestAnimationFrame(draw);
 }
 function setSt(txt){const e=$('hSt');if(e)e.textContent=txt;}
 function statusLoop(i){clearTimeout(stT);if(!paused())setSt(t('ecoS')[i%t('ecoS').length]);stT=setTimeout(()=>statusLoop(i+1),3200);}
@@ -209,7 +240,7 @@ function particles(g){
   requestAnimationFrame(step);
 }
 function plus(k){const g=$('p-'+k);if(!g)return;g.innerHTML=`<text class="plus" x="${NW-30}" y="2">+1</text>`;}
-function pulse(c){const g=$('pulse');if(!g)return;g.innerHTML=`<circle class="pl" r="70" style="stroke:${c}"/><circle class="pl p2" r="70" style="stroke:${c}"/>`;const h=$('hub');if(h){h.classList.remove('hit');void h.getBBox();h.classList.add('hit');}}
+function pulse(c){ORB.p=1;ORB.w=0;const g=$('pulse');if(!g)return;g.innerHTML=`<circle class="pl" r="70" style="stroke:${c}"/><circle class="pl p2" r="70" style="stroke:${c}"/>`;const h=$('hub');if(h){h.classList.remove('hit');void h.getBBox();h.classList.add('hit');}}
 /* un paquete recorre una línea: hacia el núcleo (in) o desde el núcleo (out) */
 function shoot(k,dir,col,dur,done){
   const pk=$('pk'),P=$('s-'+k);if(!pk||!P||reduced){done&&done();return;}
@@ -245,7 +276,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('pointermove',e=>{
   const eco=$('eco');if(!eco||reduced)return;const sv=eco.querySelector('svg');if(!sv)return;const r=sv.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)return;
   const px=(e.clientX-r.left)/r.width*VW,py=(e.clientY-r.top)/r.height*VH;const sp=$('spotc');if(sp){sp.setAttribute('cx',px.toFixed(0));sp.setAttribute('cy',py.toFixed(0));}
-  const h=$('hub');if(h)h.style.transform=`translate(${((px-CX)/VW*16).toFixed(1)}px,${((py-CY)/VH*12).toFixed(1)}px)`;
+  ORB.tx=(px-CX)/VW*2;ORB.ty=(py-CY)/VH*2;
   const ov=e.target.closest&&e.target.closest('.en');document.querySelectorAll('#eco .spoke.hv').forEach(p=>p.classList.remove('hv'));if(ov){const p=$('s-'+ov.dataset.n);p&&p.classList.add('hv');}
 },{passive:true});
 if('IntersectionObserver' in window)new IntersectionObserver(es=>{VIS=es[0].isIntersecting;}).observe(document.querySelector('.eco'));

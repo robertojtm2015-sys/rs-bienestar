@@ -116,9 +116,9 @@ header{position:sticky;top:0;z-index:40;background:rgba(241,243,239,.9);backdrop
 @keyframes trace{to{stroke-dashoffset:-1000}}
 .hub .scan{fill:#9BF0C6;opacity:.07;animation:scan 3.6s ease-in-out infinite}
 @keyframes scan{0%{transform:translateY(0)}50%{transform:translateY(106px)}100%{transform:translateY(0)}}
-.hub .ht{font-family:'Michroma',system-ui,sans-serif;font-size:17px;fill:#F4FBF6;text-anchor:middle;letter-spacing:.02em}
+.hub .ht{font-family:'Michroma',system-ui,sans-serif;font-size:15.5px;fill:#F4FBF6;text-anchor:middle;letter-spacing:.02em}
 .hub .hs{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;fill:#BFDCCB;text-anchor:middle}
-.hub .hst{font-family:'Schibsted',system-ui,sans-serif;font-size:11.5px;font-weight:600;fill:#9BF0C6;text-anchor:middle}
+.hub .hst{font-family:'Schibsted',system-ui,sans-serif;font-size:10.5px;font-weight:600;fill:#9BF0C6;text-anchor:middle}
 .hub .hm{font-family:'Michroma',system-ui,sans-serif;font-size:8.5px;fill:#8FC7AC;letter-spacing:.04em}
 .hub .cur{animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -138,6 +138,12 @@ header{position:sticky;top:0;z-index:40;background:rgba(241,243,239,.9);backdrop
 @keyframes spin{to{transform:rotate(360deg)}}
 .en{cursor:pointer}.en:hover .bx{stroke:currentColor}
 #hub{cursor:pointer}
+#eco{position:relative}
+#orb{position:absolute;pointer-events:none}
+.hub .hitA{fill:transparent}
+.hub .pill{fill:rgba(16,40,29,.82);stroke:#2E8A64;stroke-width:1.2}
+.hub .hm2{font-family:'Schibsted',system-ui,sans-serif;font-size:10.5px;fill:#8FA89A}
+.hub .hm{font-size:10px}
 .spoke.hv{stroke:var(--z);stroke-width:1.8}
 .lg .hint{margin-left:auto;color:#8F9A8D}
 #pk .glow{opacity:.28}
