@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Roberto J. · Webs, automatización e IA para negocios</title>
+<title>Roberto J. · Estudio digital venezolano: webs, redes y automatización</title>
 <meta name="description" content="Roberto J., desde Leipzig: webs rápidas para el móvil, agendas y registros automáticos, WhatsApp y redes sociales para negocios en Latinoamérica y Alemania.">
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0d12'/%3E%3Ccircle cx='9' cy='16' r='3.5' fill='%236d8bff'/%3E%3Ccircle cx='23' cy='9' r='3.5' fill='%233ee6b5'/%3E%3Ccircle cx='23' cy='23' r='3.5' fill='%23e8ecf3'/%3E%3Cpath d='M12 14.5l8-4M12 17.5l8 4' stroke='%23e8ecf3' stroke-width='1.6'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:'Syne';font-weight:600 700;font-display:swap;src:url(fonts/syne-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Syne';font-weight:800;font-display:swap;src:url(fonts/syne-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:'Onest';font-weight:400;font-display:swap;src:url(fonts/onest-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Onest';font-weight:500 700;font-display:swap;src:url(fonts/onest-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:400;font-display:swap;src:url(fonts/geist-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:500;font-display:swap;src:url(fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-weight:600 700;font-display:swap;src:url(fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
 :root{--bg:#0b0d12;--s1:#11151d;--s2:#171c26;--line:#232b38;--tx:#e8ecf3;--tx2:#a3aec0;--tx3:#7f8aa0;--ac:#6d8bff;--mint:#3ee6b5;--warm:#ffb454;--ease:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
 @supports (overflow:clip){html{overflow-x:clip}}
-body{font:400 16px/1.6 'Onest',system-ui,sans-serif;color:var(--tx);background:var(--bg);min-height:100vh}
+body{font:400 16px/1.6 'Geist',system-ui,sans-serif;color:var(--tx);background:var(--bg);min-height:100vh}
 body::before{content:'';position:fixed;inset:0;pointer-events:none;background:radial-gradient(60% 40% at 85% 0%,rgba(109,139,255,.14),transparent 70%),radial-gradient(50% 35% at 0% 30%,rgba(62,230,181,.07),transparent 70%);z-index:-1}
 img,svg{display:block;max-width:100%}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .wrap{width:min(1180px,100% - 32px);margin-inline:auto}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:8px}
-.sy{font-family:'Syne',system-ui,sans-serif;font-weight:800;letter-spacing:-.025em;line-height:.98}
+.sy{font-family:'Geist',system-ui,sans-serif;font-weight:600;letter-spacing:-.045em;line-height:1}
 .k{font-size:12.5px;font-weight:600;color:var(--mint);letter-spacing:.06em}
 .ico path,.ico circle,.ico rect,.ico line,.ico polyline{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 
@@ -31,7 +31,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-f
 .top{display:flex;align-items:center;gap:12px;height:60px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo svg{width:34px;height:34px}
-.logo b{font-family:'Syne';font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.logo b{font-family:'Geist';font-weight:600;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
 .sp{flex:1}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;font-size:12.5px;font-weight:600}
 .lang button{padding:4px 9px;border-radius:999px;color:var(--tx2)}
@@ -70,10 +70,10 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-f
 
 /* héroe */
 .hero{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;padding:28px 0 10px}
-@media (min-width:960px){.hero .st h1{font-size:clamp(46px,5.2vw,74px)}.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px;padding:60px 0 30px}}
-.hero h1{font-size:clamp(34px,10vw,92px);white-space:nowrap}
+@media (min-width:960px){.hero .st h1{font-size:clamp(64px,7vw,104px)}.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:40px;padding:60px 0 30px}}
+.hero h1{font-size:clamp(44px,13vw,104px);white-space:nowrap}
 .hero h1 .dot{color:var(--mint)}
-.hero .tag{font-family:'Syne';font-weight:700;font-size:clamp(22px,5.4vw,34px);line-height:1.12;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+.hero .tag{font-family:'Geist';font-weight:500;letter-spacing:-.03em;font-size:clamp(22px,5.4vw,34px);line-height:1.12;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
 .hero .tag em{font-style:normal;background:linear-gradient(90deg,var(--ac),var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--tx2);margin-top:14px;font-size:17px;max-width:34em}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
@@ -84,24 +84,33 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-f
 /* flujo de automatización */
 .flow{position:relative;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,var(--s1),#0d1017);padding:14px;overflow:hidden;animation:up 1s var(--ease) both .25s}
 .flow::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:18px 18px}
-.flow .bar{position:relative;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--tx3);padding:2px 4px 10px}
+.flow .bar{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--tx3);padding:2px 4px 10px}
 .flow .bar i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:bl 1.6s steps(2) infinite}
 @keyframes bl{50%{opacity:.3}}
 .flow svg{position:relative;width:100%;height:auto}
 .nd rect{fill:#151b26;stroke:#2c3646;stroke-width:1.2}
-.nd text{font-family:'Onest',sans-serif;font-size:13px;font-weight:600;fill:#e8ecf3}
+.nd text{font-family:'Geist',sans-serif;font-size:13px;font-weight:600;fill:#e8ecf3}
 .nd .s{font-size:10.5px;font-weight:400;fill:#8f9bb0}
 .nd .ic{fill:none;stroke:#6d8bff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .nd.m rect{stroke:#3ee6b5}.nd.m .ic{stroke:#3ee6b5}
 .ln{fill:none;stroke:#2c3646;stroke-width:1.6;stroke-dasharray:4 5}
 .pk{fill:#3ee6b5;filter:drop-shadow(0 0 5px #3ee6b5)}
 .pk.b{fill:#6d8bff;filter:drop-shadow(0 0 5px #6d8bff)}
+.mode{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:#0d1017}
+.mode button{white-space:nowrap;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;color:var(--tx2)}
+.mode button[aria-pressed=true]{background:var(--mint);color:#04241b}
+.flow .bar .sp{flex:1}
+.phone .pb{fill:#0d1017;stroke:#3a4558;stroke-width:1.5}.phone .ps{fill:#141a25}.phone .pn{fill:#0d1017}
+.phone .pt{font-family:'Geist',sans-serif;font-size:11px;font-weight:600;fill:#e8ecf3;text-anchor:middle}
+.phone .pv{fill:#1f2a3d}.phone .pp{fill:#6d8bff}
+.phone .okb{fill:#3ee6b5}.phone .okt{font-family:'Geist',sans-serif;font-size:10.5px;font-weight:600;fill:#04241b;text-anchor:middle}
+.phone .chb{fill:none;stroke:#3a4558}.phone .cht{font-family:'Geist',sans-serif;font-size:10px;fill:#a3aec0;text-anchor:middle}
 .log{position:relative;margin-top:8px;font-size:12.5px;color:var(--tx2);min-height:3.2em;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
 .log b{color:var(--mint);font-weight:600}
 
 .nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
 .num{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:14px 12px;background:var(--s1)}
-.num b{display:block;font-family:'Syne';font-weight:800;font-size:clamp(22px,5.6vw,36px);line-height:1;white-space:nowrap;overflow:hidden;text-overflow:clip}
+.num b{display:block;font-family:'Geist';font-weight:600;font-size:clamp(22px,5.6vw,36px);line-height:1;white-space:nowrap;overflow:hidden;text-overflow:clip}
 .num span{display:block;color:var(--tx2);font-size:13px;margin-top:6px}
 
 /* proyectos */
@@ -120,16 +129,17 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-f
 .thumb .ph{position:absolute;right:10px;bottom:-16px;width:24%;border-radius:12px;border:3px solid #0b0d12;box-shadow:0 10px 24px rgba(0,0,0,.5);transition:transform .8s var(--ease)}
 .card:hover .thumb .ph{transform:translateY(-10px)}
 .cover{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
-.cover::before{content:'';position:absolute;inset:-30%;background:conic-gradient(from var(--a,0deg),var(--c1),var(--c2),var(--c1));filter:blur(40px);opacity:.55;animation:rot 14s linear infinite}
+.cover{background:radial-gradient(120% 120% at 100% 0%,color-mix(in srgb,var(--c1) 35%,transparent),transparent 60%),#141a25}
+.cover::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
 @keyframes rot{to{transform:rotate(360deg)}}
-.cover svg{position:relative;width:56px;height:56px;color:#fff}
-.cover b{position:absolute;left:16px;bottom:12px;font-family:'Syne';font-weight:800;font-size:22px;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.cover svg{position:relative;width:52px;height:52px;color:var(--c1)}
+.cover b{position:absolute;left:16px;bottom:12px;font-family:'Geist';font-weight:600;font-size:22px;letter-spacing:-.02em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.4)}
 .badge{position:absolute;left:12px;top:12px;font-size:12px;font-weight:600;border-radius:999px;padding:4px 10px;background:rgba(11,13,18,.82);border:1px solid var(--line);backdrop-filter:blur(6px);display:flex;align-items:center;gap:6px}
 .badge i{width:7px;height:7px;border-radius:50%;background:var(--mint)}
 .badge.dev i{background:var(--warm)}
 .badge.per i{background:var(--ac)}
 .cb{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
-.cb h2,.cb h3{font-family:'Syne';font-weight:700;font-size:21px;line-height:1.15;letter-spacing:-.01em}
+.cb h2,.cb h3{font-family:'Geist';font-weight:600;font-size:21px;line-height:1.15;letter-spacing:-.01em}
 .cb .wh{color:var(--tx3);font-size:13.5px;margin-top:-6px}
 .cb ul{list-style:none;padding:0;display:grid;gap:5px;color:var(--tx2);font-size:14.5px}
 .cb li{display:grid;grid-template-columns:16px 1fr;gap:8px}
@@ -147,15 +157,51 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,18,.82);backdrop-f
 .sv{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--s1);animation:up .6s var(--ease) both;position:relative;overflow:hidden}
 .sv .ic2{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(109,139,255,.12);color:var(--ac);margin-bottom:14px}
 .sv .ic2 svg{width:24px;height:24px}
-.sv h2{font-family:'Syne';font-weight:700;font-size:21px;line-height:1.15}
+.sv h2{font-family:'Geist';font-weight:600;font-size:21px;line-height:1.15}
 .sv p{color:var(--tx2);font-size:14.5px;margin-top:8px}
 .sv .for{margin-top:12px;font-size:13px;color:var(--tx3)}
 .sv .for b{color:var(--tx2);font-weight:600}
+.plans{display:grid;gap:14px;margin-top:22px}
+@media (min-width:760px){.plans{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.plans{grid-template-columns:repeat(3,1fr)}}
+.plan{position:relative;border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--s1);display:flex;flex-direction:column;gap:12px;animation:up .6s var(--ease) both}
+.plan.best{border-color:var(--mint);box-shadow:0 0 0 1px var(--mint) inset,0 20px 50px rgba(62,230,181,.08)}
+.plan .tg{align-self:flex-start;font-size:12px;font-weight:600;color:#04241b;background:var(--mint);border-radius:999px;padding:3px 10px}
+.plan h2{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.plan .pr{font-size:38px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.plan .pr small{font-size:14px;font-weight:400;color:var(--tx2);letter-spacing:0}
+.plan .pr em{display:block;font-style:normal;font-size:13px;font-weight:400;color:var(--tx3);letter-spacing:0;margin-bottom:4px}
+.plan ul{list-style:none;padding:0;display:grid;gap:7px;color:var(--tx2);font-size:14.5px}
+.plan li{display:grid;grid-template-columns:18px 1fr;gap:8px}
+.plan li::before{content:'✓';color:var(--mint);font-weight:600}
+.plan .cta,.plan .gh{margin-top:auto;justify-content:center}
+.calc{margin-top:40px;border:1px solid var(--line);border-radius:26px;padding:24px 20px;background:var(--s1)}
+.opts{display:grid;gap:10px;margin-top:18px}
+@media (min-width:760px){.opts{grid-template-columns:repeat(2,1fr)}}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;transition:border-color .3s,background .3s}
+.opt:has(input:checked){border-color:var(--mint);background:rgba(62,230,181,.06)}
+.opt input{width:20px;height:20px;accent-color:#3ee6b5;margin-top:2px;flex:none}
+.opt b{display:block;font-weight:600}
+.opt span{display:block;color:var(--tx2);font-size:13.5px}
+.tot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.tot>div>span{display:block;font-size:13px;color:var(--tx3)}
+.tot b{font-size:32px;font-weight:600;letter-spacing:-.04em}
+.tot .cta{margin-left:auto}
+.small2{color:var(--tx3);font-size:13.5px;margin-top:12px}
+.redes{margin-top:34px;border:1px solid var(--line);border-radius:26px;padding:24px 20px;background:linear-gradient(160deg,rgba(62,230,181,.08),rgba(109,139,255,.06) 60%,transparent)}
+.rsteps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px;counter-reset:r}
+@media (min-width:900px){.rsteps{grid-template-columns:repeat(5,1fr)}}
+.rsteps li{position:relative;border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--s1)}
+.rsteps li::before{counter-increment:r;content:counter(r);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--mint);color:#04241b;font-weight:600;font-size:14px;margin-bottom:10px}
+.rsteps b{display:block;font-weight:600}
+.rsteps span{display:block;color:var(--tx2);font-size:14px;margin-top:4px}
+.ctrl{margin-top:16px;color:var(--tx);font-weight:500;display:flex;gap:10px;align-items:flex-start}
+.ctrl::before{content:'';flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 10px var(--mint)}
 .steps{display:grid;gap:10px;margin-top:30px;counter-reset:s}
 @media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
 .stp{border-top:2px solid var(--line);padding:16px 4px 4px;position:relative}
-.stp::before{counter-increment:s;content:'0' counter(s);font-family:'Syne';font-weight:800;font-size:15px;color:var(--mint)}
-.stp b{display:block;font-family:'Syne';font-weight:700;font-size:19px;margin-top:6px}
+.stp::before{counter-increment:s;content:'0' counter(s);font-family:'Geist';font-weight:600;font-size:15px;color:var(--mint)}
+.stp b{display:block;font-family:'Geist';font-weight:600;font-size:19px;margin-top:6px}
 .stp span{color:var(--tx2);font-size:14.5px}
 
 /* sobre mí */
@@ -206,7 +252,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
       <button class="tab" role="tab" type="button" data-go="inicio" aria-selected="true" aria-controls="v-inicio"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Inicio</span></button>
       <button class="tab" role="tab" type="button" data-go="proyectos" aria-selected="false" aria-controls="v-proyectos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span data-i="t2">Proyectos</span></button>
       <button class="tab" role="tab" type="button" data-go="servicios" aria-selected="false" aria-controls="v-servicios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/></svg><span data-i="t3">Servicios</span></button>
-      <button class="tab" role="tab" type="button" data-go="sobre" aria-selected="false" aria-controls="v-sobre"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.4-6.5 8-6.5s7 2 8 6.5"/></svg><span data-i="t4">Sobre mí</span></button>
+      <button class="tab" role="tab" type="button" data-go="precios" aria-selected="false" aria-controls="v-precios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span data-i="t4">Precios</span></button>
       <button class="tab" role="tab" type="button" data-go="contacto" aria-selected="false" aria-controls="v-contacto"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg><span data-i="t5">Contacto</span></button>
     </nav>
     <div class="r">
@@ -220,7 +266,7 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
 <section class="view on" id="v-inicio" aria-label="Inicio">
   <div class="hero">
     <div class="st">
-      <span class="k" data-i="kick">LEIPZIG · LATINOAMÉRICA · ALEMANIA</span>
+      <span class="k" data-i="kick">ESTUDIO DIGITAL VENEZOLANO · DESDE LEIPZIG</span>
       <h1 class="sy">Roberto J<span class="dot">.</span></h1>
       <p class="tag" data-ih="tag">Webs, automatización e <em>IA</em> para negocios que quieren crecer.</p>
       <p data-i="lead">Diseño webs rápidas pensadas para el móvil, conecto la agenda, WhatsApp y las redes, y dejo que el trabajo repetitivo se haga solo.</p>
@@ -229,8 +275,8 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
         <a class="gh" href="#servicios" data-go="servicios" data-i="seeS">Qué puedo hacer por ti</a>
       </div>
     </div>
-    <div class="flow" aria-label="Ejemplo de automatización" role="img">
-      <div class="bar"><i></i><span data-i="flowT">Automatización en marcha: una cita, de principio a fin</span></div>
+    <div class="flow">
+      <div class="bar"><i></i><span data-i="flowT">Automatización en marcha</span><span class="sp"></span><div class="mode" role="group" aria-label="Recorrido"><button type="button" data-mode="cita" aria-pressed="true" data-i="mCita">Citas</button><button type="button" data-mode="redes" aria-pressed="false" data-i="mRedes">Redes y reels</button></div></div>
       <svg viewBox="0 0 520 330" id="fsvg" aria-hidden="true">
         <path id="p1" class="ln" d="M130 60 H200"/>
         <path id="p2" class="ln" d="M330 60 H390"/>
@@ -252,6 +298,21 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
         <circle class="pk" r="5"><animateMotion dur="1.6s" begin="a4.end" id="a5" fill="freeze"><mpath href="#p5"/></animateMotion></circle>
         <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="a5.end" id="fsvg_end" fill="freeze"><mpath href="#p6"/></animateMotion></circle>
       </svg>
+<svg viewBox="0 0 520 330" id="csvg" aria-hidden="true" hidden>
+        <path id="q1" class="ln" d="M130 60 H200"/><path id="q2" class="ln" d="M330 60 H390"/><path id="q3" class="ln" d="M450 182 V245 Q450 270 425 270 H330"/><path id="q4" class="ln" d="M200 270 H130"/><path id="q5" class="ln" d="M70 242 V193"/><path id="q6" class="ln" d="M70 137 V88"/>
+        <g class="nd"><rect x="10" y="32" width="120" height="56" rx="14"/><rect class="ic" x="22" y="48" width="18" height="17" rx="3"/><path class="ic" d="M22 54h18M27 45v5M35 45v5"/><text x="48" y="57" data-i="c1a">Calendario</text><text class="s" x="48" y="73" data-i="c1">ideas del mes</text></g>
+        <g class="nd m"><rect x="200" y="32" width="130" height="56" rx="14"/><path class="ic" d="M214 52l3-7 3 7 7 3-7 3-3 7-3-7-7-3z"/><text x="236" y="57" data-i="c2a">IA crea el reel</text><text class="s" x="236" y="73" data-i="c2">guion, voz y edición</text></g>
+        <g class="phone"><rect x="392" y="14" width="116" height="168" rx="20" class="pb"/><rect x="400" y="26" width="100" height="144" rx="13" class="ps"/><rect x="430" y="18" width="40" height="5" rx="2.5" class="pn"/><text x="450" y="44" class="pt" data-i="phT">¿Publicamos?</text><rect x="412" y="52" width="76" height="62" rx="8" class="pv"/><path d="M444 73l12 10-12 10z" class="pp"/><rect x="408" y="122" width="84" height="20" rx="10" class="okb"><animate attributeName="fill" values="#3ee6b5;#ffffff;#3ee6b5" dur=".6s" begin="c2.end" fill="remove"/></rect><text x="450" y="136" class="okt" data-i="pOk">✓ Aprobar</text><rect x="408" y="146" width="84" height="18" rx="9" class="chb"/><text x="450" y="159" class="cht" data-i="pCh">Pedir cambio</text></g>
+        <g class="nd m"><rect x="196" y="242" width="138" height="56" rx="14"/><path class="ic" d="M208 262h14v14h-14zM210 266l3 3 6-6"/><text x="230" y="267" data-i="c4a">Se publica solo</text><text class="s" x="230" y="283">IG · TikTok · FB</text></g>
+        <g class="nd"><rect x="10" y="242" width="120" height="56" rx="14"/><path class="ic" d="M40 270a10 10 0 0 1-14.5 8.9L22 280l1.8-5A10 10 0 1 1 40 270z"/><text x="48" y="267" data-i="c5a">Comentarios</text><text class="s" x="48" y="283" data-i="c5">el bot responde</text></g>
+        <g class="nd"><rect x="10" y="137" width="120" height="56" rx="14"/><path class="ic" d="M22 178v-10M28 178v-16M34 178v-6"/><text x="46" y="162" data-i="c6a">Informe</text><text class="s" x="46" y="178" data-i="c6">resultados del mes</text></g>
+        <circle class="pk" r="5"><animateMotion dur="1.4s" begin="0s;c6.end+0.6s" id="c1" fill="freeze"><mpath href="#q1"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="c1.end" id="c2" fill="freeze"><mpath href="#q2"/></animateMotion></circle>
+        <circle class="pk" r="5"><animateMotion dur="1.6s" begin="c2.end+0.6s" id="c3" fill="freeze"><mpath href="#q3"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1.2s" begin="c3.end" id="c4" fill="freeze"><mpath href="#q4"/></animateMotion></circle>
+        <circle class="pk" r="5"><animateMotion dur="1s" begin="c4.end" id="c5" fill="freeze"><mpath href="#q5"/></animateMotion></circle>
+        <circle class="pk b" r="5"><animateMotion dur="1s" begin="c5.end" id="c6" fill="freeze"><mpath href="#q6"/></animateMotion></circle>
+      </svg>
       <div class="log" id="log" aria-live="off"></div>
     </div>
   </div>
@@ -262,6 +323,18 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <div class="grid" id="feat"></div>
     <div class="btns"><a class="gh" href="#proyectos" data-go="proyectos" data-i="allP">Ver todos los proyectos</a></div>
   </div>
+  <div class="sec ab">
+    <div>
+      <span class="k" data-i="aK">SOBRE MÍ</span>
+      <h2 class="sy h2" data-i="aT">Venezolano en Leipzig, construyendo con IA</h2>
+      <p data-i="a1">Soy Roberto. Vivo en Leipzig desde 2019 y trabajo entre dos mundos: negocios de Venezuela y Latinoamérica que necesitan crecer en internet, y clientes en Alemania que piden calidad y orden.</p>
+      <p data-i="a2">Construyo webs y automatizaciones con herramientas de inteligencia artificial como copiloto. Eso me permite entregar rápido, cuidar el diseño y dejar sistemas que funcionan solos. Estudio programación cada día para seguir creciendo.</p>
+      <p data-i="a3">Antes de esto trabajé en logística y producción en Alemania, también como Teamleiter. De ahí traigo el orden, la puntualidad y el trabajo en equipo.</p>
+      <div class="stack" id="stack"></div>
+    </div>
+    <div class="facts" id="facts"></div>
+  </div>
+
 </section>
 
 <section class="view" id="v-proyectos" aria-label="Proyectos">
@@ -280,23 +353,32 @@ body.still *,body.still *::before,body.still *::after,body.away *,body.away *::b
     <h1 class="sy h2" data-i="sT">Qué puedo hacer por tu negocio</h1>
     <p class="sub" data-i="sS">Para consultorios, profesionales, tiendas y mayoristas en Latinoamérica y Alemania.</p>
     <div class="svcs" id="svcs"></div>
+    <div class="redes">
+      <div><span class="k" data-i="rK">REDES SOCIALES AUTOMATIZADAS</span><h2 class="sy h2" data-i="rT">Tus redes, publicando solas. Tú decides desde el celular.</h2><p class="sub" data-i="rS">Creo el contenido de tu negocio con inteligencia artificial y tu propia marca, y se publica solo en el mejor horario. Nada sale sin tu aprobación.</p></div>
+      <ol class="rsteps" id="rsteps"></ol>
+      <p class="ctrl" data-i="rC">Siempre tienes el control: apruebas, pides cambios o pausas todo con un mensaje de WhatsApp.</p>
+    </div>
     <h2 class="sy h2" style="margin-top:44px" data-i="howT">Cómo trabajamos</h2>
     <div class="steps" id="steps"></div>
     <div class="btns" style="margin-top:28px"><a class="cta" href="#contacto" data-go="contacto"><span data-i="quote">Pide tu propuesta</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
-<section class="view" id="v-sobre" aria-label="Sobre mí">
-  <div class="sec ab">
-    <div>
-      <span class="k" data-i="aK">SOBRE MÍ</span>
-      <h1 class="sy h2" data-i="aT">Venezolano en Leipzig, construyendo con IA</h1>
-      <p data-i="a1">Soy Roberto. Vivo en Leipzig desde 2019 y trabajo entre dos mundos: negocios de Venezuela y Latinoamérica que necesitan crecer en internet, y clientes en Alemania que piden calidad y orden.</p>
-      <p data-i="a2">Construyo webs y automatizaciones con herramientas de inteligencia artificial como copiloto. Eso me permite entregar rápido, cuidar el diseño y dejar sistemas que funcionan solos. Estudio programación cada día para seguir creciendo.</p>
-      <p data-i="a3">Antes de esto trabajé en logística y producción en Alemania, también como Teamleiter. De ahí traigo el orden, la puntualidad y el trabajo en equipo.</p>
-      <div class="stack" id="stack"></div>
+
+
+<section class="view" id="v-precios" aria-label="Precios">
+  <div class="sec">
+    <span class="k" data-i="prK">PRECIOS PARA VENEZUELA</span>
+    <h1 class="sy h2" data-i="prT">Presupuestos claros, en dólares</h1>
+    <p class="sub" data-i="prS">Precios de referencia para negocios en Venezuela. Puedes pagar en cuotas y te digo el precio exacto después de conversar.</p>
+    <div class="plans" id="plans"></div>
+    <div class="calc">
+      <div><span class="k" data-i="caK">ARMA TU PRESUPUESTO</span><h2 class="sy h2" data-i="caT">¿Qué necesita tu negocio?</h2><p class="sub" data-i="caS">Marca lo que te interesa y te muestro un estimado.</p></div>
+      <div class="opts" id="opts"></div>
+      <div class="tot"><div><span data-i="once">Pago único</span><b id="tOnce">$0</b></div><div><span data-i="month">Mensual</span><b id="tMonth">$0</b></div><a class="cta" id="calcWa" href="#" target="_blank" rel="noopener"><span data-i="calcB">Pedir este presupuesto</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <p class="small2" data-i="calcN">Estimado orientativo. El precio final depende de lo que necesites.</p>
     </div>
-    <div class="facts" id="facts"></div>
+    <p class="small2" style="margin-top:18px" data-i="deN">¿Tu negocio está en Alemania? Te preparo un presupuesto en euros.</p>
   </div>
 </section>
 
@@ -341,31 +423,31 @@ arr:'<path d="M7 17L17 7M9 7h8v8"/>'
 };
 const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
 const T={es:{
-draft:'Versión de prueba: contactos por confirmar.',talk:'Hablemos',t1:'Inicio',t2:'Proyectos',t3:'Servicios',t4:'Sobre mí',t5:'Contacto',
-kick:'LEIPZIG · LATINOAMÉRICA · ALEMANIA',tag:'Webs, automatización e <em>IA</em> para negocios que quieren crecer.',lead:'Diseño webs rápidas pensadas para el móvil, conecto la agenda, WhatsApp y las redes, y dejo que el trabajo repetitivo se haga solo.',seeP:'Ver proyectos',seeS:'Qué puedo hacer por ti',
-flowT:'Automatización en marcha: una cita, de principio a fin',n1:'escribe un cliente',n2:'responde al instante',n3a:'Agenda',n3:'elige día y hora',n4a:'Registro',n4:'se anota solo',n5a:'Historial',n5:'del cliente',n6a:'Recordatorio',n6:'un día antes',n7a:'Cita lista',n7:'sin trabajo manual',
+draft:'Versión de prueba: contactos por confirmar.',talk:'Hablemos',t1:'Inicio',t2:'Proyectos',t3:'Servicios',t4:'Precios',t5:'Contacto',
+kick:'ESTUDIO DIGITAL VENEZOLANO · DESDE LEIPZIG',tag:'Webs, redes y automatización con <em>IA</em> para negocios de Venezuela y Latinoamérica.',lead:'Diseño webs rápidas para el celular, creo contenido para tus redes y conecto agenda y WhatsApp para que el trabajo repetitivo se haga solo. Tú lo controlas todo desde tu teléfono.',seeP:'Ver proyectos',seeS:'Qué puedo hacer por ti',
+flowT:'Automatización en marcha',mCita:'Citas',mRedes:'Redes y reels',c1a:'Calendario',c1:'ideas del mes',c2a:'IA crea el reel',c2:'guion, voz y edición',phT:'¿Publicamos?',pOk:'✓ Aprobar',pCh:'Pedir cambio',c4a:'Se publica solo',c5a:'Comentarios',c5:'el bot responde',c6a:'Informe',c6:'resultados del mes',logC:['<b>Lunes</b> Plan del mes listo: 12 ideas de reels para tu negocio','<b>Martes</b> La IA crea el reel con tu marca, voz y subtítulos','<b>Martes 9:00</b> Te llega al celular: «¿Lo publicamos?» → Aprobar','<b>Miércoles 19:00</b> Se publica solo en Instagram, TikTok y Facebook','<b>Miércoles</b> Alguien comenta «¿precio?» y el bot le responde por WhatsApp','<b>Fin de mes</b> Informe de alcance y mensajes. Ajustamos el plan.'],n1:'escribe un cliente',n2:'responde al instante',n3a:'Agenda',n3:'elige día y hora',n4a:'Registro',n4:'se anota solo',n5a:'Historial',n5:'del cliente',n6a:'Recordatorio',n6:'un día antes',n7a:'Cita lista',n7:'sin trabajo manual',
 log:['<b>08:02</b> Nuevo mensaje por WhatsApp: «¿Tienen cita el viernes?»','<b>08:02</b> El bot responde con horarios y el enlace de la agenda','<b>08:04</b> Cita reservada: viernes, 10:00','<b>08:04</b> Anotada en la hoja de registro con su historial','<b>Jueves 10:00</b> Recordatorio enviado al cliente','<b>Viernes</b> El cliente llega. Nadie tuvo que escribir nada a mano.'],
 nums:[['4','webs de clientes entregadas'],['2','países: Venezuela y Alemania'],['ES/DE','webs en dos idiomas']],
 featK:'PROYECTOS DESTACADOS',featT:'Webs reales, para clientes reales',allP:'Ver todos los proyectos',
 pK:'PROYECTOS',pT:'Lo que he construido',pS:'Webs de clientes en Venezuela y Alemania, automatizaciones y apps propias. Cada proyecto dice en qué estado está.',
 f:{all:'Todos',web:'Webs',auto:'Automatización',app:'Apps',cont:'Contenido y juegos'},st:{live:'En línea',prev:'Vista previa',dev:'En desarrollo',per:'Proyecto personal',del:'Entregado'},see:'Ver la web',
-sK:'SERVICIOS',sT:'Qué puedo hacer por tu negocio',sS:'Para consultorios, profesionales, tiendas y mayoristas en Latinoamérica y Alemania.',for:'Ideal para',howT:'Cómo trabajamos',quote:'Pide tu propuesta',
+sK:'SERVICIOS',sT:'Qué puedo hacer por tu negocio',sS:'Para consultorios, profesionales, tiendas y mayoristas en Latinoamérica y Alemania.',for:'Ideal para',howT:'Cómo trabajamos',rK:'REDES SOCIALES AUTOMATIZADAS',rT:'Tus redes, publicando solas. Tú decides desde el celular.',rS:'Creo el contenido de tu negocio con inteligencia artificial y tu propia marca, y se publica solo en el mejor horario. Nada sale sin tu aprobación.',rC:'Siempre tienes el control: apruebas, pides cambios o pausas todo con un mensaje de WhatsApp.',RS:[['Planificamos el mes','Ideas de reels y posts según tu negocio y tus clientes.'],['La IA crea el contenido','Reels con guion, voz, subtítulos y tu marca.'],['Tú apruebas en el celular','Te llega cada pieza: apruebas o pides un cambio.'],['Se publica solo','Instagram, TikTok y Facebook, a la mejor hora.'],['Informe y ajuste','Cada mes ves resultados y mejoramos el plan.']],quote:'Pide tu propuesta',
 aK:'SOBRE MÍ',aT:'Venezolano en Leipzig, construyendo con IA',a1:'Soy Roberto. Vivo en Leipzig desde 2019 y trabajo entre dos mundos: negocios de Venezuela y Latinoamérica que necesitan crecer en internet, y clientes en Alemania que piden calidad y orden.',a2:'Construyo webs y automatizaciones con herramientas de inteligencia artificial como copiloto. Eso me permite entregar rápido, cuidar el diseño y dejar sistemas que funcionan solos. Estudio programación cada día para seguir creciendo.',a3:'Antes de esto trabajé en logística y producción en Alemania, también como Teamleiter. De ahí traigo el orden, la puntualidad y el trabajo en equipo.',
 cK:'CONTACTO',cT:'Cuéntame qué necesitas',cS:'Te respondo en menos de un día con una idea clara y un precio. En español o en alemán.',waB:'Escribir por WhatsApp',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',
-pause:'Pausar animaciones',play:'Reanudar animaciones',waMsg:'Hola Roberto, vi tu portafolio y quiero información.'
+pause:'Pausar animaciones',play:'Reanudar animaciones',waMsg:'Hola Roberto, vi tu portafolio y quiero información.',prK:'PRECIOS PARA VENEZUELA',prT:'Presupuestos claros, en dólares',prS:'Precios de referencia para negocios en Venezuela. Puedes pagar en cuotas y te digo el precio exacto después de conversar.',from:'desde',want:'Lo quiero',caK:'ARMA TU PRESUPUESTO',caT:'¿Qué necesita tu negocio?',caS:'Marca lo que te interesa y te muestro un estimado.',once:'Pago único',month:'Mensual',calcB:'Pedir este presupuesto',calcN:'Estimado orientativo. El precio final depende de lo que necesites.',deN:'¿Tu negocio está en Alemania? Te preparo un presupuesto en euros.',waPlan:'Hola Roberto, me interesa el plan: ',waCalc:'Hola Roberto, quiero un presupuesto para: '
 },de:{
-draft:'Testversion: Kontaktdaten werden noch bestätigt.',talk:'Kontakt',t1:'Start',t2:'Projekte',t3:'Leistungen',t4:'Über mich',t5:'Kontakt',
-kick:'LEIPZIG · LATEINAMERIKA · DEUTSCHLAND',tag:'Websites, Automatisierung und <em>KI</em> für Unternehmen, die wachsen wollen.',lead:'Ich gestalte schnelle, mobile Websites, verbinde Terminkalender, WhatsApp und Social Media und lasse wiederkehrende Arbeit automatisch laufen.',seeP:'Projekte ansehen',seeS:'Was ich für dich tun kann',
-flowT:'Automatisierung live: ein Termin von Anfang bis Ende',n1:'Kunde schreibt',n2:'antwortet sofort',n3a:'Kalender',n3:'Tag und Uhrzeit',n4a:'Register',n4:'trägt sich ein',n5a:'Verlauf',n5:'des Kunden',n6a:'Erinnerung',n6:'einen Tag vorher',n7a:'Termin fertig',n7:'ohne Handarbeit',
+draft:'Testversion: Kontaktdaten werden noch bestätigt.',talk:'Kontakt',t1:'Start',t2:'Projekte',t3:'Leistungen',t4:'Preise',t5:'Kontakt',
+kick:'VENEZOLANISCHES DIGITALSTUDIO · AUS LEIPZIG',tag:'Websites, Social Media und Automatisierung mit <em>KI</em> für Unternehmen in Lateinamerika und Deutschland.',lead:'Ich gestalte schnelle mobile Websites, erstelle Inhalte für Social Media und verbinde Kalender und WhatsApp, damit Routinearbeit von selbst läuft. Du steuerst alles vom Handy aus.',seeP:'Projekte ansehen',seeS:'Was ich für dich tun kann',
+flowT:'Automatisierung live',mCita:'Termine',mRedes:'Social & Reels',c1a:'Kalender',c1:'Ideen des Monats',c2a:'KI erstellt Reel',c2:'Skript, Stimme, Schnitt',phT:'Veröffentlichen?',pOk:'✓ Freigeben',pCh:'Änderung',c4a:'Geht automatisch online',c5a:'Kommentare',c5:'Bot antwortet',c6a:'Bericht',c6:'Ergebnisse des Monats',logC:['<b>Montag</b> Monatsplan fertig: 12 Reel-Ideen für dein Unternehmen','<b>Dienstag</b> Die KI erstellt das Reel mit deinem Branding, Stimme und Untertiteln','<b>Dienstag 9:00</b> Aufs Handy: „Veröffentlichen?“ → Freigeben','<b>Mittwoch 19:00</b> Automatisch auf Instagram, TikTok und Facebook online','<b>Mittwoch</b> Jemand fragt „Preis?“ und der Bot antwortet per WhatsApp','<b>Monatsende</b> Bericht zu Reichweite und Nachrichten. Wir passen den Plan an.'],n1:'Kunde schreibt',n2:'antwortet sofort',n3a:'Kalender',n3:'Tag und Uhrzeit',n4a:'Register',n4:'trägt sich ein',n5a:'Verlauf',n5:'des Kunden',n6a:'Erinnerung',n6:'einen Tag vorher',n7a:'Termin fertig',n7:'ohne Handarbeit',
 log:['<b>08:02</b> Neue WhatsApp-Nachricht: „Habt ihr Freitag einen Termin?“','<b>08:02</b> Der Bot antwortet mit Zeiten und dem Kalender-Link','<b>08:04</b> Termin gebucht: Freitag, 10:00','<b>08:04</b> Im Register mit Verlauf eingetragen','<b>Donnerstag 10:00</b> Erinnerung an den Kunden gesendet','<b>Freitag</b> Der Kunde kommt. Niemand musste etwas von Hand schreiben.'],
 nums:[['4','Kunden-Websites geliefert'],['2','Länder: Venezuela und Deutschland'],['ES/DE','zweisprachige Websites']],
 featK:'AUSGEWÄHLTE PROJEKTE',featT:'Echte Websites für echte Kunden',allP:'Alle Projekte ansehen',
 pK:'PROJEKTE',pT:'Was ich gebaut habe',pS:'Kunden-Websites in Venezuela und Deutschland, Automatisierungen und eigene Apps. Bei jedem Projekt steht, in welchem Stand es ist.',
 f:{all:'Alle',web:'Websites',auto:'Automatisierung',app:'Apps',cont:'Content und Spiele'},st:{live:'Online',prev:'Vorschau',dev:'In Entwicklung',per:'Privates Projekt',del:'Geliefert'},see:'Website ansehen',
-sK:'LEISTUNGEN',sT:'Was ich für dein Unternehmen tun kann',sS:'Für Praxen, Selbstständige, Läden und Großhändler in Lateinamerika und Deutschland.',for:'Ideal für',howT:'So arbeiten wir',quote:'Angebot anfragen',
+sK:'LEISTUNGEN',sT:'Was ich für dein Unternehmen tun kann',sS:'Für Praxen, Selbstständige, Läden und Großhändler in Lateinamerika und Deutschland.',for:'Ideal für',howT:'So arbeiten wir',rK:'AUTOMATISIERTE SOCIAL MEDIA',rT:'Deine Kanäle posten selbst. Du entscheidest am Handy.',rS:'Ich erstelle Inhalte für dein Unternehmen mit KI und deinem eigenen Branding, die zur besten Zeit automatisch online gehen. Nichts geht ohne deine Freigabe raus.',rC:'Du behältst immer die Kontrolle: freigeben, Änderungen anfragen oder alles pausieren, per WhatsApp-Nachricht.',RS:[['Wir planen den Monat','Reel- und Post-Ideen passend zu deinem Unternehmen.'],['Die KI erstellt Inhalte','Reels mit Skript, Stimme, Untertiteln und deinem Branding.'],['Du gibst am Handy frei','Jedes Stück kommt zu dir: freigeben oder ändern.'],['Geht automatisch online','Instagram, TikTok und Facebook zur besten Zeit.'],['Bericht und Anpassung','Jeden Monat Ergebnisse und ein besserer Plan.']],quote:'Angebot anfragen',
 aK:'ÜBER MICH',aT:'Venezolaner in Leipzig, der mit KI baut',a1:'Ich bin Roberto. Ich lebe seit 2019 in Leipzig und arbeite zwischen zwei Welten: Unternehmen in Venezuela und Lateinamerika, die online wachsen wollen, und Kunden in Deutschland, die Qualität und Ordnung erwarten.',a2:'Ich baue Websites und Automatisierungen mit KI-Werkzeugen als Copilot. So liefere ich schnell, achte auf das Design und hinterlasse Systeme, die von selbst laufen. Ich lerne jeden Tag Programmieren, um weiter zu wachsen.',a3:'Davor habe ich in Deutschland in Logistik und Produktion gearbeitet, auch als Teamleiter. Daher kommen Ordnung, Pünktlichkeit und Teamarbeit.',
 cK:'KONTAKT',cT:'Erzähl mir, was du brauchst',cS:'Ich antworte innerhalb eines Tages mit einer klaren Idee und einem Preis. Auf Spanisch oder Deutsch.',waB:'Per WhatsApp schreiben',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',
-pause:'Animationen pausieren',play:'Animationen fortsetzen',waMsg:'Hallo Roberto, ich habe dein Portfolio gesehen und möchte Informationen.'
+pause:'Animationen pausieren',play:'Animationen fortsetzen',waMsg:'Hallo Roberto, ich habe dein Portfolio gesehen und möchte Informationen.',prK:'PREISE FÜR VENEZUELA',prT:'Klare Angebote in US-Dollar',prS:'Richtpreise für Unternehmen in Venezuela. Zahlung in Raten möglich; den genauen Preis nenne ich nach einem Gespräch.',from:'ab',want:'Anfragen',caK:'STELL DEIN ANGEBOT ZUSAMMEN',caT:'Was braucht dein Unternehmen?',caS:'Wähle aus, was dich interessiert, und sieh eine Schätzung.',once:'Einmalig',month:'Monatlich',calcB:'Dieses Angebot anfragen',calcN:'Unverbindliche Schätzung. Der Endpreis hängt von deinem Bedarf ab.',deN:'Dein Unternehmen ist in Deutschland? Ich erstelle dir ein Angebot in Euro.',waPlan:'Hallo Roberto, mich interessiert: ',waCalc:'Hallo Roberto, ich möchte ein Angebot für: '
 }};
 const RS='https://robertojtm2015-sys.github.io/rs-bienestar/';
 const P=[
@@ -404,6 +486,19 @@ const SV={es:[['web','Webs profesionales','Rápidas, pensadas para el móvil y p
 de:[['web','Professionelle Websites','Schnell, für Smartphones und langsames Internet gemacht, ein- oder zweisprachig.','Praxen, Selbstständige und Läden'],['cal','Terminbuchung und automatisches Register','Kunden buchen selbst, jeder Termin wird mit Verlauf gespeichert.','Praxen und Dienstleister mit Terminen'],['bot','WhatsApp und Bots','Automatische Antworten, Katalog und Service außerhalb der Öffnungszeiten.','Unternehmen mit vielen Anfragen'],['share','Automatisierte Social Media','Inhalte im eigenen Design, geplant und monatlich ausgewertet.','Marken, die posten wollen, ohne Zeit zu verlieren'],['box','Automatisierung für Großhändler','Katalog, Bestellungen und Social Media geordnet, um mehr Kunden zu erreichen.','Großhändler und Vertriebe'],['spark','KI für dein Unternehmen','Ein Assistent, der dein Unternehmen kennt und auf Website und WhatsApp antwortet.','alle, die besser mit weniger Aufwand betreuen wollen']]};
 const STEPS={es:[['Conversación','Me cuentas tu negocio y lo que necesitas.'],['Propuesta','Te mando una idea clara, plazos y precio.'],['Diseño','Construyo y te muestro avances en un enlace.'],['Entrega','Publicamos y te acompaño después.']],de:[['Gespräch','Du erzählst mir von deinem Unternehmen.'],['Angebot','Du bekommst Idee, Zeitplan und Preis.'],['Umsetzung','Ich baue und zeige Zwischenstände per Link.'],['Übergabe','Wir gehen online und ich begleite dich weiter.']]};
 const FACTS={es:[['pin','Leipzig, desde 2019','Venezolano, trabajando para Latinoamérica y Alemania'],['lang','Idiomas','Español nativo · Alemán B1 (B2 oral) · Inglés básico'],['spark','IA como copiloto','Construyo con herramientas como Claude Code'],['team','Experiencia en equipo','Logística y producción en Alemania, también como Teamleiter']],de:[['pin','Leipzig, seit 2019','Venezolaner, arbeite für Lateinamerika und Deutschland'],['lang','Sprachen','Spanisch Muttersprache · Deutsch B1 (B2 mündlich) · Englisch Grundkenntnisse'],['spark','KI als Copilot','Ich baue mit Werkzeugen wie Claude Code'],['team','Teamerfahrung','Logistik und Produktion in Deutschland, auch als Teamleiter']]};
+const PLANS={es:[
+{n:'Web Esencial',p:'250',u:'',d:['Una página moderna, pensada para el celular','Botón de WhatsApp y ubicación en el mapa','Rápida aunque el internet sea lento','Lista en 1 semana']},
+{n:'Web Profesional',p:'700',u:'',top:1,d:['Varias secciones y diseño a tu medida','Agenda en línea y registro automático de clientes','Cotizador, opiniones y WhatsApp','Pago en 2 o 3 cuotas']},
+{n:'Redes automatizadas',p:'250',u:'/mes',d:['8 a 12 reels al mes con tu marca','Publicación automática en Instagram, TikTok y Facebook','Apruebas todo desde tu celular','Informe mensual de resultados']},
+{n:'WhatsApp y bot',p:'180',u:'+ $30/mes',d:['Respuestas automáticas y catálogo','Atención fuera de horario','Conectado a tu agenda','Aprende la información de tu negocio']},
+{n:'Mantenimiento',p:'40',u:'/mes',d:['Cambios de precios, fotos y textos','Soporte por WhatsApp','Copias de seguridad','Revisión mensual de la web']}],
+de:[
+{n:'Website Basis',p:'250',u:'',d:['Eine moderne, mobile Seite','WhatsApp-Button und Standort auf der Karte','Schnell auch bei langsamem Internet','Fertig in 1 Woche']},
+{n:'Website Professional',p:'700',u:'',top:1,d:['Mehrere Bereiche, individuelles Design','Online-Termine und automatisches Kundenregister','Preisrechner, Bewertungen und WhatsApp','Zahlung in 2 oder 3 Raten']},
+{n:'Automatisierte Social Media',p:'250',u:'/Monat',d:['8 bis 12 Reels pro Monat mit deinem Branding','Automatisch auf Instagram, TikTok und Facebook','Freigabe am Handy','Monatlicher Bericht']},
+{n:'WhatsApp und Bot',p:'180',u:'+ $30/Monat',d:['Automatische Antworten und Katalog','Service außerhalb der Öffnungszeiten','Mit deinem Kalender verbunden','Kennt die Infos deines Unternehmens']},
+{n:'Wartung',p:'40',u:'/Monat',d:['Änderungen an Preisen, Fotos und Texten','Support per WhatsApp','Backups','Monatliche Prüfung der Website']}]};
+const OPTS=[{k:'w1',once:250,m:0,es:['Web Esencial','Una página para el celular'],de:['Website Basis','Eine mobile Seite']},{k:'w2',once:700,m:0,es:['Web Profesional','Con agenda y registro de clientes'],de:['Website Professional','Mit Terminen und Kundenregister']},{k:'rd',once:0,m:250,es:['Redes automatizadas','Reels y publicaciones cada mes'],de:['Automatisierte Social Media','Reels und Posts jeden Monat']},{k:'bt',once:180,m:30,es:['WhatsApp y bot','Respuestas automáticas'],de:['WhatsApp und Bot','Automatische Antworten']},{k:'mt',once:0,m:40,es:['Mantenimiento','Cambios y soporte'],de:['Wartung','Änderungen und Support']},{k:'lg',once:150,m:0,es:['Logo y marca','Logo, colores y plantillas'],de:['Logo und Marke','Logo, Farben und Vorlagen']}];
 const STACK=['HTML','CSS','JavaScript','Google Apps Script','GitHub Pages','Automatización','Claude Code','SEO básico','Accesibilidad'];
 
 let L='es';try{const s=localStorage.getItem('rjLang');if(s==='de'||s==='es')L=s;else if((navigator.language||'').startsWith('de'))L='de';}catch(e){}
@@ -430,15 +525,22 @@ function render(){
   $('feat').innerHTML=P.filter(p=>p.feat).map(card).join('');
   renderProjects();
   $('svcs').innerHTML=SV[L].map(([k,h,p,f],i)=>`<div class="sv" style="animation-delay:${.05*i}s"><span class="ic2">${svg(k)}</span><h2>${h}</h2><p>${p}</p><p class="for"><b>${t('for')}:</b> ${f}</p></div>`).join('');
+  $('rsteps').innerHTML=t('RS').map(([b,x])=>`<li><b>${b}</b><span>${x}</span></li>`).join('');
   $('steps').innerHTML=STEPS[L].map(([b,s])=>`<div class="stp"><b>${b}</b><span>${s}</span></div>`).join('');
   $('facts').innerHTML=FACTS[L].map(([k,b,s])=>`<div class="fact">${svg(k)}<div><b>${b}</b><span>${s}</span></div></div>`).join('');
   $('stack').innerHTML=STACK.map(x=>`<span>${x}</span>`).join('');
+  $('plans').innerHTML=PLANS[L].map((p,i)=>`<div class="plan${p.top?' best':''}" style="animation-delay:${.05*i}s">${p.top?`<span class="tg">${L==='es'?'El más elegido':'Am beliebtesten'}</span>`:''}<h2>${p.n}</h2><div class="pr"><em>${t('from')}</em>$${p.p} <small>${p.u}</small></div><ul>${p.d.map(x=>`<li>${x}</li>`).join('')}</ul><a class="${p.top?'cta':'gh'}" href="${wa(t('waPlan')+p.n)}" target="_blank" rel="noopener">${t('want')}</a></div>`).join('');
+  $('opts').innerHTML=OPTS.map(o=>`<label class="opt"><input type="checkbox" value="${o.k}"><span><b>${o[L][0]}</b><span>${o[L][1]} · ${o.once?'$'+o.once:''}${o.once&&o.m?' + ':''}${o.m?'$'+o.m+(L==='es'?'/mes':'/Monat'):''}</span></span></label>`).join('');
+  calc();
   const w=wa(t('waMsg'));$('waLink').href=w;$('waFab').href=w;
   logI=0;stepLog();movePill();
 }
-let logI=0,logT;
-function stepLog(){clearTimeout(logT);const l=t('log');$('log').innerHTML=l[logI%l.length];logI++;if(!document.body.classList.contains('still'))logT=setTimeout(stepLog,1600);}
-const VIEWS=['inicio','proyectos','servicios','sobre','contacto'];
+function calc(){const sel=[...document.querySelectorAll('#opts input:checked')].map(i=>OPTS.find(o=>o.k===i.value));const on=sel.reduce((a,o)=>a+o.once,0),mo=sel.reduce((a,o)=>a+o.m,0);$('tOnce').textContent='$'+on;$('tMonth').textContent='$'+mo;$('calcWa').href=wa(t('waCalc')+(sel.length?sel.map(o=>o[L][0]).join(', '):'…')+(sel.length?` (≈ $${on}${mo?` + $${mo}/mes`:''})`:''));}
+document.addEventListener('change',e=>{if(e.target.closest('#opts'))calc();});
+let logI=0,logT,MODE='cita',autoMode=true;
+function setMode(m,user){MODE=m;if(user)autoMode=false;$('fsvg').toggleAttribute('hidden',m!=='cita');$('csvg').toggleAttribute('hidden',m!=='redes');document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===m));logI=0;stepLog();}
+function stepLog(){clearTimeout(logT);const l=t(MODE==='cita'?'log':'logC');$('log').innerHTML=l[logI%l.length];logI++;if(document.body.classList.contains('still'))return;logT=setTimeout(()=>{if(autoMode&&logI>=l.length){setMode(MODE==='cita'?'redes':'cita');}else stepLog();},1600);}
+const VIEWS=['inicio','proyectos','servicios','precios','contacto'];
 function movePill(){const b=document.querySelector('.tab[aria-selected=true]');if(!b)return;const p=$('pill');p.style.width=b.offsetWidth+'px';p.style.transform=`translateX(${b.offsetLeft}px)`;}
 function go(v,push=true){
   if(!VIEWS.includes(v))v='inicio';
@@ -451,11 +553,12 @@ function go(v,push=true){
 document.addEventListener('click',e=>{
   const f=e.target.closest('[data-f]');if(f){F=f.dataset.f;renderProjects();return;}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return;}
+  const md=e.target.closest('[data-mode]');if(md){setMode(md.dataset.mode,true);return;}
   const l=e.target.closest('[data-lang]');if(l){L=l.dataset.lang;try{localStorage.setItem('rjLang',L);}catch(e){}render();}
 });
-$('still').addEventListener('click',()=>{const s=document.body.classList.toggle('still');$('still').textContent=s?t('play'):t('pause');const f=$('fsvg');s?f.pauseAnimations():f.unpauseAnimations();if(!s)stepLog();});
+$('still').addEventListener('click',()=>{const s=document.body.classList.toggle('still');$('still').textContent=s?t('play'):t('pause');[$('fsvg'),$('csvg')].forEach(f=>s?f.pauseAnimations():f.unpauseAnimations());if(!s)stepLog();});
 document.addEventListener('visibilitychange',()=>document.body.classList.toggle('away',document.hidden));
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){$('fsvg').pauseAnimations();document.body.classList.add('still');}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){$('fsvg').pauseAnimations();$('csvg').pauseAnimations();document.body.classList.add('still');}
 window.addEventListener('popstate',()=>go(location.hash.slice(1),false));
 window.addEventListener('resize',movePill);
 render();go(location.hash.slice(1)||'inicio',false);
