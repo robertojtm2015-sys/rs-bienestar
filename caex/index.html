@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAEX Groups · Gebrauchte Technik kaufen und verkaufen in Leipzig</title>
+<meta name="description" content="CAEX Groups Leipzig: Handy, Laptop, Konsole, Drohne oder Kamera verkaufen mit Sofort-Bewertung, oder geprüfte gebrauchte Technik kaufen. Persönliche Übergabe in Leipzig.">
+<meta name="theme-color" content="#ECEEF1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111418'/%3E%3Cpath d='M22 11.5a7 7 0 1 0 0 9' fill='none' stroke='%23FFFFFF' stroke-width='3.2' stroke-linecap='round'/%3E%3Cpath d='M19.5 8.5l3 3-3.6 1.4' fill='none' stroke='%235B7BFF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/chivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Chivo';font-weight:800;font-display:swap;src:url(fonts/chivo-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Onest';font-weight:400;font-display:swap;src:url(fonts/onest-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Onest';font-weight:500 700;font-display:swap;src:url(fonts/onest-latin-600-normal.woff2) format('woff2')}
+:root{--bg:#ECEEF1;--card:#FFFFFF;--ink:#111418;--ink2:#454C57;--ink3:#5E6672;--line:#D9DDE3;--line2:#C3C9D2;--co:#2747D6;--co2:#1C36AE;--col:#E4E9FC;--ga:#17784B;--gal:#E0F1E8;--gb:#2747D6;--gc:#6A5310;--gcl:#F4EBCF;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
+@supports (overflow:clip){html{overflow-x:clip}}
+body{font:400 16px/1.55 'Onest',system-ui,sans-serif;color:var(--ink);background:var(--bg);padding-bottom:76px}
+@media (min-width:900px){body{padding-bottom:0}}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--co);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.dp{font-family:'Chivo',system-ui,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:.98}
+.num{font-variant-numeric:tabular-nums}
+.ico{width:20px;height:20px;flex:none}
+.ico *{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.note{background:var(--ink);color:#DCE1E8;font-size:12.5px;text-align:center;padding:6px 12px}
+header{position:sticky;top:0;z-index:40;background:rgba(236,238,241,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;height:60px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.logo b{font-family:'Chivo';font-weight:800;font-size:21px;letter-spacing:-.04em}
+.logo span{font-size:14px;color:var(--ink3);font-weight:500}
+.sp{flex:1}
+.nav{display:none;gap:4px}
+.nav button{padding:8px 14px;border-radius:8px;font-weight:600;font-size:15px;color:var(--ink2)}
+.nav button[aria-current=page]{background:var(--card);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+@media (min-width:900px){.nav{display:flex}}
+.lang{display:flex;border:1px solid var(--line2);border-radius:8px;overflow:hidden;font-size:12.5px;font-weight:600}
+.lang button{padding:6px 9px;color:var(--ink3)}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.tabbar button{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:600;color:var(--ink3);padding:6px 2px;border-radius:10px}
+.tabbar button[aria-current=page]{color:var(--co);background:var(--col)}
+@media (min-width:900px){.tabbar{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 20px;border-radius:10px;background:var(--co);color:#fff;font-weight:600;text-decoration:none;border:1px solid var(--co);transition:background .25s,transform .35s var(--ease)}
+.btn:hover{background:var(--co2)}
+.btn:active{transform:scale(.98)}
+.btn.o{background:var(--card);color:var(--ink);border-color:var(--line2)}
+.btn.o:hover{border-color:var(--ink)}
+.btn.dk{background:var(--ink);border-color:var(--ink)}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.view{display:none}.view.on{display:block;animation:vin .5s var(--ease) both}
+@keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sec{padding:44px 0}
+.h1{font-size:clamp(40px,10.5vw,86px)}
+.h2{font-size:clamp(30px,6.4vw,50px)}
+.lead{font-size:18px;color:var(--ink2);max-width:36em}
+.eyebrow{font-size:14px;font-weight:600;color:var(--co)}
+/* inicio */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:34px 0 20px;align-items:start}
+@media (min-width:960px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;padding-top:56px}}
+.hero .h1{margin:12px 0 16px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14.5px;color:var(--ink2)}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust .ico{width:18px;height:18px;color:var(--ga)}
+.quick{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 30px 60px -30px rgba(17,20,24,.25)}
+.quick h2{font-family:'Chivo';font-weight:800;font-size:22px;letter-spacing:-.02em}
+.quick p.s{color:var(--ink3);font-size:14px;margin-top:2px}
+.qcats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:14px 0}
+.qcats button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--line);border-radius:12px;font-size:12px;font-weight:600;color:var(--ink2);transition:border-color .2s,background .2s}
+.qcats button svg{width:34px;height:34px}
+.qcats button[aria-pressed=true]{border-color:var(--co);background:var(--col);color:var(--co2)}
+.fld{display:grid;gap:5px;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.fld select,.fld input,.fld textarea{width:100%;border:1px solid var(--line2);border-radius:10px;padding:11px 12px;background:#fff;font-size:16px;font-weight:400;color:var(--ink)}
+.qres{margin-top:14px;border-radius:14px;background:var(--ink);color:#fff;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.qres small{display:block;color:#A9B2BF;font-size:12.5px}
+.qres b{font-family:'Chivo';font-weight:800;font-size:30px;letter-spacing:-.03em}
+.qres .btn{min-height:42px;padding:9px 14px;background:#fff;color:var(--ink);border-color:#fff;font-size:14.5px}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:22px;counter-reset:s}
+@media (min-width:760px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px}
+.step b{display:block;font-size:17px}
+.step span{color:var(--ink2);font-size:15px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media (min-width:860px){.duo{grid-template-columns:1fr 1fr}}
+.panel{border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;min-height:240px}
+.panel.a{background:var(--ink);color:#fff}
+.panel.a p{color:#C3CAD4}
+.panel.b{background:var(--card);border:1px solid var(--line)}
+.panel.b p{color:var(--ink2)}
+.panel h3{font-family:'Chivo';font-weight:800;font-size:30px;letter-spacing:-.03em;line-height:1}
+.panel .btn{align-self:flex-start;margin-top:auto}
+.panel.a .btn{background:#fff;color:var(--ink);border-color:#fff}
+.faq{display:grid;gap:8px;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:22px;line-height:1;color:var(--co);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink2);padding:0 0 16px}
+/* verkaufen */
+.wiz{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;padding-top:26px}
+@media (min-width:960px){.wiz{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:40px;align-items:start}}
+.prog{display:flex;gap:6px;margin:18px 0 20px}
+.prog i{flex:1;height:5px;border-radius:5px;background:var(--line);transition:background .4s}
+.prog i.on{background:var(--co)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.q{margin-bottom:22px}
+.q:last-child{margin-bottom:0}
+.q>b{display:block;font-size:17px;margin-bottom:4px}
+.q>span{display:block;color:var(--ink3);font-size:14px;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+@media (min-width:600px){.opts.c2{grid-template-columns:1fr 1fr}.opts.c4{grid-template-columns:repeat(4,1fr)}}
+.opt{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line2);border-radius:12px;padding:12px 14px;cursor:pointer;transition:border-color .2s,background .2s}
+.opt:has(input:checked){border-color:var(--co);background:var(--col)}
+.opt input{width:19px;height:19px;accent-color:#2747D6;margin-top:2px;flex:none}
+.opt strong{display:block;font-weight:600}
+.opt small{display:block;color:var(--ink3);font-size:13.5px;line-height:1.4}
+.opt.ic{flex-direction:column;align-items:center;text-align:center;gap:6px;padding:14px 8px}
+.opt.ic svg{width:44px;height:44px}
+.opt.ic input{position:absolute;opacity:0;pointer-events:none}
+.opt.ic{position:relative}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.side{position:sticky;top:84px}
+.ticket{background:var(--ink);color:#fff;border-radius:18px;padding:22px;position:relative;overflow:hidden}
+.ticket .dev{display:flex;gap:12px;align-items:center;padding-bottom:14px;border-bottom:1px dashed #3A424E}
+.ticket .dev svg{width:48px;height:48px;flex:none;color:#9DB0FF}
+.ticket .dev b{display:block;font-size:16px}
+.ticket .dev span{color:#A9B2BF;font-size:13.5px}
+.ticket .pr{padding:16px 0 6px}
+.ticket .pr small{color:#A9B2BF;font-size:13px}
+.ticket .pr b{display:block;font-family:'Chivo';font-weight:800;font-size:clamp(34px,8vw,44px);letter-spacing:-.04em;line-height:1.05}
+.ticket ul{list-style:none;padding:0;display:grid;gap:6px;font-size:14px;color:#C3CAD4;margin-top:10px}
+.ticket li{display:flex;justify-content:space-between;gap:10px}
+.ticket li em{font-style:normal;color:#fff}
+.ticket .fine{font-size:12.5px;color:#8C96A3;margin-top:12px}
+.ticket .code{position:absolute;top:18px;right:18px;font-size:12px;color:#8C96A3}
+.warn{background:var(--gcl);color:var(--gc);border-radius:12px;padding:12px 14px;font-size:14.5px;margin-top:12px}
+.ok{background:var(--gal);color:var(--ga);border-radius:12px;padding:14px;font-weight:600;margin-top:12px}
+.photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px}
+.photos img{aspect-ratio:1;object-fit:cover;border-radius:10px;width:100%}
+.drop{display:flex;flex-direction:column;align-items:center;gap:6px;border:1.5px dashed var(--line2);border-radius:12px;padding:18px;text-align:center;color:var(--ink2);font-size:14.5px;cursor:pointer}
+.drop:hover{border-color:var(--co)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.fgrid{display:grid;gap:12px}
+@media (min-width:600px){.fgrid{grid-template-columns:1fr 1fr}.fgrid .w{grid-column:1/-1}}
+.err{color:#B42318;font-size:14px;margin-top:8px}
+/* kaufen */
+.shophd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;padding-top:30px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:16px 0 6px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;border:1px solid var(--line2);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--ink2);background:var(--card)}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sort{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink3)}
+.sort select{border:1px solid var(--line2);border-radius:8px;padding:7px 10px;background:#fff;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+@media (min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
+@media (min-width:1080px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-align:left;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.prod:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(17,20,24,.35)}
+.pv{position:relative;aspect-ratio:1;background:#F3F5F8;display:grid;place-items:center}
+.pv svg{width:62%;height:62%}
+.gr{position:absolute;left:10px;top:10px;font-size:12px;font-weight:700;border-radius:6px;padding:3px 8px}
+.gr.a{background:var(--gal);color:var(--ga)}.gr.b{background:var(--col);color:var(--gb)}.gr.c{background:var(--gcl);color:var(--gc)}
+.smp{position:absolute;right:10px;top:10px;font-size:11px;color:var(--ink3);background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+.pb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.pb b{font-size:15.5px;line-height:1.3}
+.pb span{color:var(--ink3);font-size:13px}
+.pb .pp{display:flex;align-items:baseline;gap:8px;margin-top:auto;padding-top:8px}
+.pb .pp strong{font-family:'Chivo';font-weight:800;font-size:22px;letter-spacing:-.03em}
+.pb .pp s{color:var(--ink3);font-size:13px}
+dialog{border:0;padding:0;border-radius:20px;width:min(560px,100% - 24px);max-height:calc(100% - 24px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(17,20,24,.55)}
+.dlg{padding:22px}
+.dlg .pv{border-radius:14px;aspect-ratio:16/10}
+.dlg .pv svg{width:46%;height:70%}
+.dlg h2{font-family:'Chivo';font-weight:800;font-size:28px;letter-spacing:-.03em;line-height:1.05;margin-top:16px}
+.proto{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin:14px 0;font-size:14px}
+.proto li{display:flex;gap:7px;align-items:center;color:var(--ink2)}
+.proto li::before{content:'✓';color:var(--ga);font-weight:700}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:14.5px;margin-top:12px}
+.kv dt{color:var(--ink3)}
+.x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;border:1px solid var(--line)}
+/* kontakt */
+.cg{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-top:30px}
+@media (min-width:860px){.cg{grid-template-columns:1fr 1fr}}
+.rows{display:grid;gap:0;margin-top:10px}
+.rows div{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rows span:first-child{color:var(--ink3)}
+.legal{font-size:14px;color:var(--ink2)}
+.legal h3{font-size:16px;margin:14px 0 4px;color:var(--ink)}
+.todo{background:var(--gcl);color:var(--gc);border-radius:4px;padding:0 4px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:22px 0;font-size:13.5px;color:var(--ink3)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer button{text-decoration:underline;text-underline-offset:3px;color:var(--ink2);font-size:13.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="note" aria-label="Hinweis" data-i="note">Vorschau: Beispielangebote und Richtpreise. Der Shop startet in Kürze.</aside>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#start" data-go="start" aria-label="CAEX Groups"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#111418"/><path d="M22 11.5a7 7 0 1 0 0 9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><path d="M19.5 8.5l3 3-3.6 1.4" fill="none" stroke="#5B7BFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b>CAEX</b><span>Groups</span></a>
+    <nav class="nav" aria-label="Hauptmenü"><button type="button" data-go="start" data-i="t1">Start</button><button type="button" data-go="verkaufen" data-i="t2">Verkaufen</button><button type="button" data-go="kaufen" data-i="t3">Kaufen</button><button type="button" data-go="kontakt" data-i="t4">Kontakt</button></nav>
+    <span class="sp"></span>
+    <div class="lang" role="group" aria-label="Sprache / Idioma / Language"><button type="button" data-lang="de" aria-pressed="true">DE</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+  </div>
+</header>
+<nav class="tabbar" aria-label="Menü">
+  <button type="button" data-go="start"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="t1">Start</span></button>
+  <button type="button" data-go="verkaufen"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M17 7.5c-.8-1.5-2.6-2.5-5-2.5-3 0-5 1.5-5 3.5s2 3 5 3.5 5 1.5 5 3.5-2 3.5-5 3.5c-2.4 0-4.2-1-5-2.5"/></svg><span data-i="t2">Verkaufen</span></button>
+  <button type="button" data-go="kaufen"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span data-i="t3">Kaufen</span></button>
+  <button type="button" data-go="kontakt"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-i="t4">Kontakt</span></button>
+</nav>
+
+<main>
+<section class="view on" id="v-start" aria-labelledby="h-start">
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow" data-i="hK">Ankauf und Verkauf in Leipzig</p>
+      <h1 class="dp h1" id="h-start" data-i="hT">Gebrauchte Technik. Geprüft. Fair bewertet.</h1>
+      <p class="lead" data-i="hL">Verkaufe dein Handy, deinen Laptop oder deine Konsole zum fairen Preis, oder kaufe geprüfte Geräte mit Prüfprotokoll. Persönlich in Leipzig.</p>
+      <div class="btns"><button class="btn" type="button" data-go="verkaufen" data-i="hB1">Gerät bewerten</button><button class="btn o" type="button" data-go="kaufen" data-i="hB2">Geprüfte Geräte ansehen</button></div>
+      <div class="trust" id="trust"></div>
+    </div>
+    <div class="quick">
+      <h2 id="h-quick" data-i="qT">Was ist dein Gerät wert?</h2>
+      <p class="s" data-i="qS">Schnellschätzung in 10 Sekunden</p>
+      <div class="qcats" id="qcats" role="group" aria-label="Kategorie"></div>
+      <div class="fgrid">
+        <label class="fld w"><span data-i="lModel">Modell</span><select id="qModel"></select></label>
+        <label class="fld w"><span data-i="lState">Zustand</span><select id="qState"></select></label>
+      </div>
+      <div class="qres" aria-live="polite"><div><small data-i="qUp">Bis zu</small><b class="num" id="qPrice">0 €</b></div><button class="btn" type="button" id="qGo" data-i="qGo">Genau bewerten</button></div>
+    </div>
+  </div>
+  <div class="wrap sec">
+    <p class="eyebrow" data-i="sK">So verkaufst du</p>
+    <h2 class="dp h2" style="margin-top:8px" data-i="sT">Vier Schritte. Kein Inserat, keine Verhandlung.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+  <div class="wrap sec" style="padding-top:0">
+    <div class="duo">
+      <div class="panel a"><h3 data-i="pAT">Verkaufen</h3><p data-i="pAD">Sofort-Bewertung online, wir prüfen deine Fotos und bestätigen das Angebot. Geld bar bei Übergabe oder per Überweisung.</p><button class="btn" type="button" data-go="verkaufen" data-i="hB1">Gerät bewerten</button></div>
+      <div class="panel b"><h3 data-i="pBT">Kaufen</h3><p data-i="pBD">Jedes Gerät wird gereinigt, Daten zertifiziert gelöscht und in über 30 Punkten getestet. Mit Zustandsnote und Prüfprotokoll.</p><button class="btn dk" type="button" data-go="kaufen" data-i="hB2">Geprüfte Geräte ansehen</button></div>
+    </div>
+  </div>
+  <div class="wrap sec" style="padding-top:0">
+    <h2 class="dp h2" data-i="fT">Häufige Fragen</h2>
+    <div class="faq" id="faq"></div>
+  </div>
+</section>
+
+<section class="view" id="v-verkaufen" aria-labelledby="h-sell">
+  <div class="wrap wiz">
+    <div>
+      <p class="eyebrow" data-i="wK">Ankauf</p>
+      <h1 class="dp h2" id="h-sell" style="margin-top:8px" data-i="wT">Bewerte dein Gerät</h1>
+      <div class="prog" id="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="card" id="wiz"></div>
+    </div>
+    <aside class="side" aria-label="Angebot"><div class="ticket" id="ticket"></div></aside>
+  </div>
+</section>
+
+<section class="view" id="v-kaufen" aria-labelledby="h-shop">
+  <div class="wrap">
+    <div class="shophd">
+      <div><p class="eyebrow" data-i="kK">Geprüfte Geräte</p><h1 class="dp h2" id="h-shop" style="margin-top:8px" data-i="kT">Mit Zustandsnote und Prüfprotokoll</h1></div>
+      <label class="sort"><span data-i="sortL">Sortieren</span><select id="sort"></select></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Kategorie"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="view" id="v-kontakt" aria-labelledby="h-ct">
+  <div class="wrap cg">
+    <div class="card">
+      <p class="eyebrow" data-i="cK">Kontakt</p>
+      <h1 class="dp h2" id="h-ct" style="margin:8px 0 8px" data-i="cT">Persönlich in Leipzig</h1>
+      <p style="color:var(--ink2)" data-i="cD">Übergabe nach Termin in Leipzig. Versand innerhalb Deutschlands versichert und kostenlos.</p>
+      <div class="rows" id="rows"></div>
+      <a class="btn" id="ctBtn" href="#" style="margin-top:18px" data-i="ctB">Nachricht schreiben</a>
+    </div>
+    <div class="card legal" id="legal"></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 CAEX Groups · Leipzig</span><button type="button" data-go="kontakt" data-i="imp">Impressum und Datenschutz</button></div></footer>
+
+<dialog id="dlg" aria-labelledby="dT"><div class="dlg" id="dlgB"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>

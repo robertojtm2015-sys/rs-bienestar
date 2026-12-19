@@ -9,7 +9,7 @@ self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET' || u.origin !== location.origin) return; // la agenda (Google) siempre va directo
   const root = new URL('./', self.registration.scope).pathname;
-  if (!u.pathname.startsWith(root) || /\/(maverly|roberto)\//.test(u.pathname)) return; // otras webs de la misma cuenta no pasan por esta caché
+  if (!u.pathname.startsWith(root) || /\/(maverly|roberto|caex)\//.test(u.pathname)) return; // otras webs de la misma cuenta no pasan por esta caché
   if (r.mode === 'navigate' && u.pathname !== root && u.pathname !== root + 'index.html') return;
   if (r.mode === 'navigate') { // página: primero la red (para ver cambios), si falla la copia guardada
     e.respondWith(fetch(r).then(res => { const c = res.clone(); caches.open(V).then(x => x.put('index.html', c)); return res; }).catch(() => caches.match('index.html')));
