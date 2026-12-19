@@ -1,11 +1,13 @@
 const PHONE='';   // WhatsApp de Roberto: código de país y número, solo dígitos
 const API='';     // URL del Apps Script de la agenda (cuando esté activo)
-const GOAT='';    // código de GoatCounter para contar visitas, p. ej. 'rjestudio'
+const GOAT='';
+const IG='';     // usuario de Instagram, sin @
+const MAIL=['robertojtm2015','gmail.com'].join('@');    // código de GoatCounter para contar visitas, p. ej. 'rjestudio'
 const $=id=>document.getElementById(id);
 const IC={web:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/>',wa:'<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/>',bot:'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5M9 13h.01M15 13h.01M9.5 16h5"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',sheet:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/>',bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/>',spark:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',phone:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',share:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 10.8l7.4-3.6M8.3 13.2l7.4 3.6"/>',ticket:'<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10"/>',bag:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/>',chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',pen:'<path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/>',film:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',grow:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',app:'<rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/>',news:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/>',brief:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/>',cap:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/>',game:'<rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M17.5 14h.01"/>',arr:'<path d="M7 17L17 7M9 7h8v8"/>'};
 const svg=(k,c='ico')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
 const T={es:{
-draft:'Versión de prueba: precios de referencia y contactos por confirmar.',bookC:'Agendar llamada',t1:'Inicio',t2:'Proyectos',t3:'Servicios',t4:'Precios',t5:'Agenda',
+draft:'Precios de referencia en USD. Cada proyecto se cotiza según tus necesidades.',bookC:'Agendar llamada',t1:'Inicio',t2:'Proyectos',t3:'Servicios',t4:'Precios',t5:'Agenda',
 kick:'Estudio digital venezolano · Leipzig',h1:'Automatiza tu negocio. <em>Crece.</em>',lead:'Webs rápidas para el celular, reels y redes creadas con IA, WhatsApp que responde solo y agendas que se llenan sin que muevas un dedo. Para negocios de Venezuela, Latinoamérica y Alemania.',seeP:'Ver proyectos',tryB:'Prueba el bot',
 facts:[['4','webs de clientes entregadas'],['2','países: Venezuela y Alemania'],['24/7','tu negocio atiende solo']],
 ecoT:'Así trabaja un negocio automatizado',ecoL:'en vivo',cA:'tareas hechas solas',cB:'horas ahorradas',ecoN:'Simulación basada en los flujos reales de mis proyectos: R,S, Maverly, COCOTEO, Comunidad Hub y la fábrica de reels.',hub:'Tu negocio',hubS:'con IA',
@@ -20,11 +22,11 @@ f:{all:'Todos',web:'Webs',auto:'Automatización',app:'Apps',cont:'Contenido'},st
 sK:'Servicios',sT:'Todo lo que tu negocio necesita para crecer en internet',sS:'Puedes contratar una sola cosa o armar un plan completo. Todos los precios son de referencia en dólares.',from:'desde',quote:'A cotizar',
 rK:'Redes con IA, paso a paso',rT:'Tus redes publican solas. Tú apruebas desde el celular.',seePr:'Ver precios',
 prK:'Precios para Venezuela',prT:'Planes claros, en dólares',prS:'Tres planes para empezar, la lista completa de precios y una calculadora para armar el tuyo.',caK:'Arma tu presupuesto',caT:'Marca lo que necesitas',once:'Pago único',month:'Mensual',calcB:'Pedir este presupuesto',lT:'Lista completa de precios',want:'Quiero este plan',best:'El más elegido',mo:'/mes',svc:'Servicio',fromC:'Desde',
-cK:'Agenda y contacto',cT:'Hablemos 20 minutos, sin compromiso',cS:'Elige día y hora. Te escribo por WhatsApp para confirmar y en la llamada te digo qué haría con tu negocio y cuánto costaría.',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',waB:'Escribir por WhatsApp',
+cK:'Agenda y contacto',cT:'Hablemos 20 minutos, sin compromiso',cS:'Elige día y hora. Te escribo por WhatsApp para confirmar y en la llamada te digo qué haría con tu negocio y cuánto costaría.',tbc:'por confirmar',tbc2:'por confirmar',tbc3:'por confirmar',mailL:'Correo',waB:'Escribir por WhatsApp',mailB:'Escribir por correo',okM:'Se abrió tu correo con la reserva. Envíalo y te confirmo la cita.',
 bkT:'Agenda tu llamada',bkZ:'Horario de Venezuela',fN:'Nombre',fB:'Tu negocio',fBp:'Ej.: consultorio dental en Carúpano',fI:'¿Qué te interesa?',fS:'Reservar llamada',eDay:'Elige un día y una hora.',eName:'Escribe tu nombre y tu WhatsApp.',okA:'Listo. Tu llamada quedó registrada: ',okW:'Se abrió WhatsApp con tu reserva. Envía el mensaje para confirmarla.',
 foot:'R/J estudio es una marca de CAEX Groups',pause:'Pausar animaciones',play:'Reanudar animaciones',waMsg:'Hola Roberto, vi tu web y quiero información.',waPlan:'Hola Roberto, me interesa el plan ',waCalc:'Hola Roberto, quiero un presupuesto para: ',waBook:'Hola Roberto, quiero agendar una llamada.'
 },de:{
-draft:'Testversion: Richtpreise, Kontaktdaten werden noch bestätigt.',bookC:'Gespräch buchen',t1:'Start',t2:'Projekte',t3:'Leistungen',t4:'Preise',t5:'Termin',
+draft:'Richtpreise in USD. Jedes Projekt wird individuell kalkuliert.',bookC:'Gespräch buchen',t1:'Start',t2:'Projekte',t3:'Leistungen',t4:'Preise',t5:'Termin',
 kick:'Venezolanisches Digitalstudio · Leipzig',h1:'Automatisiere dein Business. <em>Wachse.</em>',lead:'Schnelle mobile Websites, Reels und Social Media mit KI, WhatsApp, das selbst antwortet, und Kalender, die sich von allein füllen. Für Unternehmen in Venezuela, Lateinamerika und Deutschland.',seeP:'Projekte ansehen',tryB:'Bot testen',
 facts:[['4','Kunden-Websites geliefert'],['2','Länder: Venezuela und Deutschland'],['24/7','dein Business antwortet selbst']],
 ecoT:'So arbeitet ein automatisiertes Unternehmen',ecoL:'live',cA:'Aufgaben automatisch erledigt',cB:'Stunden gespart',ecoN:'Simulation auf Basis echter Abläufe meiner Projekte: R,S, Maverly, COCOTEO, Comunidad Hub und die Reel-Fabrik.',hub:'Dein Business',hubS:'mit KI',
@@ -39,11 +41,11 @@ f:{all:'Alle',web:'Websites',auto:'Automatisierung',app:'Apps',cont:'Content'},s
 sK:'Leistungen',sT:'Alles, was dein Unternehmen online zum Wachsen braucht',sS:'Einzelne Leistungen oder ein Komplettpaket. Alle Preise sind Richtpreise in US-Dollar.',from:'ab',quote:'Auf Anfrage',
 rK:'Social Media mit KI, Schritt für Schritt',rT:'Deine Kanäle posten selbst. Du gibst am Handy frei.',seePr:'Preise ansehen',
 prK:'Preise für Venezuela',prT:'Klare Pakete in US-Dollar',prS:'Drei Pakete zum Start, die komplette Preisliste und ein Rechner für dein eigenes Angebot.',caK:'Angebot zusammenstellen',caT:'Wähle, was du brauchst',once:'Einmalig',month:'Monatlich',calcB:'Dieses Angebot anfragen',lT:'Komplette Preisliste',want:'Paket anfragen',best:'Am beliebtesten',mo:'/Monat',svc:'Leistung',fromC:'Ab',
-cK:'Termin und Kontakt',cT:'20 Minuten reden, unverbindlich',cS:'Wähle Tag und Uhrzeit. Ich bestätige per WhatsApp und sage dir im Gespräch, was ich für dein Unternehmen tun würde und was es kostet.',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',waB:'Per WhatsApp schreiben',
+cK:'Termin und Kontakt',cT:'20 Minuten reden, unverbindlich',cS:'Wähle Tag und Uhrzeit. Ich bestätige per WhatsApp und sage dir im Gespräch, was ich für dein Unternehmen tun würde und was es kostet.',tbc:'wird bestätigt',tbc2:'wird bestätigt',tbc3:'wird bestätigt',mailL:'E-Mail',waB:'Per WhatsApp schreiben',mailB:'Per E-Mail schreiben',okM:'Dein E-Mail-Programm wurde mit der Buchung geöffnet. Sende sie ab, ich bestätige den Termin.',
 bkT:'Gespräch buchen',bkZ:'Uhrzeit Venezuela',fN:'Name',fB:'Dein Unternehmen',fBp:'z. B. Zahnarztpraxis in Leipzig',fI:'Was interessiert dich?',fS:'Gespräch buchen',eDay:'Wähle einen Tag und eine Uhrzeit.',eName:'Bitte Name und WhatsApp eintragen.',okA:'Fertig. Dein Gespräch ist eingetragen: ',okW:'WhatsApp wurde mit deiner Buchung geöffnet. Sende die Nachricht, um sie zu bestätigen.',
 foot:'R/J estudio ist eine Marke von CAEX Groups',pause:'Animationen pausieren',play:'Animationen fortsetzen',waMsg:'Hallo Roberto, ich habe deine Website gesehen und möchte Informationen.',waPlan:'Hallo Roberto, mich interessiert das Paket ',waCalc:'Hallo Roberto, ich möchte ein Angebot für: ',waBook:'Hallo Roberto, ich möchte ein Gespräch buchen.'
 },en:{
-draft:'Test version: reference prices, contact details to be confirmed.',bookC:'Book a call',t1:'Home',t2:'Projects',t3:'Services',t4:'Pricing',t5:'Book',
+draft:'Reference prices in USD. Every project is quoted to your needs.',bookC:'Book a call',t1:'Home',t2:'Projects',t3:'Services',t4:'Pricing',t5:'Book',
 kick:'Venezuelan digital studio · Leipzig',h1:'Automate your business. <em>Grow.</em>',lead:'Fast mobile-first websites, reels and social media made with AI, WhatsApp that answers on its own and calendars that fill up without you lifting a finger. For businesses in Venezuela, Latin America and Germany.',seeP:'See projects',tryB:'Try the bot',
 facts:[['4','client websites delivered'],['2','countries: Venezuela and Germany'],['24/7','your business answers on its own']],
 ecoT:'How an automated business works',ecoL:'live',cA:'tasks done automatically',cB:'hours saved',ecoN:'Simulation based on the real workflows of my projects: R,S, Maverly, COCOTEO, Comunidad Hub and the reel factory.',hub:'Your business',hubS:'with AI',
@@ -58,7 +60,7 @@ f:{all:'All',web:'Websites',auto:'Automation',app:'Apps',cont:'Content'},st:{liv
 sK:'Services',sT:'Everything your business needs to grow online',sS:'Hire a single service or build a complete plan. All prices are reference prices in US dollars.',from:'from',quote:'On request',
 rK:'AI social media, step by step',rT:'Your channels post on their own. You approve from your phone.',seePr:'See pricing',
 prK:'Pricing for Venezuela',prT:'Clear plans in US dollars',prS:'Three plans to get started, the full price list and a calculator to build your own.',caK:'Build your quote',caT:'Tick what you need',once:'One-time',month:'Monthly',calcB:'Request this quote',lT:'Full price list',want:'I want this plan',best:'Most popular',mo:'/mo',svc:'Service',fromC:'From',
-cK:'Booking and contact',cT:'Let’s talk for 20 minutes, no commitment',cS:'Pick a day and time. I will confirm on WhatsApp, and on the call I will tell you what I would do for your business and what it would cost.',tbc:'to be confirmed',tbc2:'to be confirmed',tbc3:'to be confirmed',mailL:'Email',waB:'Message on WhatsApp',
+cK:'Booking and contact',cT:'Let’s talk for 20 minutes, no commitment',cS:'Pick a day and time. I will confirm on WhatsApp, and on the call I will tell you what I would do for your business and what it would cost.',tbc:'to be confirmed',tbc2:'to be confirmed',tbc3:'to be confirmed',mailL:'Email',waB:'Message on WhatsApp',mailB:'Send an email',okM:'Your email app opened with the booking. Send it and I will confirm the appointment.',
 bkT:'Book your call',bkZ:'Venezuela time',fN:'Name',fB:'Your business',fBp:'e.g. dental practice in Miami',fI:'What are you interested in?',fS:'Book call',eDay:'Pick a day and a time.',eName:'Enter your name and WhatsApp number.',okA:'Done. Your call is booked: ',okW:'WhatsApp opened with your booking. Send the message to confirm it.',
 foot:'R/J estudio is a CAEX Groups brand',pause:'Pause animations',play:'Resume animations',waMsg:'Hi Roberto, I saw your website and would like more information.',waPlan:'Hi Roberto, I am interested in the plan ',waCalc:'Hi Roberto, I would like a quote for: ',waBook:'Hi Roberto, I would like to book a call.'
 }};
@@ -118,7 +120,7 @@ let L='es';try{const s=localStorage.getItem('rjLang');if(s==='de'||s==='es'||s==
 let F='all',DAY=null,SLOT=null;
 const t=k=>T[L][k];
 const LOC=()=>({es:'es',de:'de',en:'en-US'}[L]);
-const wa=m=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m);
+const wa=(m,subj)=>PHONE?'https://wa.me/'+PHONE+'?text='+encodeURIComponent(m):'mailto:'+MAIL+'?subject='+encodeURIComponent(subj||'R/J estudio')+'&body='+encodeURIComponent(m);
 const usd=n=>'$'+n.toLocaleString('en-US');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -154,7 +156,8 @@ function render(){
   $('pay').innerHTML=PAY[L].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
   $('fI').innerHTML=[...PACKS[L].map(p=>p[0]),...CATS[L].map(c=>c[1])].map(x=>`<option>${x}</option>`).join('');
   calc();renderDays();buildEco();resetBot();
-  const w=wa(t('waMsg'));$('waLink').href=w;$('waFab').href=w;
+  const w=wa(t('waMsg'));$('waLink').href=w;$('waLink').textContent=PHONE?t('waB'):t('mailB');$('waFab').href=w;$('waFab').hidden=!PHONE;
+  $('rows').innerHTML=(PHONE?`<div><span>WhatsApp</span><a href="${wa(t('waMsg'))}" target="_blank" rel="noopener">+${PHONE}</a></div>`:'')+`<div><span>${t('mailL')}</span><a href="mailto:${MAIL}">${MAIL}</a></div>`+(IG?`<div><span>Instagram</span><a href="https://instagram.com/${IG}" target="_blank" rel="noopener">@${IG}</a></div>`:'');
 }
 function calc(){const it=allItems();const sel=[...document.querySelectorAll('#opts input:checked')].map(i=>it[+i.value]);const on=sel.filter(x=>!x[3]).reduce((a,x)=>a+x[2],0),mo=sel.filter(x=>x[3]).reduce((a,x)=>a+x[2],0);$('tOnce').textContent=usd(on);$('tMonth').textContent=usd(mo);$('calcWa').href=wa(t('waCalc')+(sel.length?sel.map(x=>x[0]).join(', ')+` (≈ ${usd(on)}${mo?' + '+usd(mo)+t('mo'):''})`:'…'));}
 document.addEventListener('change',e=>{if(e.target.closest('#opts'))calc();});
@@ -309,7 +312,7 @@ $('bookF').addEventListener('submit',async e=>{
   const data={tipo:'llamada',fecha:DAY,hora:SLOT,nombre:n,whatsapp:w,negocio:$('fB').value.trim(),interes:$('fI').value,idioma:L};
   const txt=`${t('waBook')}\n${DAY} · ${SLOT} (VE)\n${n} · ${w}\n${data.negocio}\n${data.interes}`;
   if(API){try{await fetch(API,{method:'POST',body:JSON.stringify(data)});$('bOk').textContent=t('okA')+DAY+' · '+SLOT;$('bOk').hidden=false;return;}catch(x){}}
-  window.open(wa(txt),'_blank','noopener');$('bOk').textContent=t('okW');$('bOk').hidden=false;
+  window.open(wa(txt,t('bkT')),'_blank','noopener');$('bOk').textContent=PHONE?t('okW'):t('okM');$('bOk').hidden=false;
 });
 ['fN','fW'].forEach(id=>$(id).addEventListener('input',()=>{$('bErr').hidden=true;}));
 
