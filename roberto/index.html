@@ -193,10 +193,11 @@ header{position:sticky;top:0;z-index:40;background:rgba(241,243,239,.9);backdrop
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 @media (min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1100px){#feat{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;animation:up .6s var(--ease) both;transition:border-color .4s,box-shadow .5s var(--ease),transform .5s var(--ease)}
 .card:hover{transform:translateY(-4px);border-color:var(--line2);box-shadow:0 24px 50px rgba(21,25,21,.08)}
 .stage{position:relative;background:var(--sand2);overflow:hidden;aspect-ratio:16/11}
-.brw{position:absolute;left:5%;right:22%;top:9%;bottom:-6%;border-radius:10px 10px 0 0;background:#fff;box-shadow:0 10px 30px rgba(21,25,21,.12);overflow:hidden;transition:transform 1s var(--ease)}
+.brw{position:absolute;left:5%;right:22%;top:12%;border-radius:10px;background:#fff;box-shadow:0 10px 30px rgba(21,25,21,.12);overflow:hidden;transition:transform 1s var(--ease)}
 .brw::before{content:'';display:block;height:18px;background:#E9ECE6;border-bottom:1px solid #DDE1D9}
 .brw img{width:100%;height:auto}
 .mob{position:absolute;right:5%;top:12%;width:27%;background:#151915;border-radius:20px;padding:5px;box-shadow:0 16px 34px rgba(21,25,21,.3);transition:transform 1s var(--ease)}
